@@ -57,6 +57,16 @@ function roundPct(p) {
   return Math.round(p * 1000) / 10;
 }
 
+// Home when the grid gives home at least as many wins as away.
+// A draw-heavy grid still has a side; an empty grid does not.
+function favouredSide(matrix) {
+  if (!matrix || !matrix.length) return null;
+  const home = sumWhere(matrix, (h, a) => h > a);
+  const away = sumWhere(matrix, (h, a) => a > h);
+  if (home === 0 && away === 0) return null;
+  return home >= away ? "home" : "away";
+}
+
 function choosePositiveHandicap(matrix, side, targetPercent = 80) {
   const target = Number(targetPercent) / 100;
   if (!matrix || !Number.isFinite(target)) return null;
@@ -151,6 +161,7 @@ module.exports = {
   coversEuropean,
   europeanCoverProbability,
   asianIntegerSplit,
+  favouredSide,
   choosePositiveHandicap,
   europeanSpecifier,
   europeanOutcomeId,

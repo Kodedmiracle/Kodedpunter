@@ -33,6 +33,7 @@ function Home() {
   const [sortBy, setSortBy] = useState("default");
   const [dateFilter, setDateFilter] = useState("TODAY");
   const [marketEvents, setMarketEvents] = useState(null);
+  const [handicapTarget, setHandicapTarget] = useState(80);
 
   useEffect(() => {
     Promise.all([
@@ -183,9 +184,19 @@ function Home() {
 
           <BestPicks picks={bestPicks} />
 
-          <BookToday matches={filteredMatches} allMatches={pricedMatches} />
+          <BookToday
+            matches={filteredMatches}
+            allMatches={pricedMatches}
+            handicapTarget={handicapTarget}
+            onHandicapTargetChange={setHandicapTarget}
+          />
 
-          <HandicapList matches={filteredMatches} events={marketEvents} />
+          <HandicapList
+            matches={filteredMatches}
+            events={marketEvents}
+            target={handicapTarget}
+            onTargetChange={setHandicapTarget}
+          />
 
           {filteredMatches.length === 0 && dateFilter === "TODAY" && (
             <p style={styles.status}>

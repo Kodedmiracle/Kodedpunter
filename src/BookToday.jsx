@@ -4,20 +4,40 @@ import { leanToSporty } from "./sportyMarkets.js";
 import { getRecommendedMarket } from "./bestPicks.js";
 import { BOOK_OPTIONS, oddsKey } from "./footballOptions.js";
 import { hasKickedOff } from "./kickoff.js";
+import {
+  emptyHandicapMessage,
+  emptySlipMessage,
+  handicapOutcomesForMatches,
+  handicapSummary,
+} from "./handicapBook.js";
 
-export default function BookToday({ matches, allMatches }) {
+export default function BookToday({
+  matches,
+  allMatches,
+  handicapTarget,
+  onHandicapTargetChange,
+}) {
   const [status, setStatus] = useState("idle");
   const [code, setCode] = useState("");
   const [url, setUrl] = useState("");
   const [error, setError] = useState("");
   const [skipped, setSkipped] = useState([]);
+  const [bookedLines, setBookedLines] = useState([]);
   const [summary, setSummary] = useState("");
   const [optionKey, setOptionKey] = useState("best");
   const [minProb, setMinProb] = useState(80);
+  const [ownHandicapTarget, setOwnHandicapTarget] = useState(80);
 
   if (!matches || matches.length === 0) return null;
 
   const option = BOOK_OPTIONS.find((o) => o.key === optionKey) || null;
+  const isHandicap = optionKey === "handicap";
+  const target = handicapTarget == null ? ownHandicapTarget : handicapTarget;
+
+  function setHandicapTarget(next) {
+    if (onHandicapTargetChange) onHandicapTargetChange(next);
+    else setOwnHandicapTarget(next);
+  }
 
   function onPick(e) {
     const key = e.target.value;
@@ -32,6 +52,7 @@ export default function BookToday({ matches, allMatches }) {
     setCode("");
     setUrl("");
     setSkipped([]);
+    setBookedLines([]);
     setSummary("");
 
     try {
@@ -42,82 +63,85 @@ export default function BookToday({ matches, allMatches }) {
       const outcomes = [];
       const missed = [];
       let combined = 1;
+      let bookedLabels = [];
 
-      for (const m of matches) {
-        const label = `${m.homeTeam} vs ${m.awayTeam}`;
-        if (hasKickedOff(m.kickoff)) {
-          missed.push(`${label} (already kicked off)`);
-          continue;
-        }
-        const ev = (list.events || []).find((e) =>
-          sameMatch(m.homeTeam, m.awayTeam, e.home, e.away)
-        );
+      if (isHandicap) {
+        const picked = handicapOutcomesForMatches(matches, list.events, target);
+        outcomes.push(...picked.outcomes);
+        missed.push(...picked.missed);
+        bookedLabels = picked.labels;
+        combined = picked.combined;
+      } else {
+        for (const m of matches) {
+          const label = `${m.homeTeam} vs ${m.awayTeam}`;
+          if (hasKickedOff(m.kickoff)) {
+            missed.push(`${label} (already kicked off)`);
+            continue;
+          }
+          const ev = (list.events || []).find((e) =>
+            sameMatch(m.homeTeam, m.awayTeam, e.home, e.away)
+          );
 
-        if (option) {
-          const p = option.prob(m);
-          if (p == null) {
-            missed.push(`${label} (no model data)`);
+          if (option) {
+            const p = option.prob(m);
+            if (p == null) {
+              missed.push(`${label} (no model data)`);
+              continue;
+            }
+            if (!ev) {
+              missed.push(label);
+              continue;
+            }
+            if (p < Number(minProb)) {
+              missed.push(`${label} (${Math.round(p)}% is below ${minProb}%)`);
+              continue;
+            }
+            const odd = ev.odds && ev.odds[oddsKey(option.sporty)];
+            if (!odd) {
+              missed.push(`${label} (not offered on SportyBet)`);
+              continue;
+            }
+            combined *= odd;
+            const out = {
+              eventId: ev.eventId,
+              marketId: option.sporty.marketId,
+              outcomeId: option.sporty.outcomeId,
+            };
+            if (option.sporty.specifier) out.specifier = option.sporty.specifier;
+            outcomes.push(out);
+            continue;
+          }
+
+          const lean = getRecommendedMarket(m, allMatches);
+          if (!lean) {
+            missed.push(`${label} (no lean)`);
+            continue;
+          }
+          const sporty = leanToSporty(lean.key);
+          if (!sporty) {
+            missed.push(`${label} (unknown market)`);
             continue;
           }
           if (!ev) {
             missed.push(label);
             continue;
           }
-          if (p < Number(minProb)) {
-            missed.push(`${label} (${Math.round(p)}% is below ${minProb}%)`);
-            continue;
-          }
-          const odd = ev.odds && ev.odds[oddsKey(option.sporty)];
-          if (!odd) {
-            missed.push(`${label} (not offered on SportyBet)`);
-            continue;
-          }
-          combined *= odd;
-          const out = {
-            eventId: ev.eventId,
-            marketId: option.sporty.marketId,
-            outcomeId: option.sporty.outcomeId,
-          };
-          if (option.sporty.specifier) out.specifier = option.sporty.specifier;
-          outcomes.push(out);
-          continue;
+          const odd =
+            ev.odds &&
+            ev.odds[sporty.marketId + "|" + (sporty.specifier || "") + "|" + sporty.outcomeId];
+          if (odd) combined *= odd;
+          const outcome = { eventId: ev.eventId, marketId: sporty.marketId, outcomeId: sporty.outcomeId };
+          if (sporty.specifier) outcome.specifier = sporty.specifier;
+          outcomes.push(outcome);
         }
-
-        const lean = getRecommendedMarket(m, allMatches);
-        if (!lean) {
-          missed.push(`${label} (no lean)`);
-          continue;
-        }
-        const sporty = leanToSporty(lean.key);
-        if (!sporty) {
-          missed.push(`${label} (unknown market)`);
-          continue;
-        }
-        if (!ev) {
-          missed.push(label);
-          continue;
-        }
-        const odd =
-          ev.odds &&
-          ev.odds[sporty.marketId + "|" + (sporty.specifier || "") + "|" + sporty.outcomeId];
-        if (odd) combined *= odd;
-        const outcome = { eventId: ev.eventId, marketId: sporty.marketId, outcomeId: sporty.outcomeId };
-        if (sporty.specifier) outcome.specifier = sporty.specifier;
-        outcomes.push(outcome);
       }
 
       setSkipped(missed);
+      setBookedLines(bookedLabels);
 
       if (outcomes.length === 0) {
-        const notOffered = missed.filter((x) => x.includes("not offered")).length;
-        const below = missed.filter((x) => x.includes("is below")).length;
         throw new Error(
-          "No match qualified. " +
-            (notOffered ? notOffered + " not offered on SportyBet. " : "") +
-            (below ? below + " below " + minProb + "%. " : "") +
-            "Try another market" +
-            (below ? " or a lower percentage" : "") +
-            "."
+          isHandicap ? emptyHandicapMessage(missed, target) : emptySlipMessage(missed, minProb)
         );
       }
 
@@ -129,7 +153,11 @@ export default function BookToday({ matches, allMatches }) {
       const booked = await bookRes.json();
       if (!booked.ok) throw new Error(booked.message || "SportyBet rejected the slip");
 
-      setSummary(`${outcomes.length} picks · combined odds ~${combined.toFixed(2)}`);
+      setSummary(
+        isHandicap
+          ? handicapSummary(outcomes.length, combined)
+          : outcomes.length + " picks · combined odds ~" + combined.toFixed(2)
+      );
       setCode(booked.shareCode);
       setUrl(booked.shareURL);
       setStatus("done");
@@ -151,7 +179,29 @@ export default function BookToday({ matches, allMatches }) {
             {o.label}
           </option>
         ))}
+        <option value="handicap">Handicap</option>
       </select>
+
+      {isHandicap && (
+        <div style={styles.row}>
+          <span>At least</span>
+          <input
+            type="number"
+            min="60"
+            max="95"
+            step="1"
+            value={target}
+            onChange={(e) => setHandicapTarget(Number(e.target.value) || 80)}
+            style={styles.num}
+          />
+          <span>%</span>
+        </div>
+      )}
+      {isHandicap && (
+        <p style={styles.note}>
+          Smallest +1 to +5 on the side the model favours. A line SportyBet does not price is skipped.
+        </p>
+      )}
 
       {option && (
         <div style={styles.row}>
@@ -181,6 +231,8 @@ export default function BookToday({ matches, allMatches }) {
       >
         {status === "loading"
           ? "Booking…"
+          : isHandicap
+          ? "Book Handicap on SportyBet NG"
           : option
           ? `Book ${option.label} on SportyBet NG`
           : "Book All Today on SportyBet NG"}
@@ -190,6 +242,9 @@ export default function BookToday({ matches, allMatches }) {
         <div style={styles.result}>
           <div style={styles.code}>{code}</div>
           <div style={styles.summary}>{summary}</div>
+          {bookedLines.length > 0 && (
+            <div style={styles.skip}>{bookedLines.join(", ")}</div>
+          )}
           <a href={url} style={styles.link} target="_blank" rel="noreferrer">
             Open slip on SportyBet
           </a>
