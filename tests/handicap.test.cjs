@@ -8,6 +8,7 @@ const {
   europeanQuote,
   asianHalfQuote,
   feedHasHandicapPrices,
+  favouredSide,
 } = require("../src/engine/handicap.cjs");
 
 // A tiny grid: 50% 1-0, 30% 0-0, 20% 0-1. Values are probabilities.
@@ -30,6 +31,23 @@ test("Asian +1 pushes on a one-goal loss and that push is not a cover", () => {
   assert.ok(Math.abs(split.win - 0.8) < 1e-9);
   assert.ok(Math.abs(split.push - 0.2) < 1e-9);
   assert.ok(split.lose < 1e-9);
+});
+
+test("the favoured side is the one with more wins on the grid", () => {
+  assert.equal(favouredSide(matrix), "home");
+  const awayHeavy = [
+    [0.1, 0.55],
+    [0.15, 0.2],
+  ];
+  assert.equal(favouredSide(awayHeavy), "away");
+  assert.equal(favouredSide([]), null);
+  assert.equal(
+    favouredSide([
+      [30, 20],
+      [50, 0],
+    ]),
+    "home"
+  );
 });
 
 test("the smallest line that reaches 80% is chosen", () => {

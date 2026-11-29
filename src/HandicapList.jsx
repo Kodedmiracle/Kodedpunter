@@ -45,8 +45,13 @@ function rowsForMatch(match, target, events) {
   return rows;
 }
 
-export default function HandicapList({ matches, events }) {
-  const [target, setTarget] = useState(80);
+export default function HandicapList({ matches, events, target: targetProp, onTargetChange }) {
+  const [innerTarget, setInnerTarget] = useState(80);
+  const target = targetProp == null ? innerTarget : targetProp;
+  function setTarget(next) {
+    if (onTargetChange) onTargetChange(next);
+    else setInnerTarget(next);
+  }
   const { toggleLeg, isSelected } = useSlip();
   const pricesKnown = Array.isArray(events);
   const feedHasPrices = feedHasHandicapPrices(events);
