@@ -1,528 +1,6 @@
 [
   {
     "competition": "NBA",
-    "matchId": 1618944,
-    "homeTeam": "Portland Trail Blazers",
-    "awayTeam": "Minnesota Timberwolves",
-    "homeCrest": "https://highlightly.net/nba/images/teams/31.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/41.png",
-    "kickoff": "2026-12-02T04:00:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 2.1,
-        "formMargin": 2.1,
-        "homeForm": {
-          "ppg": 113.6,
-          "oppPpg": 104.4,
-          "wins": 4,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 116.8,
-          "oppPpg": 105.8,
-          "wins": 4,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 114,
-        "away": 111.9,
-        "total": 225.8
-      },
-      "moneyline": {
-        "home": {
-          "probability": 57.3,
-          "confidence": "NO BET"
-        },
-        "away": {
-          "probability": 42.7,
-          "confidence": "NO BET"
-        }
-      },
-      "totalPoints": {
-        "line": 226,
-        "projected": 225.8,
-        "over": {
-          "probability": 49.6,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 50.4,
-          "confidence": "LOW"
-        },
-        "side": "Under",
-        "probability": 50.4,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618945,
-    "homeTeam": "Golden State Warriors",
-    "awayTeam": "Utah Jazz",
-    "homeCrest": "https://highlightly.net/nba/images/teams/43.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/45.png",
-    "kickoff": "2026-12-02T03:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 4.9,
-        "formMargin": 3.5,
-        "homeForm": {
-          "ppg": 102.8,
-          "oppPpg": 108.4,
-          "wins": 3,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 105.6,
-          "oppPpg": 112.2,
-          "wins": 1,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 113.8,
-        "away": 109.4,
-        "total": 223.2
-      },
-      "moneyline": {
-        "home": {
-          "probability": 65,
-          "confidence": "MEDIUM"
-        },
-        "away": {
-          "probability": 35,
-          "confidence": "LOW"
-        }
-      },
-      "totalPoints": {
-        "line": 223,
-        "projected": 223.2,
-        "over": {
-          "probability": 50.5,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 49.5,
-          "confidence": "LOW"
-        },
-        "side": "Over",
-        "probability": 50.5,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618943,
-    "homeTeam": "Phoenix Suns",
-    "awayTeam": "LA Clippers",
-    "homeCrest": "https://highlightly.net/nba/images/teams/46.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/30.png",
-    "kickoff": "2026-12-02T02:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 4.5,
-        "formMargin": 6.4,
-        "homeForm": {
-          "ppg": 110.4,
-          "oppPpg": 112.2,
-          "wins": 2,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 101.6,
-          "oppPpg": 110.2,
-          "wins": 0,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 115.4,
-        "away": 110.2,
-        "total": 225.6
-      },
-      "moneyline": {
-        "home": {
-          "probability": 67.9,
-          "confidence": "MEDIUM"
-        },
-        "away": {
-          "probability": 32.1,
-          "confidence": "LOW"
-        }
-      },
-      "totalPoints": {
-        "line": 225.5,
-        "projected": 225.6,
-        "over": {
-          "probability": 50.1,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 49.9,
-          "confidence": "LOW"
-        },
-        "side": "Over",
-        "probability": 50.1,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618942,
-    "homeTeam": "Houston Rockets",
-    "awayTeam": "Toronto Raptors",
-    "homeCrest": "https://highlightly.net/nba/images/teams/28.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/34.png",
-    "kickoff": "2026-12-02T01:30:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
-      "risks": [
-        "Houston Rockets is on a back-to-back"
-      ],
-      "evidence": {
-        "seasonMargin": 5.2,
-        "formMargin": 5.7,
-        "homeForm": {
-          "ppg": 119.4,
-          "oppPpg": 107.8,
-          "wins": 4,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 111.4,
-          "oppPpg": 105.2,
-          "wins": 3,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 115.2,
-        "away": 111.8,
-        "total": 227
-      },
-      "moneyline": {
-        "home": {
-          "probability": 61.9,
-          "confidence": "NO BET"
-        },
-        "away": {
-          "probability": 38.1,
-          "confidence": "NO BET"
-        }
-      },
-      "totalPoints": {
-        "line": 227,
-        "projected": 227,
-        "over": {
-          "probability": 49.9,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 50.1,
-          "confidence": "LOW"
-        },
-        "side": "Under",
-        "probability": 50.1,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618941,
-    "homeTeam": "Chicago Bulls",
-    "awayTeam": "New York Knicks",
-    "homeCrest": "https://highlightly.net/nba/images/teams/27.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/26.png",
-    "kickoff": "2026-12-02T01:00:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 0.1,
-        "formMargin": 3.7,
-        "homeForm": {
-          "ppg": 115.2,
-          "oppPpg": 113.8,
-          "wins": 3,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 108.8,
-          "oppPpg": 108.8,
-          "wins": 3,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 114.6,
-        "away": 113.1,
-        "total": 227.7
-      },
-      "moneyline": {
-        "home": {
-          "probability": 55.5,
-          "confidence": "NO BET"
-        },
-        "away": {
-          "probability": 44.5,
-          "confidence": "NO BET"
-        }
-      },
-      "totalPoints": {
-        "line": 227.5,
-        "projected": 227.7,
-        "over": {
-          "probability": 50.5,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 49.5,
-          "confidence": "LOW"
-        },
-        "side": "Over",
-        "probability": 50.5,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618940,
-    "homeTeam": "Miami Heat",
-    "awayTeam": "Atlanta Hawks",
-    "homeCrest": "https://highlightly.net/nba/images/teams/1.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/23.png",
-    "kickoff": "2026-12-02T00:30:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "season stats and recent form disagree",
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 2.2,
-        "formMargin": -0.6,
-        "homeForm": {
-          "ppg": 119.2,
-          "oppPpg": 115.6,
-          "wins": 4,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 110.8,
-          "oppPpg": 100,
-          "wins": 5,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 115.4,
-        "away": 114.4,
-        "total": 229.8
-      },
-      "moneyline": {
-        "home": {
-          "probability": 53.8,
-          "confidence": "NO BET"
-        },
-        "away": {
-          "probability": 46.2,
-          "confidence": "NO BET"
-        }
-      },
-      "totalPoints": {
-        "line": 230,
-        "projected": 229.8,
-        "over": {
-          "probability": 49.5,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 50.5,
-          "confidence": "LOW"
-        },
-        "side": "Under",
-        "probability": 50.5,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618939,
-    "homeTeam": "Philadelphia 76ers",
-    "awayTeam": "Memphis Grizzlies",
-    "homeCrest": "https://highlightly.net/nba/images/teams/71.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/42.png",
-    "kickoff": "2026-12-02T00:00:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "season stats and recent form disagree",
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 0.9,
-        "formMargin": -0.3,
-        "homeForm": {
-          "ppg": 111.6,
-          "oppPpg": 115.8,
-          "wins": 3,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 107.2,
-          "oppPpg": 104.8,
-          "wins": 3,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 113.7,
-        "away": 113.3,
-        "total": 226.9
-      },
-      "moneyline": {
-        "home": {
-          "probability": 51.5,
-          "confidence": "NO BET"
-        },
-        "away": {
-          "probability": 48.5,
-          "confidence": "NO BET"
-        }
-      },
-      "totalPoints": {
-        "line": 227,
-        "projected": 226.9,
-        "over": {
-          "probability": 49.8,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 50.2,
-          "confidence": "LOW"
-        },
-        "side": "Under",
-        "probability": 50.2,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1618938,
-    "homeTeam": "Cleveland Cavaliers",
-    "awayTeam": "Indiana Pacers",
-    "homeCrest": "https://highlightly.net/nba/images/teams/35.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/36.png",
-    "kickoff": "2026-12-02T00:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 4.2,
-        "formMargin": 3.4,
-        "homeForm": {
-          "ppg": 115.6,
-          "oppPpg": 122,
-          "wins": 1,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 108.8,
-          "oppPpg": 116,
-          "wins": 1,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 118.2,
-        "away": 114.3,
-        "total": 232.5
-      },
-      "moneyline": {
-        "home": {
-          "probability": 63.6,
-          "confidence": "MEDIUM"
-        },
-        "away": {
-          "probability": 36.4,
-          "confidence": "LOW"
-        }
-      },
-      "totalPoints": {
-        "line": 232.5,
-        "projected": 232.5,
-        "over": {
-          "probability": 50,
-          "confidence": "LOW"
-        },
-        "under": {
-          "probability": 50,
-          "confidence": "LOW"
-        },
-        "side": "Over",
-        "probability": 50,
-        "confidence": "LOW"
-      }
-    }
-  },
-  {
-    "competition": "NBA",
     "matchId": 1623005,
     "homeTeam": "LA Clippers",
     "awayTeam": "Minnesota Timberwolves",
@@ -530,21 +8,21 @@
     "awayCrest": "https://highlightly.net/nba/images/teams/41.png",
     "kickoff": "2026-12-03T03:30:00.000Z",
     "prediction": {
-      "noBet": false,
-      "noBetReason": null,
+      "noBet": true,
+      "noBetReason": "projected gap is under 3.5 points",
       "risks": [],
       "evidence": {
-        "seasonMargin": -1.9,
-        "formMargin": -6.8,
+        "seasonMargin": -1.7,
+        "formMargin": -4.8,
         "homeForm": {
-          "ppg": 101.6,
-          "oppPpg": 110.2,
-          "wins": 0,
+          "ppg": 102.4,
+          "oppPpg": 107,
+          "wins": 1,
           "games": 5
         },
         "awayForm": {
-          "ppg": 116.8,
-          "oppPpg": 105.8,
+          "ppg": 118.6,
+          "oppPpg": 107.6,
           "wins": 4,
           "games": 5
         },
@@ -555,33 +33,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 110.3,
-        "away": 114.2,
-        "total": 224.5
+        "home": 110.7,
+        "away": 113.7,
+        "total": 224.4
       },
       "moneyline": {
         "home": {
-          "probability": 36.6,
-          "confidence": "LOW"
+          "probability": 39.7,
+          "confidence": "NO BET"
         },
         "away": {
-          "probability": 63.4,
-          "confidence": "MEDIUM"
+          "probability": 60.3,
+          "confidence": "NO BET"
         }
       },
       "totalPoints": {
         "line": 224.5,
-        "projected": 224.5,
+        "projected": 224.4,
         "over": {
-          "probability": 50,
+          "probability": 49.7,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50,
+          "probability": 50.3,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50,
+        "side": "Under",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -597,14 +75,16 @@
     "prediction": {
       "noBet": false,
       "noBetReason": null,
-      "risks": [],
+      "risks": [
+        "Phoenix Suns is on a back-to-back"
+      ],
       "evidence": {
-        "seasonMargin": 6.2,
-        "formMargin": 8.1,
+        "seasonMargin": 6.1,
+        "formMargin": 6.1,
         "homeForm": {
-          "ppg": 110.4,
-          "oppPpg": 112.2,
-          "wins": 2,
+          "ppg": 107,
+          "oppPpg": 112.8,
+          "wins": 1,
           "games": 5
         },
         "awayForm": {
@@ -620,33 +100,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 117,
-        "away": 110.1,
-        "total": 227.1
+        "home": 115.1,
+        "away": 111.1,
+        "total": 226.2
       },
       "moneyline": {
         "home": {
-          "probability": 73,
-          "confidence": "HIGH"
+          "probability": 64.2,
+          "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 27,
+          "probability": 35.8,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 227,
-        "projected": 227.1,
+        "line": 226,
+        "projected": 226.2,
         "over": {
-          "probability": 50.3,
+          "probability": 50.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.7,
+          "probability": 49.5,
           "confidence": "LOW"
         },
         "side": "Over",
-        "probability": 50.3,
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -662,10 +142,12 @@
     "prediction": {
       "noBet": false,
       "noBetReason": null,
-      "risks": [],
+      "risks": [
+        "Toronto Raptors is on a back-to-back"
+      ],
       "evidence": {
-        "seasonMargin": 5.6,
-        "formMargin": 2.7,
+        "seasonMargin": 5.7,
+        "formMargin": 2.8,
         "homeForm": {
           "ppg": 116.8,
           "oppPpg": 111.2,
@@ -673,8 +155,8 @@
           "games": 5
         },
         "awayForm": {
-          "ppg": 111.4,
-          "oppPpg": 105.2,
+          "ppg": 114.4,
+          "oppPpg": 108.4,
           "wins": 3,
           "games": 5
         },
@@ -685,33 +167,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 115.5,
-        "away": 111.1,
-        "total": 226.6
+        "home": 117.2,
+        "away": 110.6,
+        "total": 227.8
       },
       "moneyline": {
         "home": {
-          "probability": 65.4,
-          "confidence": "MEDIUM"
+          "probability": 71.8,
+          "confidence": "HIGH"
         },
         "away": {
-          "probability": 34.6,
+          "probability": 28.2,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 226.5,
-        "projected": 226.6,
+        "line": 228,
+        "projected": 227.8,
         "over": {
-          "probability": 50.1,
+          "probability": 49.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.9,
+          "probability": 50.5,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50.1,
+        "side": "Under",
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -729,18 +211,18 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 5.3,
-        "formMargin": 12,
+        "seasonMargin": 5,
+        "formMargin": 8.4,
         "homeForm": {
-          "ppg": 110.8,
-          "oppPpg": 100,
-          "wins": 5,
+          "ppg": 107.4,
+          "oppPpg": 98.6,
+          "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 108.8,
-          "oppPpg": 116,
-          "wins": 1,
+          "ppg": 109.8,
+          "oppPpg": 111.8,
+          "wins": 2,
           "games": 5
         },
         "notChecked": [
@@ -750,33 +232,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 116.9,
+        "home": 115.2,
         "away": 108.9,
-        "total": 225.9
+        "total": 224.1
       },
       "moneyline": {
         "home": {
-          "probability": 75.8,
-          "confidence": "HIGH"
+          "probability": 71.3,
+          "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 24.2,
+          "probability": 28.7,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 226,
-        "projected": 225.9,
+        "line": 224,
+        "projected": 224.1,
         "over": {
-          "probability": 49.7,
+          "probability": 50.2,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.3,
+          "probability": 49.8,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.3,
+        "side": "Over",
+        "probability": 50.2,
         "confidence": "LOW"
       }
     }
@@ -816,8 +298,8 @@
       },
       "expectedPoints": {
         "home": 117.5,
-        "away": 111.6,
-        "total": 229.1
+        "away": 111.5,
+        "total": 229
       },
       "moneyline": {
         "home": {
@@ -831,17 +313,17 @@
       },
       "totalPoints": {
         "line": 229,
-        "projected": 229.1,
+        "projected": 229,
         "over": {
-          "probability": 50.2,
+          "probability": 50,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.8,
+          "probability": 50,
           "confidence": "LOW"
         },
         "side": "Over",
-        "probability": 50.2,
+        "probability": 50,
         "confidence": "LOW"
       }
     }
@@ -859,7 +341,7 @@
       "noBetReason": "projected gap is under 3.5 points",
       "risks": [],
       "evidence": {
-        "seasonMargin": -0.8,
+        "seasonMargin": -0.6,
         "formMargin": -0.8,
         "homeForm": {
           "ppg": 107.4,
@@ -881,32 +363,32 @@
       },
       "expectedPoints": {
         "home": 112.1,
-        "away": 112.9,
-        "total": 225
+        "away": 112.8,
+        "total": 224.9
       },
       "moneyline": {
         "home": {
-          "probability": 47.2,
+          "probability": 47.5,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 52.8,
+          "probability": 52.5,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
         "line": 225,
-        "projected": 225,
+        "projected": 224.9,
         "over": {
-          "probability": 50,
+          "probability": 49.7,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50,
+          "probability": 50.3,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50,
+        "side": "Under",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -922,10 +404,12 @@
     "prediction": {
       "noBet": true,
       "noBetReason": "season stats and recent form disagree",
-      "risks": [],
+      "risks": [
+        "New York Knicks is on a back-to-back"
+      ],
       "evidence": {
         "seasonMargin": -1.1,
-        "formMargin": 2.8,
+        "formMargin": 3.5,
         "homeForm": {
           "ppg": 112.4,
           "oppPpg": 112.8,
@@ -933,9 +417,9 @@
           "games": 5
         },
         "awayForm": {
-          "ppg": 108.8,
-          "oppPpg": 108.8,
-          "wins": 3,
+          "ppg": 112.8,
+          "oppPpg": 114.2,
+          "wins": 2,
           "games": 5
         },
         "notChecked": [
@@ -945,23 +429,23 @@
         ]
       },
       "expectedPoints": {
-        "home": 113.1,
-        "away": 112.6,
-        "total": 225.7
+        "home": 115.2,
+        "away": 112.4,
+        "total": 227.7
       },
       "moneyline": {
         "home": {
-          "probability": 51.6,
+          "probability": 59.8,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 48.4,
+          "probability": 40.2,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
-        "line": 225.5,
-        "projected": 225.7,
+        "line": 227.5,
+        "projected": 227.7,
         "over": {
           "probability": 50.4,
           "confidence": "LOW"
@@ -1028,14 +512,14 @@
         "line": 223,
         "projected": 223,
         "over": {
-          "probability": 50.1,
-          "confidence": "LOW"
-        },
-        "under": {
           "probability": 49.9,
           "confidence": "LOW"
         },
-        "side": "Over",
+        "under": {
+          "probability": 50.1,
+          "confidence": "LOW"
+        },
+        "side": "Under",
         "probability": 50.1,
         "confidence": "LOW"
       }
@@ -1093,15 +577,15 @@
         "line": 220.5,
         "projected": 220.3,
         "over": {
-          "probability": 49.6,
+          "probability": 49.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.4,
+          "probability": 50.5,
           "confidence": "LOW"
         },
         "side": "Under",
-        "probability": 50.4,
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -1117,13 +601,15 @@
     "prediction": {
       "noBet": true,
       "noBetReason": "projected gap is under 3.5 points",
-      "risks": [],
+      "risks": [
+        "Philadelphia 76ers is on a back-to-back"
+      ],
       "evidence": {
-        "seasonMargin": 3.4,
-        "formMargin": 3.5,
+        "seasonMargin": 3.5,
+        "formMargin": 3.8,
         "homeForm": {
-          "ppg": 111.6,
-          "oppPpg": 115.8,
+          "ppg": 105.8,
+          "oppPpg": 109.4,
           "wins": 3,
           "games": 5
         },
@@ -1140,33 +626,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 117.6,
-        "away": 114.2,
-        "total": 231.8
+        "home": 115.3,
+        "away": 113.7,
+        "total": 229.1
       },
       "moneyline": {
         "home": {
-          "probability": 62.1,
+          "probability": 55.8,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 37.9,
+          "probability": 44.2,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
-        "line": 232,
-        "projected": 231.8,
+        "line": 229,
+        "projected": 229.1,
         "over": {
-          "probability": 49.4,
+          "probability": 50.1,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.6,
+          "probability": 49.9,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.6,
+        "side": "Over",
+        "probability": 50.1,
         "confidence": "LOW"
       }
     }
@@ -1180,12 +666,14 @@
     "awayCrest": "https://highlightly.net/nba/images/teams/42.png",
     "kickoff": "2026-12-03T00:00:00.000Z",
     "prediction": {
-      "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
-      "risks": [],
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "Memphis Grizzlies is on a back-to-back"
+      ],
       "evidence": {
-        "seasonMargin": 2.2,
-        "formMargin": 4.7,
+        "seasonMargin": 2.4,
+        "formMargin": 4.4,
         "homeForm": {
           "ppg": 105.4,
           "oppPpg": 99.6,
@@ -1193,8 +681,8 @@
           "games": 5
         },
         "awayForm": {
-          "ppg": 107.2,
-          "oppPpg": 104.8,
+          "ppg": 107.6,
+          "oppPpg": 104.6,
           "wins": 3,
           "games": 5
         },
@@ -1205,33 +693,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 112.2,
-        "away": 108.9,
-        "total": 221.1
+        "home": 113,
+        "away": 107.8,
+        "total": 220.9
       },
       "moneyline": {
         "home": {
-          "probability": 61.2,
-          "confidence": "NO BET"
+          "probability": 67.7,
+          "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 38.8,
-          "confidence": "NO BET"
+          "probability": 32.3,
+          "confidence": "LOW"
         }
       },
       "totalPoints": {
         "line": 221,
-        "projected": 221.1,
+        "projected": 220.9,
         "over": {
-          "probability": 50.2,
+          "probability": 49.7,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.8,
+          "probability": 50.3,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50.2,
+        "side": "Under",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -1249,18 +737,18 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 7.1,
-        "formMargin": 10.9,
+        "seasonMargin": 6.8,
+        "formMargin": 8.7,
         "homeForm": {
-          "ppg": 113.6,
-          "oppPpg": 104.4,
+          "ppg": 115.2,
+          "oppPpg": 107.6,
           "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 105.6,
-          "oppPpg": 112.2,
-          "wins": 1,
+          "ppg": 108.2,
+          "oppPpg": 112,
+          "wins": 2,
           "games": 5
         },
         "notChecked": [
@@ -1270,33 +758,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 116.9,
-        "away": 108.3,
-        "total": 225.1
+        "home": 117,
+        "away": 109.5,
+        "total": 226.5
       },
       "moneyline": {
         "home": {
-          "probability": 77.4,
+          "probability": 74.6,
           "confidence": "HIGH"
         },
         "away": {
-          "probability": 22.6,
+          "probability": 25.4,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 225,
-        "projected": 225.1,
+        "line": 226.5,
+        "projected": 226.5,
         "over": {
-          "probability": 50.3,
+          "probability": 49.9,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.7,
+          "probability": 50.1,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50.3,
+        "side": "Under",
+        "probability": 50.1,
         "confidence": "LOW"
       }
     }
@@ -1314,16 +802,16 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 1.4,
-        "formMargin": 6.9,
+        "seasonMargin": 1.7,
+        "formMargin": 9.3,
         "homeForm": {
-          "ppg": 115.2,
-          "oppPpg": 113.8,
-          "wins": 3,
+          "ppg": 121,
+          "oppPpg": 117.6,
+          "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 115.6,
+          "ppg": 112.8,
           "oppPpg": 122,
           "wins": 1,
           "games": 5
@@ -1335,33 +823,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 119.4,
-        "away": 115.8,
-        "total": 235.3
+        "home": 120.7,
+        "away": 115.9,
+        "total": 236.6
       },
       "moneyline": {
         "home": {
-          "probability": 62.5,
+          "probability": 66.3,
           "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 37.5,
+          "probability": 33.7,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 235.5,
-        "projected": 235.3,
+        "line": 236.5,
+        "projected": 236.6,
         "over": {
-          "probability": 49.4,
+          "probability": 50.3,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.6,
+          "probability": 49.7,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.6,
+        "side": "Over",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -1379,11 +867,11 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 5.3,
-        "formMargin": 7.6,
+        "seasonMargin": 5.4,
+        "formMargin": 7.4,
         "homeForm": {
-          "ppg": 119.2,
-          "oppPpg": 115.6,
+          "ppg": 112.8,
+          "oppPpg": 109.6,
           "wins": 4,
           "games": 5
         },
@@ -1400,33 +888,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 118.3,
-        "away": 112,
-        "total": 230.3
+        "home": 116.9,
+        "away": 110.7,
+        "total": 227.5
       },
       "moneyline": {
         "home": {
-          "probability": 70.8,
+          "probability": 70.7,
           "confidence": "HIGH"
         },
         "away": {
-          "probability": 29.2,
+          "probability": 29.3,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 230.5,
-        "projected": 230.3,
+        "line": 227.5,
+        "projected": 227.5,
         "over": {
-          "probability": 49.5,
+          "probability": 50.1,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.5,
+          "probability": 49.9,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.5,
+        "side": "Over",
+        "probability": 50.1,
         "confidence": "LOW"
       }
     }
@@ -1483,15 +971,15 @@
         "line": 228,
         "projected": 227.8,
         "over": {
-          "probability": 49.6,
+          "probability": 49.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.4,
+          "probability": 50.5,
           "confidence": "LOW"
         },
         "side": "Under",
-        "probability": 50.4,
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -1509,17 +997,17 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 3.8,
-        "formMargin": 10.5,
+        "seasonMargin": 3.6,
+        "formMargin": 9.2,
         "homeForm": {
-          "ppg": 110.8,
-          "oppPpg": 100,
-          "wins": 5,
+          "ppg": 107.4,
+          "oppPpg": 98.6,
+          "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 111.6,
-          "oppPpg": 115.8,
+          "ppg": 105.8,
+          "oppPpg": 109.4,
           "wins": 3,
           "games": 5
         },
@@ -1530,33 +1018,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 116.5,
-        "away": 110,
-        "total": 226.5
+        "home": 114.3,
+        "away": 108.4,
+        "total": 222.6
       },
       "moneyline": {
         "home": {
-          "probability": 71.6,
-          "confidence": "HIGH"
+          "probability": 69.8,
+          "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 28.4,
+          "probability": 30.2,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 226.5,
-        "projected": 226.5,
+        "line": 222.5,
+        "projected": 222.6,
         "over": {
-          "probability": 49.9,
+          "probability": 50.3,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.1,
+          "probability": 49.7,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.1,
+        "side": "Over",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -1574,12 +1062,12 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 6.2,
-        "formMargin": 5.8,
+        "seasonMargin": 6.1,
+        "formMargin": 5.1,
         "homeForm": {
-          "ppg": 108.8,
-          "oppPpg": 108.8,
-          "wins": 3,
+          "ppg": 112.8,
+          "oppPpg": 114.2,
+          "wins": 2,
           "games": 5
         },
         "awayForm": {
@@ -1595,23 +1083,23 @@
         ]
       },
       "expectedPoints": {
-        "home": 114.5,
-        "away": 108.4,
-        "total": 222.9
+        "home": 115.3,
+        "away": 109.6,
+        "total": 224.9
       },
       "moneyline": {
         "home": {
-          "probability": 70.4,
-          "confidence": "HIGH"
+          "probability": 69.4,
+          "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 29.6,
+          "probability": 30.6,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 223,
-        "projected": 222.9,
+        "line": 225,
+        "projected": 224.9,
         "over": {
           "probability": 49.8,
           "confidence": "LOW"
@@ -1636,13 +1124,13 @@
     "kickoff": "2026-12-06T23:00:00.000Z",
     "prediction": {
       "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
+      "noBetReason": "season stats and recent form disagree",
       "risks": [],
       "evidence": {
-        "seasonMargin": 3.8,
-        "formMargin": 0.2,
+        "seasonMargin": 3.6,
+        "formMargin": -1.2,
         "homeForm": {
-          "ppg": 115.6,
+          "ppg": 112.8,
           "oppPpg": 122,
           "wins": 1,
           "games": 5
@@ -1660,33 +1148,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 115.1,
+        "home": 114.5,
         "away": 112.8,
-        "total": 227.9
+        "total": 227.3
       },
       "moneyline": {
         "home": {
-          "probability": 58.3,
+          "probability": 55.9,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 41.7,
+          "probability": 44.1,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
-        "line": 228,
-        "projected": 227.9,
+        "line": 227.5,
+        "projected": 227.3,
         "over": {
-          "probability": 49.9,
+          "probability": 49.6,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.1,
+          "probability": 50.4,
           "confidence": "LOW"
         },
         "side": "Under",
-        "probability": 50.1,
+        "probability": 50.4,
         "confidence": "LOW"
       }
     }
@@ -1701,15 +1189,15 @@
     "kickoff": "2026-12-06T22:00:00.000Z",
     "prediction": {
       "noBet": true,
-      "noBetReason": "season stats and recent form disagree",
+      "noBetReason": "projected gap is under 3.5 points",
       "risks": [],
       "evidence": {
-        "seasonMargin": 3.8,
-        "formMargin": -0.1,
+        "seasonMargin": 3.9,
+        "formMargin": 1.3,
         "homeForm": {
-          "ppg": 105.6,
-          "oppPpg": 112.2,
-          "wins": 1,
+          "ppg": 108.2,
+          "oppPpg": 112,
+          "wins": 2,
           "games": 5
         },
         "awayForm": {
@@ -1725,33 +1213,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 114.7,
-        "away": 112.5,
-        "total": 227.2
+        "home": 115.3,
+        "away": 112.4,
+        "total": 227.7
       },
       "moneyline": {
         "home": {
-          "probability": 58,
+          "probability": 60.1,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 42,
+          "probability": 39.9,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
-        "line": 227,
-        "projected": 227.2,
+        "line": 227.5,
+        "projected": 227.7,
         "over": {
-          "probability": 50.6,
+          "probability": 50.4,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.4,
+          "probability": 49.6,
           "confidence": "LOW"
         },
         "side": "Over",
-        "probability": 50.6,
+        "probability": 50.4,
         "confidence": "LOW"
       }
     }
@@ -1769,18 +1257,18 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 6.2,
-        "formMargin": 9.7,
+        "seasonMargin": 6.3,
+        "formMargin": 13.1,
         "homeForm": {
-          "ppg": 119.4,
-          "oppPpg": 107.8,
-          "wins": 4,
+          "ppg": 118.4,
+          "oppPpg": 104,
+          "wins": 5,
           "games": 5
         },
         "awayForm": {
-          "ppg": 110.4,
-          "oppPpg": 112.2,
-          "wins": 2,
+          "ppg": 107,
+          "oppPpg": 112.8,
+          "wins": 1,
           "games": 5
         },
         "notChecked": [
@@ -1790,33 +1278,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 118.3,
-        "away": 110.7,
-        "total": 228.9
+        "home": 118.1,
+        "away": 109.1,
+        "total": 227.2
       },
       "moneyline": {
         "home": {
-          "probability": 74.7,
+          "probability": 78.4,
           "confidence": "HIGH"
         },
         "away": {
-          "probability": 25.3,
+          "probability": 21.6,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 229,
-        "projected": 228.9,
+        "line": 227,
+        "projected": 227.2,
         "over": {
-          "probability": 49.9,
+          "probability": 50.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.1,
+          "probability": 49.5,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.1,
+        "side": "Over",
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -1835,16 +1323,16 @@
       "risks": [],
       "evidence": {
         "seasonMargin": 2.5,
-        "formMargin": 6.4,
+        "formMargin": 5.3,
         "homeForm": {
-          "ppg": 113.6,
-          "oppPpg": 104.4,
+          "ppg": 115.2,
+          "oppPpg": 107.6,
           "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 107.2,
-          "oppPpg": 104.8,
+          "ppg": 107.6,
+          "oppPpg": 104.6,
           "wins": 3,
           "games": 5
         },
@@ -1855,33 +1343,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 114.5,
-        "away": 110.4,
-        "total": 225
+        "home": 114.6,
+        "away": 111,
+        "total": 225.6
       },
       "moneyline": {
         "home": {
-          "probability": 64.2,
+          "probability": 62.7,
           "confidence": "MEDIUM"
         },
         "away": {
-          "probability": 35.8,
+          "probability": 37.3,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 225,
-        "projected": 225,
+        "line": 225.5,
+        "projected": 225.6,
         "over": {
-          "probability": 49.9,
+          "probability": 50.3,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.1,
+          "probability": 49.7,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.1,
+        "side": "Over",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -1920,9 +1408,9 @@
         ]
       },
       "expectedPoints": {
-        "home": 110.7,
+        "home": 110.6,
         "away": 107.6,
-        "total": 218.3
+        "total": 218.2
       },
       "moneyline": {
         "home": {
@@ -1935,18 +1423,18 @@
         }
       },
       "totalPoints": {
-        "line": 218.5,
-        "projected": 218.3,
+        "line": 218,
+        "projected": 218.2,
         "over": {
-          "probability": 49.4,
+          "probability": 50.5,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.6,
+          "probability": 49.5,
           "confidence": "LOW"
         },
-        "side": "Under",
-        "probability": 50.6,
+        "side": "Over",
+        "probability": 50.5,
         "confidence": "LOW"
       }
     }
@@ -1985,9 +1473,9 @@
         ]
       },
       "expectedPoints": {
-        "home": 118.3,
+        "home": 118.2,
         "away": 111.7,
-        "total": 230
+        "total": 229.9
       },
       "moneyline": {
         "home": {
@@ -2001,17 +1489,17 @@
       },
       "totalPoints": {
         "line": 230,
-        "projected": 230,
+        "projected": 229.9,
         "over": {
-          "probability": 50,
+          "probability": 49.8,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50,
+          "probability": 50.2,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50,
+        "side": "Under",
+        "probability": 50.2,
         "confidence": "LOW"
       }
     }
@@ -2068,15 +1556,15 @@
         "line": 224.5,
         "projected": 224.7,
         "over": {
-          "probability": 50.6,
+          "probability": 50.4,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.4,
+          "probability": 49.6,
           "confidence": "LOW"
         },
         "side": "Over",
-        "probability": 50.6,
+        "probability": 50.4,
         "confidence": "LOW"
       }
     }
@@ -2094,18 +1582,18 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 7.9,
-        "formMargin": 12.8,
+        "seasonMargin": 7.7,
+        "formMargin": 10.8,
         "homeForm": {
-          "ppg": 116.8,
-          "oppPpg": 105.8,
+          "ppg": 118.6,
+          "oppPpg": 107.6,
           "wins": 4,
           "games": 5
         },
         "awayForm": {
-          "ppg": 101.6,
-          "oppPpg": 110.2,
-          "wins": 0,
+          "ppg": 102.4,
+          "oppPpg": 107,
+          "wins": 1,
           "games": 5
         },
         "notChecked": [
@@ -2115,33 +1603,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 117.2,
-        "away": 107.3,
-        "total": 224.5
+        "home": 116.7,
+        "away": 107.7,
+        "total": 224.4
       },
       "moneyline": {
         "home": {
-          "probability": 80.3,
+          "probability": 78.2,
           "confidence": "HIGH"
         },
         "away": {
-          "probability": 19.7,
+          "probability": 21.8,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
         "line": 224.5,
-        "projected": 224.5,
+        "projected": 224.4,
         "over": {
-          "probability": 50,
+          "probability": 49.7,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50,
+          "probability": 50.3,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50,
+        "side": "Under",
+        "probability": 50.3,
         "confidence": "LOW"
       }
     }
@@ -2159,8 +1647,8 @@
       "noBetReason": "projected gap is under 3.5 points",
       "risks": [],
       "evidence": {
-        "seasonMargin": 1.1,
-        "formMargin": 3.7,
+        "seasonMargin": 1.3,
+        "formMargin": 1.3,
         "homeForm": {
           "ppg": 107.4,
           "oppPpg": 111.6,
@@ -2168,8 +1656,8 @@
           "games": 5
         },
         "awayForm": {
-          "ppg": 102.8,
-          "oppPpg": 108.4,
+          "ppg": 105.2,
+          "oppPpg": 106,
           "wins": 3,
           "games": 5
         },
@@ -2180,33 +1668,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 113.8,
-        "away": 111.7,
-        "total": 225.5
+        "home": 113.3,
+        "away": 112,
+        "total": 225.3
       },
       "moneyline": {
         "home": {
-          "probability": 57.5,
+          "probability": 54.6,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 42.5,
+          "probability": 45.4,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
         "line": 225.5,
-        "projected": 225.5,
+        "projected": 225.3,
         "over": {
-          "probability": 50,
+          "probability": 49.6,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50,
+          "probability": 50.4,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50,
+        "side": "Under",
+        "probability": 50.4,
         "confidence": "LOW"
       }
     }
@@ -2224,12 +1712,12 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 3.8,
-        "formMargin": 8.6,
+        "seasonMargin": 3.9,
+        "formMargin": 9.6,
         "homeForm": {
-          "ppg": 115.2,
-          "oppPpg": 113.8,
-          "wins": 3,
+          "ppg": 121,
+          "oppPpg": 117.6,
+          "wins": 4,
           "games": 5
         },
         "awayForm": {
@@ -2245,33 +1733,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 118.7,
-        "away": 113,
-        "total": 231.7
+        "home": 119.9,
+        "away": 113.7,
+        "total": 233.7
       },
       "moneyline": {
         "home": {
-          "probability": 69.3,
-          "confidence": "MEDIUM"
+          "probability": 70.8,
+          "confidence": "HIGH"
         },
         "away": {
-          "probability": 30.7,
+          "probability": 29.2,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 231.5,
-        "projected": 231.7,
+        "line": 233.5,
+        "projected": 233.7,
         "over": {
-          "probability": 50.6,
+          "probability": 50.4,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.4,
+          "probability": 49.6,
           "confidence": "LOW"
         },
         "side": "Over",
-        "probability": 50.6,
+        "probability": 50.4,
         "confidence": "LOW"
       }
     }
@@ -2289,11 +1777,11 @@
       "noBetReason": null,
       "risks": [],
       "evidence": {
-        "seasonMargin": 5.8,
-        "formMargin": 7.3,
+        "seasonMargin": 5.7,
+        "formMargin": 7.2,
         "homeForm": {
-          "ppg": 111.4,
-          "oppPpg": 105.2,
+          "ppg": 114.4,
+          "oppPpg": 108.4,
           "wins": 3,
           "games": 5
         },
@@ -2310,33 +1798,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 114.8,
-        "away": 108.4,
-        "total": 223.1
+        "home": 115.4,
+        "away": 109,
+        "total": 224.4
       },
       "moneyline": {
         "home": {
-          "probability": 71.4,
+          "probability": 71.1,
           "confidence": "HIGH"
         },
         "away": {
-          "probability": 28.6,
+          "probability": 28.9,
           "confidence": "LOW"
         }
       },
       "totalPoints": {
-        "line": 223,
-        "projected": 223.1,
+        "line": 224.5,
+        "projected": 224.4,
         "over": {
-          "probability": 50.3,
+          "probability": 49.8,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 49.7,
+          "probability": 50.2,
           "confidence": "LOW"
         },
-        "side": "Over",
-        "probability": 50.3,
+        "side": "Under",
+        "probability": 50.2,
         "confidence": "LOW"
       }
     }
@@ -2351,20 +1839,20 @@
     "kickoff": "2026-12-08T00:00:00.000Z",
     "prediction": {
       "noBet": true,
-      "noBetReason": "season stats and recent form disagree",
+      "noBetReason": "projected gap is under 3.5 points",
       "risks": [],
       "evidence": {
-        "seasonMargin": 1.5,
-        "formMargin": -2.4,
+        "seasonMargin": 1.7,
+        "formMargin": 0.4,
         "homeForm": {
-          "ppg": 108.8,
-          "oppPpg": 116,
-          "wins": 1,
+          "ppg": 109.8,
+          "oppPpg": 111.8,
+          "wins": 2,
           "games": 5
         },
         "awayForm": {
-          "ppg": 119.2,
-          "oppPpg": 115.6,
+          "ppg": 112.8,
+          "oppPpg": 109.6,
           "wins": 4,
           "games": 5
         },
@@ -2375,33 +1863,33 @@
         ]
       },
       "expectedPoints": {
-        "home": 116.1,
-        "away": 116.2,
-        "total": 232.3
+        "home": 115.1,
+        "away": 113.9,
+        "total": 229
       },
       "moneyline": {
         "home": {
-          "probability": 49.8,
+          "probability": 54.2,
           "confidence": "NO BET"
         },
         "away": {
-          "probability": 50.2,
+          "probability": 45.8,
           "confidence": "NO BET"
         }
       },
       "totalPoints": {
-        "line": 232.5,
-        "projected": 232.3,
+        "line": 229,
+        "projected": 229,
         "over": {
-          "probability": 49.6,
+          "probability": 49.9,
           "confidence": "LOW"
         },
         "under": {
-          "probability": 50.4,
+          "probability": 50.1,
           "confidence": "LOW"
         },
         "side": "Under",
-        "probability": 50.4,
+        "probability": 50.1,
         "confidence": "LOW"
       }
     }
