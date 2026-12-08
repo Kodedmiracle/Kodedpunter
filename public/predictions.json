@@ -110,7 +110,7 @@
         [
           4.7,
           5.6,
-          5.3,
+          5.2,
           2.9,
           1.2,
           0.4,
@@ -546,11 +546,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 57.6,
+          "probability": 57.7,
           "confidence": "MEDIUM"
         },
         "no": {
-          "probability": 42.4,
+          "probability": 42.3,
           "confidence": "LOW"
         }
       },
@@ -603,7 +603,7 @@
         },
         {
           "score": "0-2",
-          "probability": 7.6
+          "probability": 7.5
         },
         {
           "score": "2-1",
@@ -618,7 +618,7 @@
         [
           6.7,
           8.4,
-          7.6,
+          7.5,
           4.1,
           1.6,
           0.5,
@@ -634,7 +634,7 @@
           9.3,
           5,
           2,
-          0.7,
+          0.6,
           0.2,
           0,
           0,
@@ -887,7 +887,7 @@
           7.5,
           5.5,
           2.9,
-          1.2,
+          1.1,
           0.4,
           0.1,
           0,
@@ -1026,7 +1026,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 35.7,
+          "probability": 35.8,
           "confidence": "LOW"
         },
         "draw": {
@@ -1048,7 +1048,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 64.3,
+          "probability": 64.2,
           "confidence": "MEDIUM"
         }
       },
@@ -1064,19 +1064,19 @@
       },
       "overUnder": {
         "over05": {
-          "probability": 88.9,
+          "probability": 89,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 11.1,
+          "probability": 11,
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 68,
+          "probability": 68.1,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 32,
+          "probability": 31.9,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -1103,15 +1103,15 @@
         },
         {
           "score": "0-0",
-          "probability": 11.1
+          "probability": 11
         },
         {
           "score": "1-0",
-          "probability": 10.7
+          "probability": 10.6
         },
         {
           "score": "0-1",
-          "probability": 10.3
+          "probability": 10.2
         },
         {
           "score": "2-1",
@@ -1124,8 +1124,8 @@
       },
       "scoreMatrix": [
         [
-          11.1,
-          10.3,
+          11,
+          10.2,
           6.4,
           2.4,
           0.7,
@@ -1137,7 +1137,7 @@
           0
         ],
         [
-          10.7,
+          10.6,
           14.3,
           7.5,
           2.8,
@@ -1342,11 +1342,11 @@
           "confidence": "LOW"
         },
         "over35": {
-          "probability": 32.4,
+          "probability": 32.5,
           "confidence": "VERY LOW"
         },
         "under35": {
-          "probability": 67.6,
+          "probability": 67.5,
           "confidence": "HIGH"
         }
       },
@@ -1379,7 +1379,7 @@
       "scoreMatrix": [
         [
           6.4,
-          4.2,
+          4.1,
           2.2,
           0.6,
           0.1,
@@ -1562,11 +1562,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 53.3,
+          "probability": 53.4,
           "confidence": "MEDIUM"
         },
         "no": {
-          "probability": 46.7,
+          "probability": 46.6,
           "confidence": "LOW"
         }
       },
@@ -1788,7 +1788,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 37.9,
+          "probability": 38,
           "confidence": "LOW"
         },
         "draw": {
@@ -1810,7 +1810,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 62.1,
+          "probability": 62,
           "confidence": "MEDIUM"
         }
       },
@@ -1850,11 +1850,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 50.2,
+          "probability": 50.1,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 49.8,
+          "probability": 49.9,
           "confidence": "LOW"
         }
       },
@@ -2096,20 +2096,20 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 82.2,
+          "probability": 82.1,
           "confidence": "VERY HIGH"
         },
         "under25": {
-          "probability": 17.8,
+          "probability": 17.9,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 65.1,
+          "probability": 65,
           "confidence": "HIGH"
         },
         "under35": {
-          "probability": 34.9,
-          "confidence": "VERY LOW"
+          "probability": 35,
+          "confidence": "LOW"
         }
       },
       "topScorelines": [
@@ -2135,7 +2135,7 @@
         }
       ],
       "expectedGoals": {
-        "home": 2.4,
+        "home": 2.39,
         "away": 2.06
       },
       "scoreMatrix": [
@@ -2199,7 +2199,7 @@
           1.2,
           0.5,
           0.2,
-          0.1,
+          0,
           0,
           0,
           0
@@ -2350,11 +2350,11 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 43.7,
+          "probability": 43.8,
           "confidence": "LOW"
         },
         "under25": {
-          "probability": 56.3,
+          "probability": 56.2,
           "confidence": "MEDIUM"
         },
         "over35": {
@@ -2389,7 +2389,7 @@
         }
       ],
       "expectedGoals": {
-        "home": 1.37,
+        "home": 1.38,
         "away": 1.05
       },
       "scoreMatrix": [
@@ -2550,7 +2550,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 37.9,
+          "probability": 38,
           "confidence": "LOW"
         },
         "draw": {
@@ -2572,7 +2572,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 62.1,
+          "probability": 62,
           "confidence": "MEDIUM"
         }
       },
@@ -2604,19 +2604,19 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 57.7,
+          "probability": 57.8,
           "confidence": "MEDIUM"
         },
         "under25": {
-          "probability": 42.3,
+          "probability": 42.2,
           "confidence": "LOW"
         },
         "over35": {
-          "probability": 35.3,
+          "probability": 35.4,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 64.7,
+          "probability": 64.6,
           "confidence": "MEDIUM"
         }
       },
@@ -2678,7 +2678,7 @@
           8.5,
           6.3,
           3.1,
-          1.1,
+          1.2,
           0.3,
           0.1,
           0,
@@ -2701,7 +2701,7 @@
         ],
         [
           1.1,
-          1.6,
+          1.7,
           1.2,
           0.6,
           0.2,
@@ -2804,7 +2804,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 30,
+          "probability": 30.1,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -2812,13 +2812,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 47.2,
+          "probability": 47.1,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 52.8,
+          "probability": 52.9,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -2826,7 +2826,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 70,
+          "probability": 69.9,
           "confidence": "HIGH"
         }
       },
@@ -2866,11 +2866,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 48.9,
+          "probability": 48.8,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 51.1,
+          "probability": 51.2,
           "confidence": "MEDIUM"
         }
       },
@@ -3058,7 +3058,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 37.4,
+          "probability": 37.5,
           "confidence": "LOW"
         },
         "draw": {
@@ -3066,13 +3066,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 38.1,
+          "probability": 38,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 61.9,
+          "probability": 62,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -3080,7 +3080,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 62.6,
+          "probability": 62.5,
           "confidence": "MEDIUM"
         }
       },
@@ -3566,29 +3566,29 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 5.7,
+          "probability": 5.8,
           "confidence": "VERY LOW"
         },
         "draw": {
-          "probability": 8.2,
+          "probability": 8.3,
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 86.1,
+          "probability": 86,
           "confidence": "VERY HIGH"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 13.9,
+          "probability": 14,
           "confidence": "VERY LOW"
         },
         "homeOrAway": {
-          "probability": 91.8,
+          "probability": 91.7,
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 94.3,
+          "probability": 94.2,
           "confidence": "VERY HIGH"
         }
       },
@@ -3628,11 +3628,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 80.7,
+          "probability": 80.6,
           "confidence": "VERY HIGH"
         },
         "under35": {
-          "probability": 19.3,
+          "probability": 19.4,
           "confidence": "VERY LOW"
         }
       },
@@ -3659,8 +3659,8 @@
         }
       ],
       "expectedGoals": {
-        "home": 1.28,
-        "away": 4.3
+        "home": 1.29,
+        "away": 4.29
       },
       "scoreMatrix": [
         [
@@ -3683,7 +3683,7 @@
           6.4,
           6.9,
           5.9,
-          4.3,
+          4.2,
           2.6,
           1.4,
           0.7,
@@ -3897,7 +3897,7 @@
         },
         {
           "score": "3-1",
-          "probability": 7.2
+          "probability": 7.3
         },
         {
           "score": "2-2",
@@ -3909,7 +3909,7 @@
         },
         {
           "score": "1-1",
-          "probability": 5.6
+          "probability": 5.7
         }
       ],
       "expectedGoals": {
@@ -3932,7 +3932,7 @@
         ],
         [
           2.9,
-          5.6,
+          5.7,
           4.2,
           2.2,
           0.9,
@@ -3958,7 +3958,7 @@
         ],
         [
           4.6,
-          7.2,
+          7.3,
           5.8,
           3.1,
           1.2,
@@ -3998,7 +3998,7 @@
         [
           0.9,
           1.4,
-          1.2,
+          1.1,
           0.6,
           0.2,
           0.1,
@@ -4328,7 +4328,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 36.2,
+          "probability": 36.3,
           "confidence": "LOW"
         },
         "draw": {
@@ -4350,7 +4350,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 63.8,
+          "probability": 63.7,
           "confidence": "MEDIUM"
         }
       },
@@ -4582,7 +4582,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 23.4,
+          "probability": 23.5,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -4590,13 +4590,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 57.2,
+          "probability": 57.1,
           "confidence": "MEDIUM"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 42.8,
+          "probability": 42.9,
           "confidence": "LOW"
         },
         "homeOrAway": {
@@ -4604,7 +4604,7 @@
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 76.6,
+          "probability": 76.5,
           "confidence": "HIGH"
         }
       },
@@ -4628,11 +4628,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 92.9,
+          "probability": 92.8,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 7.1,
+          "probability": 7.2,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -4683,7 +4683,7 @@
           2,
           3.3,
           4.8,
-          4.2,
+          4.1,
           2.7,
           1.4,
           0.6,
@@ -4745,7 +4745,7 @@
           0
         ],
         [
-          0.1,
+          0.2,
           0.4,
           0.5,
           0.4,
@@ -4882,27 +4882,27 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 72.7,
+          "probability": 72.8,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 27.3,
+          "probability": 27.2,
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 46.2,
+          "probability": 46.3,
           "confidence": "LOW"
         },
         "under25": {
-          "probability": 53.8,
+          "probability": 53.7,
           "confidence": "MEDIUM"
         },
         "over35": {
-          "probability": 24.7,
+          "probability": 24.8,
           "confidence": "VERY LOW"
         },
         "under35": {
-          "probability": 75.3,
+          "probability": 75.2,
           "confidence": "HIGH"
         }
       },
@@ -4975,7 +4975,7 @@
         [
           4.1,
           4.4,
-          2.3,
+          2.4,
           0.8,
           0.2,
           0,
@@ -4988,7 +4988,7 @@
         [
           1.5,
           1.6,
-          0.8,
+          0.9,
           0.3,
           0.1,
           0,
@@ -5094,7 +5094,7 @@
           "confidence": "LOW"
         },
         "draw": {
-          "probability": 23.5,
+          "probability": 23.4,
           "confidence": "VERY LOW"
         },
         "awayWin": {
@@ -5108,7 +5108,7 @@
           "confidence": "HIGH"
         },
         "homeOrAway": {
-          "probability": 76.5,
+          "probability": 76.6,
           "confidence": "HIGH"
         },
         "drawOrAway": {
@@ -5118,11 +5118,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 66.1,
+          "probability": 66.2,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 33.9,
+          "probability": 33.8,
           "confidence": "VERY LOW"
         }
       },
@@ -5136,11 +5136,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 85.9,
+          "probability": 86,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 14.1,
+          "probability": 14,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -5152,11 +5152,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 43.9,
+          "probability": 44,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 56.1,
+          "probability": 56,
           "confidence": "MEDIUM"
         }
       },
@@ -5204,7 +5204,7 @@
           5.8,
           10.2,
           6.8,
-          3.2,
+          3.3,
           1.2,
           0.3,
           0.1,
@@ -5254,7 +5254,7 @@
         ],
         [
           0.8,
-          1.1,
+          1.2,
           0.8,
           0.4,
           0.1,
@@ -5382,11 +5382,11 @@
       },
       "overUnder": {
         "over05": {
-          "probability": 92,
+          "probability": 92.1,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 8,
+          "probability": 7.9,
           "confidence": "VERY LOW"
         },
         "over15": {
@@ -5406,11 +5406,11 @@
           "confidence": "MEDIUM"
         },
         "over35": {
-          "probability": 27.6,
+          "probability": 27.7,
           "confidence": "VERY LOW"
         },
         "under35": {
-          "probability": 72.4,
+          "probability": 72.3,
           "confidence": "HIGH"
         }
       },
@@ -5433,7 +5433,7 @@
         },
         {
           "score": "0-0",
-          "probability": 8
+          "probability": 7.9
         }
       ],
       "expectedGoals": {
@@ -5442,7 +5442,7 @@
       },
       "scoreMatrix": [
         [
-          8,
+          7.9,
           6.2,
           3.6,
           1.2,
@@ -5852,7 +5852,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 71.5,
+          "probability": 71.4,
           "confidence": "HIGH"
         },
         "draw": {
@@ -5874,7 +5874,7 @@
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 28.5,
+          "probability": 28.6,
           "confidence": "VERY LOW"
         }
       },
@@ -5914,11 +5914,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 65.6,
+          "probability": 65.5,
           "confidence": "HIGH"
         },
         "under35": {
-          "probability": 34.4,
+          "probability": 34.5,
           "confidence": "VERY LOW"
         }
       },
@@ -6114,13 +6114,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 41.4,
+          "probability": 41.3,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 58.6,
+          "probability": 58.7,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -6134,11 +6134,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 64.8,
+          "probability": 64.9,
           "confidence": "MEDIUM"
         },
         "no": {
-          "probability": 35.2,
+          "probability": 35.1,
           "confidence": "LOW"
         }
       },
@@ -6160,11 +6160,11 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 62.6,
+          "probability": 62.7,
           "confidence": "MEDIUM"
         },
         "under25": {
-          "probability": 37.4,
+          "probability": 37.3,
           "confidence": "LOW"
         },
         "over35": {
@@ -6187,7 +6187,7 @@
         },
         {
           "score": "2-1",
-          "probability": 7.8
+          "probability": 7.9
         },
         {
           "score": "2-2",
@@ -6224,14 +6224,14 @@
           2.1,
           0.7,
           0.2,
-          0.1,
+          0,
           0,
           0,
           0
         ],
         [
           4.6,
-          7.8,
+          7.9,
           6.7,
           3.8,
           1.6,
@@ -6360,7 +6360,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 33,
+          "probability": 33.1,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -6382,7 +6382,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 67,
+          "probability": 66.9,
           "confidence": "HIGH"
         }
       },
@@ -6406,11 +6406,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 79.4,
+          "probability": 79.5,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 20.6,
+          "probability": 20.5,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -6499,7 +6499,7 @@
         [
           2.3,
           3.6,
-          2.7,
+          2.8,
           1.4,
           0.5,
           0.2,
@@ -6642,11 +6642,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 53.4,
+          "probability": 53.5,
           "confidence": "MEDIUM"
         },
         "no": {
-          "probability": 46.6,
+          "probability": 46.5,
           "confidence": "LOW"
         }
       },
@@ -6660,11 +6660,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 76.6,
+          "probability": 76.7,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 23.4,
+          "probability": 23.3,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -6676,11 +6676,11 @@
           "confidence": "LOW"
         },
         "over35": {
-          "probability": 29.3,
+          "probability": 29.4,
           "confidence": "VERY LOW"
         },
         "under35": {
-          "probability": 70.7,
+          "probability": 70.6,
           "confidence": "HIGH"
         }
       },
@@ -6708,7 +6708,7 @@
       ],
       "expectedGoals": {
         "home": 1.71,
-        "away": 1.02
+        "away": 1.03
       },
       "scoreMatrix": [
         [
@@ -6868,7 +6868,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 53.6,
+          "probability": 53.5,
           "confidence": "MEDIUM"
         },
         "draw": {
@@ -6890,7 +6890,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 46.4,
+          "probability": 46.5,
           "confidence": "LOW"
         }
       },
@@ -6968,7 +6968,7 @@
         [
           2.4,
           2.4,
-          2.4,
+          2.5,
           1.3,
           0.5,
           0.2,
@@ -6982,7 +6982,7 @@
           3.8,
           7.7,
           5.8,
-          3.1,
+          3.2,
           1.3,
           0.4,
           0.1,
@@ -7122,7 +7122,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 64.9,
+          "probability": 64.8,
           "confidence": "MEDIUM"
         },
         "draw": {
@@ -7144,7 +7144,7 @@
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 35.1,
+          "probability": 35.2,
           "confidence": "LOW"
         }
       },
@@ -7211,7 +7211,7 @@
         },
         {
           "score": "3-0",
-          "probability": 6.2
+          "probability": 6.1
         }
       ],
       "expectedGoals": {
@@ -7259,7 +7259,7 @@
           0
         ],
         [
-          6.2,
+          6.1,
           7.7,
           4.8,
           2,
@@ -7298,7 +7298,7 @@
           0
         ],
         [
-          0.9,
+          0.8,
           1.1,
           0.7,
           0.3,
@@ -7404,11 +7404,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 64.9,
-          "confidence": "MEDIUM"
+          "probability": 65,
+          "confidence": "HIGH"
         },
         "no": {
-          "probability": 35.1,
+          "probability": 35,
           "confidence": "LOW"
         }
       },
@@ -7438,11 +7438,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 43.1,
+          "probability": 43.2,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 56.9,
+          "probability": 56.8,
           "confidence": "MEDIUM"
         }
       },
@@ -7469,7 +7469,7 @@
         }
       ],
       "expectedGoals": {
-        "home": 1.99,
+        "home": 2,
         "away": 1.36
       },
       "scoreMatrix": [
@@ -7540,7 +7540,7 @@
         ],
         [
           0.9,
-          1.2,
+          1.3,
           0.8,
           0.4,
           0.1,
@@ -7724,7 +7724,7 @@
       ],
       "expectedGoals": {
         "home": 1.86,
-        "away": 2.08
+        "away": 2.09
       },
       "scoreMatrix": [
         [
@@ -8491,7 +8491,7 @@
       "scoreMatrix": [
         [
           3.6,
-          5.8,
+          5.7,
           7.1,
           5.2,
           2.9,
@@ -8684,19 +8684,19 @@
       },
       "overUnder": {
         "over05": {
-          "probability": 95.8,
+          "probability": 95.9,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 4.2,
+          "probability": 4.1,
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 85.9,
+          "probability": 86,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 14.1,
+          "probability": 14,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -8744,7 +8744,7 @@
       },
       "scoreMatrix": [
         [
-          4.2,
+          4.1,
           5.3,
           5.5,
           3.3,
@@ -8908,13 +8908,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 23.7,
+          "probability": 23.8,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 76.3,
+          "probability": 76.2,
           "confidence": "HIGH"
         },
         "homeOrAway": {
@@ -8938,11 +8938,11 @@
       },
       "overUnder": {
         "over05": {
-          "probability": 93.6,
+          "probability": 93.7,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 6.4,
+          "probability": 6.3,
           "confidence": "VERY LOW"
         },
         "over15": {
@@ -8954,11 +8954,11 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 55.5,
+          "probability": 55.6,
           "confidence": "MEDIUM"
         },
         "under25": {
-          "probability": 44.5,
+          "probability": 44.4,
           "confidence": "LOW"
         },
         "over35": {
@@ -8989,7 +8989,7 @@
         },
         {
           "score": "0-0",
-          "probability": 6.4
+          "probability": 6.3
         }
       ],
       "expectedGoals": {
@@ -8998,7 +8998,7 @@
       },
       "scoreMatrix": [
         [
-          6.4,
+          6.3,
           5.4,
           3.6,
           1.4,
@@ -9026,7 +9026,7 @@
         [
           8.5,
           9.7,
-          5.5,
+          5.6,
           2.1,
           0.6,
           0.1,
@@ -9158,21 +9158,21 @@
           "confidence": "MEDIUM"
         },
         "draw": {
-          "probability": 21.8,
+          "probability": 21.9,
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 25.8,
+          "probability": 25.9,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 74.2,
+          "probability": 74.1,
           "confidence": "HIGH"
         },
         "homeOrAway": {
-          "probability": 78.2,
+          "probability": 78.1,
           "confidence": "HIGH"
         },
         "drawOrAway": {
@@ -9192,11 +9192,11 @@
       },
       "overUnder": {
         "over05": {
-          "probability": 96.9,
+          "probability": 96.8,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 3.1,
+          "probability": 3.2,
           "confidence": "VERY LOW"
         },
         "over15": {
@@ -9252,7 +9252,7 @@
       },
       "scoreMatrix": [
         [
-          3.1,
+          3.2,
           3.1,
           2.8,
           1.4,
@@ -9307,7 +9307,7 @@
           2.4,
           3.6,
           2.7,
-          1.4,
+          1.3,
           0.5,
           0.2,
           0,
@@ -9318,7 +9318,7 @@
         ],
         [
           1,
-          1.6,
+          1.5,
           1.2,
           0.6,
           0.2,
@@ -9408,7 +9408,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 30.3,
+          "probability": 30.4,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -9416,13 +9416,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 47.7,
+          "probability": 47.6,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 52.3,
+          "probability": 52.4,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -9430,7 +9430,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 69.7,
+          "probability": 69.6,
           "confidence": "HIGH"
         }
       },
@@ -9493,7 +9493,7 @@
         },
         {
           "score": "2-1",
-          "probability": 6.6
+          "probability": 6.7
         },
         {
           "score": "1-3",
@@ -9501,7 +9501,7 @@
         }
       ],
       "expectedGoals": {
-        "home": 1.69,
+        "home": 1.7,
         "away": 2.14
       },
       "scoreMatrix": [
@@ -9533,7 +9533,7 @@
         ],
         [
           3.1,
-          6.6,
+          6.7,
           7.1,
           5.1,
           2.7,
@@ -9813,7 +9813,7 @@
         ],
         [
           4.5,
-          4.9,
+          4.8,
           2.6,
           0.9,
           0.3,
@@ -10009,7 +10009,7 @@
         }
       ],
       "expectedGoals": {
-        "home": 1.53,
+        "home": 1.54,
         "away": 1.73
       },
       "scoreMatrix": [
@@ -10198,11 +10198,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 43.8,
+          "probability": 43.9,
           "confidence": "LOW"
         },
         "no": {
-          "probability": 56.2,
+          "probability": 56.1,
           "confidence": "MEDIUM"
         }
       },
@@ -10283,7 +10283,7 @@
         [
           12.6,
           14.5,
-          6.5,
+          6.6,
           2.1,
           0.5,
           0.1,
@@ -10470,11 +10470,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 91.4,
+          "probability": 91.3,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 8.6,
+          "probability": 8.7,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -10486,18 +10486,18 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 56.5,
+          "probability": 56.4,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 43.5,
+          "probability": 43.6,
           "confidence": "LOW"
         }
       },
       "topScorelines": [
         {
           "score": "1-1",
-          "probability": 7.9
+          "probability": 8
         },
         {
           "score": "2-1",
@@ -10536,7 +10536,7 @@
         ],
         [
           3.2,
-          7.9,
+          8,
           7.2,
           4.6,
           2.3,
@@ -10678,162 +10678,123 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 58.8,
+          "probability": 62.4,
           "confidence": "MEDIUM"
         },
         "draw": {
-          "probability": 18.4,
+          "probability": 18,
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 22.8,
+          "probability": 19.6,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 77.2,
-          "confidence": "HIGH"
+          "probability": 80.4,
+          "confidence": "VERY HIGH"
         },
         "homeOrAway": {
-          "probability": 81.6,
+          "probability": 82,
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 41.2,
+          "probability": 37.6,
           "confidence": "LOW"
         }
       },
       "btts": {
         "yes": {
-          "probability": 77.7,
+          "probability": 74.7,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 22.3,
+          "probability": 25.3,
           "confidence": "VERY LOW"
         }
       },
       "overUnder": {
         "over05": {
-          "probability": 98.5,
+          "probability": 98.2,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 1.5,
+          "probability": 1.8,
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 94.3,
+          "probability": 93.5,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 5.7,
+          "probability": 6.5,
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 82.7,
+          "probability": 80.8,
           "confidence": "VERY HIGH"
         },
         "under25": {
-          "probability": 17.3,
+          "probability": 19.2,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 65.9,
-          "confidence": "HIGH"
+          "probability": 63,
+          "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 34.1,
-          "confidence": "VERY LOW"
+          "probability": 37,
+          "confidence": "LOW"
         }
       },
       "topScorelines": [
         {
           "score": "2-1",
-          "probability": 7.3
+          "probability": 7.9
         },
         {
           "score": "3-1",
-          "probability": 6.8
+          "probability": 7.3
         },
         {
           "score": "2-2",
-          "probability": 6.4
-        },
-        {
-          "score": "3-2",
-          "probability": 5.9
+          "probability": 6.2
         },
         {
           "score": "1-1",
+          "probability": 6.1
+        },
+        {
+          "score": "3-2",
           "probability": 5.7
         }
       ],
       "expectedGoals": {
-        "home": 2.76,
-        "away": 1.74
+        "home": 2.77,
+        "away": 1.57
       },
       "scoreMatrix": [
         [
-          1.5,
-          1.5,
-          1.7,
-          1,
-          0.4,
-          0.1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          2.6,
-          5.7,
-          4.6,
-          2.7,
-          1.2,
-          0.4,
-          0.1,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          4.2,
-          7.3,
-          6.4,
-          3.7,
+          1.8,
           1.6,
-          0.6,
-          0.2,
+          1.6,
+          0.8,
+          0.3,
+          0.1,
           0,
-          0,
-          0,
-          0
-        ],
-        [
-          3.9,
-          6.8,
-          5.9,
-          3.4,
-          1.5,
-          0.5,
-          0.2,
           0,
           0,
           0,
           0
         ],
         [
-          2.7,
-          4.7,
-          4.1,
-          2.4,
-          1,
-          0.4,
+          3.2,
+          6.1,
+          4.4,
+          2.3,
+          0.9,
+          0.3,
           0.1,
           0,
           0,
@@ -10841,12 +10802,12 @@
           0
         ],
         [
-          1.5,
-          2.6,
-          2.2,
+          5,
+          7.9,
+          6.2,
+          3.2,
           1.3,
-          0.6,
-          0.2,
+          0.4,
           0.1,
           0,
           0,
@@ -10854,11 +10815,50 @@
           0
         ],
         [
-          0.7,
+          4.6,
+          7.3,
+          5.7,
+          3,
           1.2,
-          1,
-          0.6,
+          0.4,
+          0.1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3.2,
+          5,
+          3.9,
+          2.1,
+          0.8,
           0.3,
+          0.1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1.8,
+          2.8,
+          2.2,
+          1.1,
+          0.4,
+          0.1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0.8,
+          1.3,
+          1,
+          0.5,
+          0.2,
           0.1,
           0,
           0,
@@ -10894,7 +10894,7 @@
         ],
         [
           0,
-          0,
+          0.1,
           0,
           0,
           0,
@@ -10932,137 +10932,111 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 56.8,
+          "probability": 60.4,
           "confidence": "MEDIUM"
         },
         "draw": {
-          "probability": 19.8,
+          "probability": 19.5,
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 23.3,
+          "probability": 20.1,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 76.7,
+          "probability": 79.9,
           "confidence": "HIGH"
         },
         "homeOrAway": {
-          "probability": 80.2,
+          "probability": 80.5,
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 43.2,
+          "probability": 39.6,
           "confidence": "LOW"
         }
       },
       "btts": {
         "yes": {
-          "probability": 73.5,
+          "probability": 70.3,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 26.5,
+          "probability": 29.7,
           "confidence": "VERY LOW"
         }
       },
       "overUnder": {
         "over05": {
-          "probability": 97.8,
+          "probability": 97.5,
           "confidence": "VERY HIGH"
         },
         "under05": {
-          "probability": 2.2,
+          "probability": 2.5,
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 91.9,
+          "probability": 90.8,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 8.1,
+          "probability": 9.2,
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 77.3,
+          "probability": 75.1,
           "confidence": "HIGH"
         },
         "under25": {
-          "probability": 22.7,
+          "probability": 24.9,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 58.2,
+          "probability": 55.2,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 41.8,
+          "probability": 44.8,
           "confidence": "LOW"
         }
       },
       "topScorelines": [
         {
           "score": "2-1",
-          "probability": 8.3
+          "probability": 8.8
         },
         {
           "score": "1-1",
-          "probability": 7.2
+          "probability": 7.6
         },
         {
           "score": "3-1",
-          "probability": 6.9
+          "probability": 7.3
         },
         {
           "score": "2-2",
-          "probability": 6.6
+          "probability": 6.3
         },
         {
-          "score": "3-2",
-          "probability": 5.5
+          "score": "2-0",
+          "probability": 6.2
         }
       ],
       "expectedGoals": {
-        "home": 2.49,
-        "away": 1.59
+        "home": 2.5,
+        "away": 1.42
       },
       "scoreMatrix": [
         [
+          2.5,
           2.2,
-          2.2,
-          2.1,
-          1.1,
-          0.5,
+          2,
+          0.9,
+          0.3,
           0.1,
           0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          3.7,
-          7.2,
-          5.3,
-          2.8,
-          1.1,
-          0.4,
-          0.1,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          5.2,
-          8.3,
-          6.6,
-          3.5,
-          1.4,
-          0.4,
-          0.1,
           0,
           0,
           0,
@@ -11070,23 +11044,10 @@
         ],
         [
           4.4,
-          6.9,
-          5.5,
-          2.9,
-          1.2,
-          0.4,
-          0.1,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          2.7,
-          4.3,
-          3.4,
-          1.8,
-          0.7,
+          7.6,
+          5,
+          2.4,
+          0.8,
           0.2,
           0.1,
           0,
@@ -11095,23 +11056,62 @@
           0
         ],
         [
-          1.3,
-          2.1,
-          1.7,
-          0.9,
-          0.4,
+          6.2,
+          8.8,
+          6.3,
+          3,
+          1.1,
+          0.3,
           0.1,
-          0,
           0,
           0,
           0,
           0
         ],
         [
+          5.1,
+          7.3,
+          5.2,
+          2.5,
+          0.9,
+          0.3,
+          0.1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3.2,
+          4.6,
+          3.3,
+          1.5,
           0.6,
-          0.9,
+          0.2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1.6,
+          2.3,
+          1.6,
+          0.8,
+          0.3,
+          0.1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
           0.7,
-          0.4,
+          1,
+          0.7,
+          0.3,
           0.1,
           0,
           0,
@@ -11123,9 +11123,9 @@
         [
           0.2,
           0.3,
-          0.3,
+          0.2,
           0.1,
-          0.1,
+          0,
           0,
           0,
           0,
@@ -11214,11 +11214,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 80,
-          "confidence": "VERY HIGH"
+          "probability": 79.9,
+          "confidence": "HIGH"
         },
         "no": {
-          "probability": 20,
+          "probability": 20.1,
           "confidence": "VERY LOW"
         }
       },
@@ -11248,18 +11248,18 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 71.5,
+          "probability": 71.4,
           "confidence": "HIGH"
         },
         "under35": {
-          "probability": 28.5,
+          "probability": 28.6,
           "confidence": "VERY LOW"
         }
       },
       "topScorelines": [
         {
           "score": "3-1",
-          "probability": 6.6
+          "probability": 6.7
         },
         {
           "score": "2-1",
@@ -11279,8 +11279,8 @@
         }
       ],
       "expectedGoals": {
-        "home": 3.06,
-        "away": 1.81
+        "home": 3.05,
+        "away": 1.8
       },
       "scoreMatrix": [
         [
@@ -11324,7 +11324,7 @@
         ],
         [
           3.7,
-          6.6,
+          6.7,
           6,
           3.6,
           1.6,
@@ -11341,7 +11341,7 @@
           4.6,
           2.8,
           1.2,
-          0.5,
+          0.4,
           0.1,
           0,
           0,
@@ -11440,7 +11440,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 36,
+          "probability": 35.9,
           "confidence": "LOW"
         },
         "draw": {
@@ -11448,13 +11448,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 43.9,
+          "probability": 44,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 56.1,
+          "probability": 56,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -11462,17 +11462,17 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 64,
+          "probability": 64.1,
           "confidence": "MEDIUM"
         }
       },
       "btts": {
         "yes": {
-          "probability": 80.8,
+          "probability": 80.7,
           "confidence": "VERY HIGH"
         },
         "no": {
-          "probability": 19.2,
+          "probability": 19.3,
           "confidence": "VERY LOW"
         }
       },
@@ -11486,27 +11486,27 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 94.6,
+          "probability": 94.5,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 5.4,
+          "probability": 5.5,
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 83.2,
+          "probability": 83.1,
           "confidence": "VERY HIGH"
         },
         "under25": {
-          "probability": 16.8,
+          "probability": 16.9,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 66.6,
+          "probability": 66.5,
           "confidence": "HIGH"
         },
         "under35": {
-          "probability": 33.4,
+          "probability": 33.5,
           "confidence": "VERY LOW"
         }
       },
@@ -11533,8 +11533,8 @@
         }
       ],
       "expectedGoals": {
-        "home": 2.17,
-        "away": 2.39
+        "home": 2.16,
+        "away": 2.38
       },
       "scoreMatrix": [
         [
@@ -11551,7 +11551,7 @@
           0
         ],
         [
-          1.8,
+          1.9,
           5.9,
           6.5,
           5.2,
@@ -11582,7 +11582,7 @@
           5.1,
           4,
           2.4,
-          1.2,
+          1.1,
           0.5,
           0.2,
           0,
@@ -11592,7 +11592,7 @@
         [
           1,
           2.3,
-          2.8,
+          2.7,
           2.2,
           1.3,
           0.6,
@@ -11722,11 +11722,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 75.5,
+          "probability": 75.6,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 24.5,
+          "probability": 24.4,
           "confidence": "VERY LOW"
         }
       },
@@ -11756,11 +11756,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 57,
+          "probability": 57.1,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 43,
+          "probability": 42.9,
           "confidence": "LOW"
         }
       },
@@ -11818,7 +11818,7 @@
           0
         ],
         [
-          3.5,
+          3.4,
           7.1,
           7.3,
           5,
@@ -12072,7 +12072,7 @@
           0
         ],
         [
-          5.5,
+          5.4,
           7.8,
           5.5,
           2.6,
@@ -12264,11 +12264,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 44.8,
+          "probability": 44.9,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 55.2,
+          "probability": 55.1,
           "confidence": "MEDIUM"
         }
       },
@@ -12355,7 +12355,7 @@
           2.2,
           3.1,
           2.2,
-          1,
+          1.1,
           0.4,
           0.1,
           0,
@@ -12369,7 +12369,7 @@
           1.3,
           0.9,
           0.4,
-          0.1,
+          0.2,
           0,
           0,
           0,
@@ -12464,13 +12464,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 8.4,
+          "probability": 8.5,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 91.6,
+          "probability": 91.5,
           "confidence": "VERY HIGH"
         },
         "homeOrAway": {
@@ -12582,7 +12582,7 @@
         [
           5.1,
           6.3,
-          3.9,
+          4,
           1.6,
           0.5,
           0.1,
@@ -12764,19 +12764,19 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 83.3,
+          "probability": 83.4,
           "confidence": "VERY HIGH"
         },
         "under25": {
-          "probability": 16.7,
+          "probability": 16.6,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 66.8,
+          "probability": 66.9,
           "confidence": "HIGH"
         },
         "under35": {
-          "probability": 33.2,
+          "probability": 33.1,
           "confidence": "VERY LOW"
         }
       },
