@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { buildBestPicks } from "../src/basketball/shortlist.js";
 
-const future = "2026-12-01T00:00:00Z";
+const future = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toISOString();
 const past = "2020-01-01T00:00:00Z";
 
 function game(over) {
