@@ -12,11 +12,13 @@ The home page reads `public/predictions.json` and `public/extra-predictions.json
 
 The main file covers seven competitions fetched from [football-data.org](https://www.football-data.org/): Premier League, La Liga, Serie A, Bundesliga, Ligue 1, the Champions League, and the Eredivisie. Each match has expected goals, match result (home / draw / away), double chance, both teams to score, over/under lines, top scorelines, and a score heatmap. Attack and defence strengths come from the season table, pulled toward the league average when a team has played few games. Recent matches are mixed in with exponential decay, so a game last week counts more than one last month.
 
+Shots, shots on target, offsides, and whether each goalkeeper records at least one save in each half are estimated from those expected goals with long-run rates, then blended with a SportyBet price when that match has one. The fixture feed has no counted shots, offsides, or saves. The booked line is the tightest one that still clears the hit rate you set. Home and away counts are separate options from the match totals.
+
 When the SportyBet feed answers, displayed win, draw, and loss chances are blended with the bookmaker margin removed, and a pick can be flagged when the model sits above that price. Positive handicaps are the smallest line on the same score grid that reaches a cover chance you set.
 
-The home page can search by team or competition, filter to today (West Africa Time, UTC+1) or all upcoming kickoffs, and sort by home-win, both-teams-to-score, or over 2.5 probability. It also lists a short set of best picks and can send a selected slip, or a handicap slip, to SportyBet Nigeria.
+The home page can search by team or competition, filter to today (West Africa Time, UTC+1) or all upcoming kickoffs, and sort by home-win, both-teams-to-score, or over 2.5 probability. It also lists a short set of best picks and can send a selected slip, a handicap slip, or a shots, offsides, or goalkeeper-save slip to SportyBet Nigeria.
 
-**Picks** (`/picks`) lists the main-file matches and filters them by market. **Leagues** (`/leagues`) groups those same matches by competition. The bottom navigation links Home, Picks, Basketball, Tracker, and Profile. Leagues is a route on its own.
+**Picks** (`/picks`) lists the main-file matches and filters them by match result, both teams to score, over/under, goalkeeper saves, shots, or offsides. **Leagues** (`/leagues`) groups those same matches by competition. The bottom navigation links Home, Picks, Basketball, Tracker, and Profile. Leagues is a route on its own.
 
 ### Basketball
 
@@ -121,7 +123,7 @@ NCAAB generation, `logPicks.mjs`, `logBasketball.mjs`, and `settleBasketball.mjs
 npm test
 ```
 
-That runs Node's built-in test runner on `tests/*.test.js` and `tests/*.test.cjs`. The suite runs offline. The files cover the goal model, market blending, handicaps, kickoff checks, the basketball shortlist, game totals, and the note printed when the API-Football key is missing.
+That runs Node's built-in test runner on `tests/*.test.js` and `tests/*.test.cjs`. The suite runs offline. The files cover the goal model, market blending, handicaps, kickoff checks, the basketball shortlist, game totals, the shot, offside, and goalkeeper-save markets, and the note printed when the API-Football key is missing.
 
 ```bash
 npm run backtest
