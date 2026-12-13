@@ -7,8 +7,20 @@ import FilterBar from "../FilterBar";
 import { extractBestPicks, getRecommendedMarket } from "../bestPicks.js";
 import { hasKickedOff } from "../kickoff.js";
 import { applyMarketToMatches } from "../applyMarket.js";
+import { withStatMarketsList } from "../withStatMarkets.js";
 import HandicapList from "../HandicapList";
 import "../App.css";
+
+function statSortScore(match, sortBy) {
+  const stats = match.prediction && match.prediction.statMarkets;
+  if (!stats) return null;
+  if (sortBy === "gkSaves") {
+    return Math.max(stats.goalkeeperSaves.yes.probability, stats.goalkeeperSaves.no.probability);
+  }
+  const key = sortBy === "shots" ? "shots" : "offsides";
+  const pick = stats.counts && stats.counts[key];
+  return pick ? pick.probability : null;
+}
 
 function timeAgo(isoString) {
   if (!isoString) return null;
@@ -87,7 +99,7 @@ function Home() {
   }, [matches]);
 
   const pricedMatches = useMemo(
-    () => applyMarketToMatches(matches, marketEvents),
+    () => withStatMarketsList(applyMarketToMatches(matches, marketEvents), marketEvents),
     [matches, marketEvents]
   );
 
@@ -134,6 +146,10 @@ function Home() {
           b.prediction.overUnder.over25.probability -
           a.prediction.overUnder.over25.probability
       );
+    } else if (sortBy === "gkSaves" || sortBy === "shots" || sortBy === "offsides") {
+      const score = (match) => statSortScore(match, sortBy);
+      result = result.filter((match) => score(match) != null);
+      result.sort((a, b) => score(b) - score(a));
     }
 
     return result;
@@ -220,7 +236,7 @@ function Home() {
           awayCrest={match.awayCrest}
           kickoff={match.kickoff}
           prediction={match.prediction}
-          recommendedMarket={getRecommendedMarket(match, matches)}
+          recommendedMarket={getRecommendedMarket(match, pricedMatches)}
           onSelect={setSelectedMatch}
         />
       ))}
