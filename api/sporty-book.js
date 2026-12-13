@@ -26,7 +26,9 @@ const HCP_SPECS = handicapSpecifiers();
 
 const FOOTBALL = {
   sportId: "sr:sport:1",
-  marketId: "1,18,10,29,68,547,14,16",
+  // 800829 each GK 1+ save each half. 900393/900394 shots on target and shots,
+  // 900546/900547/900552/900553 team shots, 900396/900568/900569 offsides.
+  marketId: "1,18,10,29,68,547,14,16,800829,900393,900394,900396,900546,900547,900552,900553,900568,900569",
   referer: "https://www.sportybet.com/ng/sport/football",
   keepLines: new Set(["", "total=0.5", "total=1.5", "total=2.5", "total=3.5", "total=4.5"]),
   keepBy: {

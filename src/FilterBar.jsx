@@ -59,6 +59,9 @@ export default function FilterBar({
           <option value="homeWin">Highest Home Win %</option>
           <option value="btts">Highest BTTS %</option>
           <option value="over25">Highest Over 2.5 %</option>
+          <option value="gkSaves">GK 1+ save each half</option>
+          <option value="shots">Shots line</option>
+          <option value="offsides">Offsides line</option>
         </select>
       </div>
     </div>

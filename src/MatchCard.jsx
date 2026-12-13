@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import TeamCrest from "./TeamCrest";
 import { trackPrediction, getTrackedMarkets } from "./trackPrediction";
 import { useSlip } from "./SlipContext";
+import { statPills } from "./withStatMarkets.js";
 
 function confidenceColor(confidence) {
   switch (confidence) {
@@ -59,6 +60,19 @@ export default function MatchCard({
     { key: "under_2_5", label: "Under 2.5", value: overUnder.under25, icon: "📉" },
     { key: "under_3_5", label: "Under 3.5", value: overUnder.under35, icon: "📉" },
   ];
+  const extra = statPills(prediction);
+  const headline = extra.filter((pill) => pill.headline);
+  const trackable = [
+    ...pills,
+    ...extra.map((pill) => ({
+      key: pill.key,
+      label: pill.label,
+      value: pill.data,
+      icon: pill.icon,
+      leanKey: pill.leanKey,
+      sporty: pill.sporty,
+    })),
+  ];
 
   useEffect(() => {
     getTrackedMarkets(matchInfo).then(setTrackedMarkets);
@@ -84,7 +98,7 @@ export default function MatchCard({
 
   function handleSelectPill(e, pill) {
     e.stopPropagation();
-    const leanKey = PILL_TO_LEAN[pill.key];
+    const leanKey = pill.leanKey || PILL_TO_LEAN[pill.key];
     if (!leanKey) return;
     toggleLeg({
       homeTeam,
@@ -93,10 +107,11 @@ export default function MatchCard({
       kickoff,
       matchId,
       leanKey,
-      market: `${pill.icon} ${leanKey}`,
+      market: `${pill.icon} ${pill.label || leanKey}`,
       matchLabel: `${homeTeam} vs ${awayTeam}`,
       probability: pill.value.probability,
       confidence: pill.value.confidence,
+      sporty: pill.sporty,
     });
   }
 
@@ -241,6 +256,63 @@ export default function MatchCard({
         })}
       </div>
 
+      {headline.length > 0 && (
+        <>
+          <div style={styles.statTitle}>Shots, offsides and goalkeeper saves</div>
+          <div style={styles.grid}>
+            {headline.map((pill) => {
+              const selected = isSelected({
+                homeTeam,
+                awayTeam,
+                kickoff,
+                matchId,
+                leanKey: pill.leanKey,
+              });
+              return (
+                <div
+                  key={pill.key}
+                  role="button"
+                  onClick={(e) =>
+                    handleSelectPill(e, {
+                      ...pill,
+                      value: pill.data,
+                    })
+                  }
+                  style={{
+                    ...styles.pill,
+                    borderTop: `2px solid ${confidenceColor(pill.data.confidence)}`,
+                    ...(selected ? styles.pillSelected : {}),
+                  }}
+                >
+                  <div style={{ ...styles.pillTop, whiteSpace: "normal" }}>
+                    <span>
+                      {pill.icon} {pill.label}
+                    </span>
+                  </div>
+                  <div style={styles.pillBottom}>
+                    <span style={styles.pillValue}>{pill.data.probability}%</span>
+                    <span
+                      style={{
+                        ...styles.pillDot,
+                        background: confidenceColor(pill.data.confidence),
+                      }}
+                    />
+                  </div>
+                  {selected && <div style={styles.pillCheck}>✓</div>}
+                </div>
+              );
+            })}
+          </div>
+          <div style={styles.statNote}>
+            Estimated from expected goals
+            {prediction.statMarkets && prediction.statMarkets.goalkeeperSaves.blended
+              ? ", with the goalkeeper market blended to the SportyBet price"
+              : ""}
+            . Team shots and team offsides are in the match analysis.
+          </div>
+        </>
+      )}
+
       <div style={styles.footerHint}>
         Tap a market or Model Lean to add to slip · card body opens analysis
       </div>
@@ -257,7 +329,7 @@ export default function MatchCard({
 
       {showPicker && (
         <div style={styles.pickerPanel}>
-          {pills.map((p, i) => {
+          {trackable.map((p, i) => {
             const isTracked = trackedMarkets.includes(p.key);
             return (
               <button
@@ -345,6 +417,8 @@ const styles = {
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
+    flexWrap: "wrap",
+    gap: "6px 10px",
     background:
       "linear-gradient(90deg, rgba(139,92,246,0.18), rgba(236,72,153,0.18))",
     border: "1px solid rgba(236,72,153,0.4)",
@@ -412,6 +486,20 @@ const styles = {
     width: "8px",
     height: "8px",
     borderRadius: "50%",
+  },
+  statTitle: {
+    fontSize: "11px",
+    fontWeight: 800,
+    letterSpacing: "0.4px",
+    textTransform: "uppercase",
+    color: "#c4b5fd",
+    margin: "4px 0 8px",
+  },
+  statNote: {
+    fontSize: "11px",
+    color: "#6b5c8a",
+    margin: "-2px 0 10px",
+    lineHeight: 1.4,
   },
   footerHint: {
     fontSize: "11px",
