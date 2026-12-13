@@ -90,7 +90,12 @@ function Profile() {
           bookmaker's margin removed, and a pick is flagged when the model
           is meaningfully above that price. Positive handicaps come from the
           same score grid: the smallest line that reaches the cover chance
-          you set. These are statistical estimates, not guarantees.
+          you set. Shots, shots on target, offsides and each goalkeeper
+          making a save in both halves are estimated from those expected
+          goals, because the fixture feed has no counted shots, offsides or
+          saves. The line is the tightest one that still clears the hit rate,
+          and a SportyBet price is blended in when that match has one. These
+          are statistical estimates, not guarantees.
         </p>
       </footer>
 

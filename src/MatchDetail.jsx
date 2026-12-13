@@ -1,5 +1,7 @@
+import { useEffect } from "react";
 import TeamCrest from "./TeamCrest";
 import ScoreHeatmap from "./ScoreHeatmap";
+import { statPills } from "./withStatMarkets.js";
 
 function generateExplanation(match) {
   const { homeTeam, awayTeam, prediction } = match;
@@ -45,6 +47,10 @@ function confidenceColor(confidence) {
 }
 
 export default function MatchDetail({ match, onBack }) {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const { competition, homeTeam, awayTeam, homeCrest, awayCrest, kickoff, prediction } = match;
   const { matchResult, doubleChance, btts, overUnder, topScorelines, expectedGoals } = prediction;
 
@@ -104,6 +110,8 @@ export default function MatchDetail({ match, onBack }) {
         <Row label="Under 3.5" data={overUnder.under35} />
       </Section>
 
+      <StatSections prediction={prediction} />
+
       {prediction.scoreMatrix && (
         <ScoreHeatmap matrix={prediction.scoreMatrix} homeTeam={homeTeam} awayTeam={awayTeam} />
       )}
@@ -122,6 +130,56 @@ export default function MatchDetail({ match, onBack }) {
       </p>
     </div>
   );
+}
+
+function StatSections({ prediction }) {
+  const pills = statPills(prediction);
+  if (pills.length === 0) return null;
+  const stats = prediction.statMarkets;
+  const gk = pills.filter((pill) => pill.key.startsWith("gk_"));
+  const shots = pills.filter((pill) =>
+    ["shots", "shotsOnTarget", "homeShots", "awayShots", "homeShotsOnTarget", "awayShotsOnTarget"].includes(pill.key)
+  );
+  const offsides = pills.filter((pill) => pill.key.toLowerCase().includes("offside"));
+  return (
+    <>
+      <Section title="Each GK 1+ Save in Each Half">
+        <p style={styles.sectionNote}>
+          No wins if either goalkeeper has a half with zero saves. Weaker attack expected on target:{" "}
+          {stats.goalkeeperSaves.weakerShotsOnTarget}. {stats.limitation}
+          {stats.goalkeeperSaves.blended
+            ? " Yes/No below is blended with the SportyBet price."
+            : ""}
+        </p>
+        {gk.map((pill) => (
+          <Row key={pill.key} label={pill.label} data={pill.data} />
+        ))}
+      </Section>
+      <Section title="Shots">
+        <p style={styles.sectionNote}>
+          The line is the tightest one whose estimated chance reaches 80%, the same way a positive handicap is chosen.
+        </p>
+        {shots.map((pill) => (
+          <Row key={pill.key} label={rowLabel(pill)} data={pill.data} />
+        ))}
+      </Section>
+      <Section title="Offsides">
+        <p style={styles.sectionNote}>
+          Offsides rise with a side's expected goals. There is no offside count in the fixture feed.
+        </p>
+        {offsides.map((pill) => (
+          <Row key={pill.key} label={rowLabel(pill)} data={pill.data} />
+        ))}
+      </Section>
+    </>
+  );
+}
+
+function rowLabel(pill) {
+  if (pill.quote && pill.quote.odds) {
+    return pill.label + " · SportyBet " + Number(pill.quote.odds).toFixed(2);
+  }
+  return pill.label;
 }
 
 function Section({ title, children }) {
@@ -225,6 +283,12 @@ const styles = {
     letterSpacing: "0.6px",
     fontWeight: 800,
   },
+  sectionNote: {
+    fontSize: "12px",
+    color: "#a191c4",
+    lineHeight: 1.45,
+    margin: "0 0 8px",
+  },
   row: {
     display: "flex",
     justifyContent: "space-between",
@@ -233,11 +297,12 @@ const styles = {
     padding: "8px 0",
     borderBottom: "1px solid rgba(255,255,255,0.06)",
   },
-  rowLabel: { color: "#e5dbf5", fontWeight: 600 },
+  rowLabel: { color: "#e5dbf5", fontWeight: 600, flex: 1, paddingRight: "12px" },
   rowRight: {
     display: "flex",
     alignItems: "center",
     gap: "8px",
+    flexShrink: 0,
   },
   rowProb: { fontWeight: 800, color: "#fff" },
   confDot: {
@@ -245,7 +310,7 @@ const styles = {
     height: "7px",
     borderRadius: "50%",
   },
-  confText: { color: "#a191c4", fontSize: "11px", fontWeight: 700 },
+  confText: { color: "#a191c4", fontSize: "11px", fontWeight: 700, whiteSpace: "nowrap" },
   scoreRow: {
     display: "flex",
     justifyContent: "space-between",

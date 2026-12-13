@@ -7,6 +7,7 @@
 // were calibrated on historical matches.
 
 const { confidenceLabel } = require("./marketOdds.cjs");
+const { statMarketsFromExpectedGoals } = require("./statMarkets.cjs");
 
 // Chosen on the training portion of data/history.json + data/results.json
 // by coordinate descent on log loss. See backtestFootball.cjs. Do not retune
@@ -314,6 +315,7 @@ function predictMatch(input) {
       away: Math.round(awayXG * 100) / 100,
     },
     scoreMatrix: matrix.map((row) => row.map((p) => Math.round(p * 1000) / 10)),
+    statMarkets: statMarketsFromExpectedGoals(homeXG, awayXG),
   };
 }
 
@@ -334,6 +336,7 @@ function predictFromXG(homeXG, awayXG, model) {
       away: Math.round(ax * 100) / 100,
     },
     scoreMatrix: matrix.map((row) => row.map((p) => Math.round(p * 1000) / 10)),
+    statMarkets: statMarketsFromExpectedGoals(hx, ax),
   };
 }
 

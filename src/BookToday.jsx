@@ -10,6 +10,12 @@ import {
   handicapOutcomesForMatches,
   handicapSummary,
 } from "./handicapBook.js";
+import {
+  STAT_OPTIONS,
+  emptyStatMessage,
+  statOptionGroups,
+  statOutcomesForMatches,
+} from "./statBook.js";
 
 export default function BookToday({
   matches,
@@ -27,12 +33,15 @@ export default function BookToday({
   const [optionKey, setOptionKey] = useState("best");
   const [minProb, setMinProb] = useState(80);
   const [ownHandicapTarget, setOwnHandicapTarget] = useState(80);
+  const [statTarget, setStatTarget] = useState(80);
 
   if (!matches || matches.length === 0) return null;
 
   const option = BOOK_OPTIONS.find((o) => o.key === optionKey) || null;
+  const statOption = STAT_OPTIONS.find((o) => o.key === optionKey) || null;
   const isHandicap = optionKey === "handicap";
   const target = handicapTarget == null ? ownHandicapTarget : handicapTarget;
+  const statGroups = statOptionGroups();
 
   function setHandicapTarget(next) {
     if (onHandicapTargetChange) onHandicapTargetChange(next);
@@ -67,6 +76,12 @@ export default function BookToday({
 
       if (isHandicap) {
         const picked = handicapOutcomesForMatches(matches, list.events, target);
+        outcomes.push(...picked.outcomes);
+        missed.push(...picked.missed);
+        bookedLabels = picked.labels;
+        combined = picked.combined;
+      } else if (statOption) {
+        const picked = statOutcomesForMatches(matches, list.events, statOption, statTarget);
         outcomes.push(...picked.outcomes);
         missed.push(...picked.missed);
         bookedLabels = picked.labels;
@@ -141,7 +156,11 @@ export default function BookToday({
 
       if (outcomes.length === 0) {
         throw new Error(
-          isHandicap ? emptyHandicapMessage(missed, target) : emptySlipMessage(missed, minProb)
+          isHandicap
+            ? emptyHandicapMessage(missed, target)
+            : statOption
+              ? emptyStatMessage(missed, statTarget, statOption.label)
+              : emptySlipMessage(missed, minProb)
         );
       }
 
@@ -180,6 +199,15 @@ export default function BookToday({
           </option>
         ))}
         <option value="handicap">Handicap</option>
+        {statGroups.map((group) => (
+          <optgroup key={group.name} label={group.name}>
+            {group.options.map((item) => (
+              <option key={item.key} value={item.key}>
+                {item.label}
+              </option>
+            ))}
+          </optgroup>
+        ))}
       </select>
 
       {isHandicap && (
@@ -200,6 +228,30 @@ export default function BookToday({
       {isHandicap && (
         <p style={styles.note}>
           Smallest +1 to +5 on the side the model favours. A line SportyBet does not price is skipped.
+        </p>
+      )}
+
+      {statOption && (
+        <div style={styles.row}>
+          <span>At least</span>
+          <input
+            type="number"
+            min="60"
+            max="95"
+            step="1"
+            value={statTarget}
+            onChange={(e) => setStatTarget(Number(e.target.value) || 80)}
+            style={styles.num}
+          />
+          <span>%</span>
+        </div>
+      )}
+      {statOption && (
+        <p style={styles.note}>
+          {statOption.kind === "gk"
+            ? "Yes needs every goalkeeper to make a save in both halves. No wins if either keeper has a blank half. The chance is estimated from the weaker attack's expected shots on target, then blended with the SportyBet price when one is listed."
+            : "Tightest line whose estimated chance reaches this percentage, the same way Handicap picks +1 to +5. Team lines are included. A line SportyBet does not price is skipped."}{" "}
+          Shots, shots on target, offsides and saves are estimated from expected goals — the fixture feed has no counted totals for them.
         </p>
       )}
 
@@ -233,6 +285,8 @@ export default function BookToday({
           ? "Booking…"
           : isHandicap
           ? "Book Handicap on SportyBet NG"
+          : statOption
+          ? `Book ${statOption.label} on SportyBet NG`
           : option
           ? `Book ${option.label} on SportyBet NG`
           : "Book All Today on SportyBet NG"}
