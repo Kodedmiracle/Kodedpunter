@@ -1,7 +1,12 @@
 {
-  "name": "kodedpunter-scaffold",
-  "private": true,
+  "name": "kodedpunter",
   "version": "0.0.0",
+  "description": "JavaScript web app that generates and grades football and basketball predictions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kodedmiracle/Kodedpunter.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
