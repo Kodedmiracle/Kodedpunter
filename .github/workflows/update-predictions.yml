@@ -36,6 +36,24 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          # Prediction JSON only. npm install also rewrites package-lock.json;
+          # that stays unstaged, and --autostash keeps it from blocking rebase.
           git add public/predictions.json public/meta.json
-          git diff --staged --quiet || git commit -m "Auto-update predictions"
-          git push
+          git status --porcelain
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto-update predictions"
+          git pull --rebase --autostash origin main
+          attempt=0
+          until git push; do
+            attempt=$((attempt + 1))
+            if [ "$attempt" -ge 5 ]; then
+              echo "git push failed after ${attempt} attempts" >&2
+              exit 1
+            fi
+            echo "Push rejected, rebasing and retrying (${attempt}/5)..."
+            git pull --rebase --autostash origin main
+            sleep $((attempt * 2))
+          done
