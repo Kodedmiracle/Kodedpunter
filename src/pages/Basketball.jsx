@@ -6,7 +6,7 @@ import {
   totalOdds,
 } from "../sportyNba.js";
 import { buildBestPicks } from "../basketball/shortlist.js";
-import { hasKickedOff } from "../kickoff.js";
+import { formatKickoff, hasKickedOff, splitTodayAndUpcoming } from "../kickoff.js";
 
 function onePerGame(list) {
   const byGame = new Map();
@@ -26,22 +26,14 @@ function GameCard({ g }) {
   const tp = g.prediction.totalPoints || {};
   const ep = g.prediction.expectedPoints || {};
   const homeFav = ml.home.probability >= ml.away.probability;
+  const when = formatKickoff(g.kickoff);
   return (
     <div style={styles.card}>
       <div style={styles.top}>
         <span style={g.competition === "NCAAB" ? styles.tagNcaa : styles.tag}>
           {g.competition || "NBA"}
         </span>
-        <span style={styles.when}>
-          {g.kickoff
-            ? new Date(g.kickoff).toLocaleString(undefined, {
-                month: "short",
-                day: "numeric",
-                hour: "numeric",
-                minute: "2-digit",
-              })
-            : ""}
-        </span>
+        {when ? <span style={styles.when}>{when}</span> : null}
       </div>
       <div style={styles.teams}>
         <span>{g.awayTeam}</span>
@@ -55,9 +47,8 @@ function GameCard({ g }) {
       <div style={styles.row}>
         <div style={styles.box}>
           <div style={styles.label}>Moneyline</div>
-          <div style={styles.sub}>
-            Home {ml.home.probability}% · Away {ml.away.probability}%
-          </div>
+          <div style={styles.sub}>Home {ml.home.probability}%</div>
+          <div style={styles.sub}>Away {ml.away.probability}%</div>
         </div>
         <div style={styles.box}>
           <div style={styles.label}>Total O/U {tp.line ?? "—"}</div>
@@ -65,6 +56,21 @@ function GameCard({ g }) {
         </div>
       </div>
     </div>
+  );
+}
+
+function GameSection({ title, games, empty }) {
+  return (
+    <section>
+      <h2 style={styles.sectionTitle}>
+        {title}
+        <span style={styles.sectionCount}>{games.length}</span>
+      </h2>
+      {games.length === 0 ? <p style={styles.hint}>{empty}</p> : null}
+      {games.map((g) => (
+        <GameCard key={(g.competition || "game") + "-" + g.matchId} g={g} />
+      ))}
+    </section>
   );
 }
 
@@ -106,6 +112,10 @@ export default function Basketball() {
     () => ncaa.filter((g) => !hasKickedOff(g.kickoff)),
     [ncaa]
   );
+  const schedule = useMemo(
+    () => splitTodayAndUpcoming([...nba, ...ncaa]),
+    [nba, ncaa]
+  );
   const bestNba = useMemo(
     () => buildBestPicks(upcomingNba, 20, { competition: "NBA" }),
     [upcomingNba]
@@ -117,13 +127,11 @@ export default function Basketball() {
   const todayPicks = useMemo(
     () =>
       buildBestPicks(
-        upcomingNba.filter(
-          (g) => new Date(g.kickoff).getTime() < Date.now() + 24 * 60 * 60 * 1000
-        ),
+        schedule.today.filter((g) => g.competition === "NBA"),
         40,
         { competition: "NBA" }
       ),
-    [upcomingNba]
+    [schedule]
   );
   const oddsPool = useMemo(
     () => buildBestPicks(upcomingNba, 400, { competition: "NBA" }),
@@ -263,9 +271,8 @@ export default function Basketball() {
     <div className="page">
       <h1>Basketball</h1>
       <p style={{ color: "#a191c4", fontSize: "13px", marginBottom: "16px" }}>
-        NBA moneylines and full-game totals. College games stay in their own list.
-        {" · NBA upcoming " + upcomingNba.length}
-        {" · NCAAB upcoming " + upcomingNcaa.length}
+        NBA and college moneylines and full-game totals. Tip-off times use your
+        phone's clock. Today is the West Africa Time day, the same split as football.
       </p>
 
       <div style={styles.bestBox}>
@@ -288,6 +295,9 @@ export default function Basketball() {
                 <span style={styles.mtag}>{p.marketType}</span> {p.market}
               </div>
               <div style={styles.matchLabel}>{p.matchLabel}</div>
+              {formatKickoff(p.kickoff) ? (
+                <div style={styles.matchLabel}>{formatKickoff(p.kickoff)}</div>
+              ) : null}
             </div>
             <div style={{ textAlign: "right" }}>
               <div style={styles.prob}>{p.probability}%</div>
@@ -353,7 +363,7 @@ export default function Basketball() {
 
         <div style={styles.todayBox}>
           <div style={styles.todayTitle}>
-            NBA games in the next 24 hours · {todayPicks.length} leans
+            Today's NBA games · {todayPicks.length} leans
           </div>
           <button
             type="button"
@@ -361,7 +371,7 @@ export default function Basketball() {
             disabled={status === "loading" || todayPicks.length === 0}
             onClick={() => bookPicks(todayPicks, "all")}
           >
-            Book upcoming NBA leans on SportyBet NG
+            Book today's NBA leans on SportyBet NG
           </button>
         </div>
 
@@ -403,6 +413,9 @@ export default function Basketball() {
                 <span style={styles.mtag}>{p.marketType}</span> {p.market}
               </div>
               <div style={styles.matchLabel}>{p.matchLabel}</div>
+              {formatKickoff(p.kickoff) ? (
+                <div style={styles.matchLabel}>{formatKickoff(p.kickoff)}</div>
+              ) : null}
             </div>
             <div style={{ textAlign: "right" }}>
               <div style={styles.prob}>{p.probability}%</div>
@@ -411,17 +424,16 @@ export default function Basketball() {
         ))}
       </div>
 
-      <h2 style={{ fontSize: "16px", margin: "20px 0 10px" }}>All NBA games</h2>
-      {upcomingNba.map((g) => (
-        <GameCard key={"nba-" + g.matchId} g={g} />
-      ))}
-
-      <h2 style={{ fontSize: "16px", margin: "20px 0 10px" }}>
-        All NCAAB games
-      </h2>
-      {upcomingNcaa.map((g) => (
-        <GameCard key={"ncaa-" + g.matchId} g={g} />
-      ))}
+      <GameSection
+        title="Today"
+        games={schedule.today}
+        empty="No NBA or college games still to tip off today."
+      />
+      <GameSection
+        title="Upcoming"
+        games={schedule.upcoming}
+        empty="No games after today in the current file."
+      />
     </div>
   );
 }
@@ -509,6 +521,9 @@ const styles = {
   top: {
     display: "flex",
     justifyContent: "space-between",
+    alignItems: "center",
+    gap: "8px",
+    flexWrap: "wrap",
     marginBottom: "10px",
     fontSize: "11px",
     color: "#a191c4",
@@ -530,6 +545,19 @@ const styles = {
     fontSize: "10px",
   },
   when: {},
+  sectionTitle: {
+    fontSize: "16px",
+    fontWeight: 800,
+    margin: "20px 0 10px",
+    display: "flex",
+    alignItems: "center",
+    gap: "8px",
+  },
+  sectionCount: {
+    fontSize: "12px",
+    fontWeight: 700,
+    color: "#a191c4",
+  },
   teams: {
     fontWeight: 800,
     fontSize: "15px",
@@ -538,6 +566,7 @@ const styles = {
     flexWrap: "wrap",
     gap: "6px",
     alignItems: "center",
+    overflowWrap: "anywhere",
   },
   at: { color: "#f97316", fontSize: "12px" },
   lean: {

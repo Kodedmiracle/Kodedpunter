@@ -3,6 +3,7 @@
 
 const fs = require("fs");
 const { totalMarket, SIGMA } = require("./totals.cjs");
+const { toIsoUtc } = require("./startTime.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
 if (!KEY) {
@@ -108,7 +109,7 @@ function predictGame(match, teams) {
     awayTeam: away.name,
     homeCrest: home.logo,
     awayCrest: away.logo,
-    kickoff: match.date,
+    kickoff: toIsoUtc(match.date),
     prediction: {
       expectedPoints: {
         home: Math.round(expHome * 10) / 10,

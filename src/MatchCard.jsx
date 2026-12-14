@@ -3,6 +3,7 @@ import TeamCrest from "./TeamCrest";
 import { trackPrediction, getTrackedMarkets } from "./trackPrediction";
 import { useSlip } from "./SlipContext";
 import { statPills } from "./withStatMarkets.js";
+import { formatKickoff } from "./kickoff.js";
 
 function confidenceColor(confidence) {
   switch (confidence) {
@@ -49,6 +50,7 @@ export default function MatchCard({
   const { toggleLeg, isSelected } = useSlip();
 
   const matchInfo = { homeTeam, awayTeam, competition, kickoff, matchId };
+  const when = formatKickoff(kickoff);
 
   const pills = [
     { key: "home_win", label: "Home Win", value: matchResult.homeWin, icon: "🏠" },
@@ -149,19 +151,7 @@ export default function MatchCard({
     >
       <div style={styles.topRow}>
         {competition && <div style={styles.competitionTag}>{competition}</div>}
-        {kickoff && (
-          <div style={styles.kickoff}>
-            {new Date(kickoff).toLocaleDateString(undefined, {
-              month: "short",
-              day: "numeric",
-            })}{" "}
-            ·{" "}
-            {new Date(kickoff).toLocaleTimeString(undefined, {
-              hour: "numeric",
-              minute: "2-digit",
-            })}
-          </div>
-        )}
+        {when && <div style={styles.kickoff}>{when}</div>}
       </div>
 
       <div style={styles.header}>
