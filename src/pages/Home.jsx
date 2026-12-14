@@ -5,7 +5,7 @@ import BestPicks from "../BestPicks";
 import BookToday from "../BookToday";
 import FilterBar from "../FilterBar";
 import { extractBestPicks, getRecommendedMarket } from "../bestPicks.js";
-import { hasKickedOff } from "../kickoff.js";
+import { hasKickedOff, isWatToday } from "../kickoff.js";
 import { applyMarketToMatches } from "../applyMarket.js";
 import { withStatMarketsList } from "../withStatMarkets.js";
 import HandicapList from "../HandicapList";
@@ -107,13 +107,7 @@ function Home() {
     let result = pricedMatches.filter((m) => !hasKickedOff(m.kickoff));
 
     if (dateFilter === "TODAY") {
-      const watNow = new Date(Date.now() + 60 * 60 * 1000);
-      const watToday = watNow.toISOString().slice(0, 10);
-      result = result.filter((m) => {
-        if (!m.kickoff) return false;
-        const watKickoff = new Date(new Date(m.kickoff).getTime() + 60 * 60 * 1000);
-        return watKickoff.toISOString().slice(0, 10) === watToday;
-      });
+      result = result.filter((m) => isWatToday(m.kickoff));
     }
 
     if (competitionFilter !== "ALL") {

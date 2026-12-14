@@ -3,6 +3,7 @@
 const fs = require("fs");
 const { formFromLastFive } = require("./formFromLastFive.cjs");
 const { totalMarket, SIGMA } = require("./totals.cjs");
+const { toIsoUtc } = require("./startTime.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
 if (!KEY) {
@@ -214,7 +215,7 @@ function predictGame(match, teams, form) {
     awayTeam: away.name,
     homeCrest: home.logo,
     awayCrest: away.logo,
-    kickoff: match.date,
+    kickoff: toIsoUtc(match.date),
     prediction: {
       noBet: !!noBetReason,
       noBetReason: noBetReason,
