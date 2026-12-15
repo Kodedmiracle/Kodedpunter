@@ -23,6 +23,9 @@ jobs:
       - name: Generate NBA predictions
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
+          # Basic Highlightly plan is 100 requests/day, reset midnight UTC.
+          # The script stays under 28 and exits 0 without rewriting JSON on 429.
+          HIGHLIGHTLY_RUN_BUDGET: "28"
         run: node src/basketball/generateNbaPredictions.cjs
 
       - name: Generate NCAAB predictions

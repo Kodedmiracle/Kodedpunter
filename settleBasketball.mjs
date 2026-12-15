@@ -4,6 +4,7 @@ import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
 const { gradePick, statsFromBoxScore } = require('./src/basketball/grade.cjs');
+const { highlightlyGet, configureHighlightly, isQuotaError } = require('./src/basketball/highlightly.cjs');
 
 const url = process.env.VITE_SUPABASE_URL;
 const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -12,8 +13,9 @@ if (!url || !key || !HL) {
   console.error('Missing env vars (Supabase or HIGHLIGHTLY_API_KEY)');
   process.exit(1);
 }
-const MAX_MATCHES = 20;
+const MAX_MATCHES = 6;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+configureHighlightly({ budget: MAX_MATCHES + 2 });
 
 const supabase = createClient(url, key);
 const cutoff = new Date(Date.now() - 4 * 3600 * 1000).toISOString();
@@ -35,41 +37,26 @@ for (const r of pending) (byMatch[r.match_id] = byMatch[r.match_id] || []).push(
 const ids = Object.keys(byMatch).slice(0, MAX_MATCHES);
 console.log(`Basketball picks awaiting result: ${pending.length} across ${Object.keys(byMatch).length} games (checking ${ids.length})`);
 
-async function highlightly(path) {
-  const res = await fetch('https://nba.highlightly.net' + path, {
-    headers: { 'x-rapidapi-key': HL },
-    signal: AbortSignal.timeout(25000),
-  });
-  return res;
-}
-
 let graded = 0, notFinal = 0, failed = 0, skipped = 0;
 for (const mid of ids) {
-  let res;
+  let body;
   try {
-    res = await highlightly('/matches/' + mid.replace('bb-', ''));
+    body = await highlightlyGet('/matches/' + mid.replace('bb-', ''));
   } catch (e) {
     console.log('fetch failed', mid, e.message);
     failed++;
-    await sleep(13000);
+    if (isQuotaError(e)) {
+      console.log('Highlightly quota or rate limit, stopping settlement');
+      break;
+    }
+    await sleep(2000);
     continue;
   }
-  if (res.status === 429) {
-    console.log('Rate limit hit, stopping');
-    break;
-  }
-  if (!res.ok) {
-    console.log('HTTP', res.status, mid);
-    failed++;
-    await sleep(13000);
-    continue;
-  }
-  const body = await res.json();
   const m = Array.isArray(body) ? body[0] : body;
   const st = m && m.state;
   if (!st || st.description !== 'Finished') {
     notFinal++;
-    await sleep(13000);
+    await sleep(2000);
     continue;
   }
   const score = st.score || {};
@@ -78,16 +65,11 @@ for (const mid of ids) {
   let players = null;
   if (needsPlayers) {
     try {
-      const boxRes = await highlightly('/box-score/' + mid.replace('bb-', ''));
-      if (boxRes.ok) {
-        players = statsFromBoxScore(await boxRes.json());
-      } else {
-        console.log('box score HTTP', boxRes.status, mid);
-      }
+      players = statsFromBoxScore(await highlightlyGet('/box-score/' + mid.replace('bb-', '')));
     } catch (e) {
       console.log('box score failed', mid, e.message);
+      if (isQuotaError(e)) break;
     }
-    await sleep(2000);
   }
   for (const r of picks) {
     const result = gradePick(r.market, score, r.competition, { players });
@@ -107,6 +89,6 @@ for (const mid of ids) {
     if (ue) console.log('update failed', mid, ue.message);
     else graded++;
   }
-  await sleep(13000);
+  await sleep(2000);
 }
 console.log(`Graded: ${graded} | not finished yet: ${notFinal} | skipped: ${skipped} | failed: ${failed}`);
