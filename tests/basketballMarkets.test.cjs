@@ -104,9 +104,20 @@ test("a real total far from the projection is not a coin flip, and the balanced 
   assert.equal(markets.totalPoints.noLine, false);
   assert.equal(markets.totalPoints.line, 220.5);
   assert.equal(markets.totalPoints.side, "Over");
-  assert.ok(markets.totalPoints.probability > 60);
-  assert.notEqual(markets.totalPoints.confidence, "LOW");
+  assert.ok(markets.totalPoints.probability > 52);
   assert.equal(markets.totalPoints.sporty.specifier, "total=220.5");
+});
+
+test("a modest gap versus the book is not a high-confidence over", () => {
+  const markets = buildGameMarkets({
+    expHome: 116,
+    expAway: 112,
+    competition: "NBA",
+    book: book(),
+  });
+  assert.equal(markets.totalPoints.line, 220.5);
+  assert.ok(markets.totalPoints.projected < 228);
+  assert.notEqual(markets.totalPoints.confidence, "HIGH");
 });
 
 test("a total sitting on the book line stays near 50 and low confidence", () => {

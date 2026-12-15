@@ -53,6 +53,11 @@ const BASKETBALL = {
   keepLines: null,
 };
 
+const BASKETBALL_TOURNAMENTS = [
+  { id: "sr:tournament:132", name: "NBA" },
+  { id: "sr:tournament:648", name: "NCAA, Regular Season" },
+];
+
 function keepBasketballLeague(name) {
   const text = String(name || "");
   if (/women/i.test(text)) return false;
@@ -76,14 +81,19 @@ function oddsFor(ev, keepLines, keepBy) {
   return out;
 }
 
-function listUrl(cfg, pageNum) {
+function listUrl(cfg, pageNum, tournamentId) {
+  const tournament = tournamentId
+    ? "&tournamentId=" + encodeURIComponent(tournamentId)
+    : "&option=1";
   return (
     "https://www.sportybet.com/api/ng/factsCenter/pcUpcomingEvents" +
     "?sportId=" +
     cfg.sportId +
     "&marketId=" +
     cfg.marketId +
-    "&pageSize=100&option=1&pageNum=" +
+    "&pageSize=100" +
+    tournament +
+    "&pageNum=" +
     pageNum +
     "&_t=" +
     Date.now()
@@ -104,16 +114,20 @@ export default async function handler(req, res) {
 
       const events = [];
       const seen = new Set();
-      const pages = sport === "basketball" || sport === "nba" ? 4 : 12;
+      const tours = cfg === BASKETBALL ? BASKETBALL_TOURNAMENTS : [null];
+      const pages = cfg === BASKETBALL ? 3 : 12;
 
+      for (const tourPick of tours) {
       for (let page = 1; page <= pages; page++) {
-        const r = await fetch(listUrl(cfg, page), { headers });
+        const r = await fetch(listUrl(cfg, page, tourPick && tourPick.id), { headers });
         const json = await r.json();
         if (json.bizCode !== 10000) continue;
-        for (const tour of json.data.tournaments || []) {
+        const blocks = json.data.tournaments || [];
+        if (!blocks.length) break;
+        for (const tour of blocks) {
           for (const ev of tour.events || []) {
             if (seen.has(ev.eventId)) continue;
-            if (cfg === BASKETBALL && !keepBasketballLeague(tour.name)) continue;
+            if (cfg === BASKETBALL && !keepBasketballLeague(tour.name || (tourPick && tourPick.name))) continue;
             seen.add(ev.eventId);
             events.push({
               eventId: ev.eventId,
@@ -132,6 +146,7 @@ export default async function handler(req, res) {
             });
           }
         }
+      }
       }
 
       return res.status(200).json({
