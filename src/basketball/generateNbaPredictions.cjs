@@ -6,10 +6,13 @@ const { toIsoUtc } = require("./startTime.cjs");
 const { buildGameMarkets, matchBook } = require("./markets.cjs");
 const { loadSportyBooks } = require("./fetchSporty.cjs");
 const { buildPlayerProps, loadAverages, playerKey } = require("./playerProps.cjs");
+const { highlightlyGet, configureHighlightly, isQuotaError } = require("./highlightly.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
 
-const BASE = "https://nba.highlightly.net";
+const MATCH_DAYS = 4;
+const FORM_CAP = 10;
+const PROP_CAP = 4;
 const HOME_ADV = 3.0;
 const SHRINK_GAMES = 15;
 const SEASON_W = 0.4;
@@ -18,16 +21,8 @@ const FORM_W = 0.6;
 const NO_BET_LOW = 52;
 const NO_BET_HIGH = 58;
 
-async function get(path) {
-  const res = await fetch(BASE + path, {
-    headers: { "x-rapidapi-key": KEY },
-  });
-  if (!res.ok) {
-    const err = new Error(path + " → HTTP " + res.status);
-    err.status = res.status;
-    throw err;
-  }
-  return res.json();
+function get(path) {
+  return highlightlyGet(path);
 }
 
 function statMap(statistics) {
@@ -111,21 +106,25 @@ const SEASON_WEIGHT = 0.6;
 const MIN_MARGIN = 3.5;
 
 async function loadForm(scheduled) {
+  const soon = Date.now() + 36 * 60 * 60 * 1000;
   const ids = [];
   for (const m of scheduled) {
+    if (new Date(m.date).getTime() > soon) continue;
     for (const t of [m.homeTeam, m.awayTeam]) {
       if (t && t.id != null && !ids.includes(t.id)) ids.push(t.id);
     }
   }
-  console.log("Loading recent form for", ids.length, "NBA teams…");
+  const wanted = ids.slice(0, FORM_CAP);
+  console.log("Loading recent form for", wanted.length, "of", ids.length, "teams in the next 36 hours…");
   const form = new Map();
-  for (const id of ids) {
+  for (const id of wanted) {
     try {
       const body = await get("/last-five-games?teamId=" + id);
       const parsed = formFromLastFive(id, body);
       if (parsed && parsed.games >= 3) form.set(id, parsed);
     } catch (e) {
       console.log("form failed for team", id, e.message);
+      if (isQuotaError(e)) break;
     }
     await pause(350);
   }
@@ -315,21 +314,40 @@ async function main() {
     console.error("Set HIGHLIGHTLY_API_KEY first");
     process.exit(1);
   }
+  configureHighlightly({ budget: 28 });
   console.log("Fetching standings EAST + WEST…");
-  const east = await get("/standings?leagueType=NBA&abbreviation=EAST&limit=20");
-  const west = await get("/standings?leagueType=NBA&abbreviation=WEST&limit=20");
+  let east;
+  let west;
+  try {
+    east = await get("/standings?leagueType=NBA&abbreviation=EAST&limit=20");
+    west = await get("/standings?leagueType=NBA&abbreviation=WEST&limit=20");
+  } catch (err) {
+    if (isQuotaError(err)) {
+      console.error(err.message);
+      console.error("Highlightly quota or rate limit. Keeping the prediction files already in the checkout.");
+      process.exit(0);
+    }
+    throw err;
+  }
   const teams = buildTeamTable(east);
   for (const [id, t] of buildTeamTable(west)) teams.set(id, t);
   console.log("Teams loaded:", teams.size);
 
-  console.log("Fetching matches for next 8 days…");
+  console.log("Fetching matches for next", MATCH_DAYS, "days…");
   const matches = [];
   const seen = new Set();
   const start = new Date();
-  for (let i = 0; i < 8; i++) {
+  for (let i = 0; i < MATCH_DAYS; i++) {
     const d = new Date(start.getTime() + i * 24 * 60 * 60 * 1000);
     const day = d.toISOString().slice(0, 10);
-    const body = await get("/matches?league=NBA&date=" + day + "&limit=30");
+    let body;
+    try {
+      body = await get("/matches?league=NBA&date=" + day + "&limit=30");
+    } catch (err) {
+      console.log("matches skipped", day, err.message);
+      if (isQuotaError(err)) break;
+      continue;
+    }
     for (const m of body.data || []) {
       if (seen.has(m.id)) continue;
       seen.add(m.id);
@@ -350,7 +368,7 @@ async function main() {
     console.log("Loading season averages for", new Set(propNames.map(playerKey)).size, "players…");
     averages = await loadAverages(propNames, {
       league: "NBA",
-      limit: 16,
+      limit: PROP_CAP,
       get,
       pause: () => pause(300),
       onError: (name, err) => console.log("player stats skipped", name, err.message),

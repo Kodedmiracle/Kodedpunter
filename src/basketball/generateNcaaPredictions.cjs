@@ -5,26 +5,19 @@ const fs = require("fs");
 const { toIsoUtc } = require("./startTime.cjs");
 const { buildGameMarkets, matchBook } = require("./markets.cjs");
 const { loadSportyBooks } = require("./fetchSporty.cjs");
-const { buildPlayerProps, loadAverages, playerKey } = require("./playerProps.cjs");
+const { buildPlayerProps } = require("./playerProps.cjs");
+const { highlightlyGet, configureHighlightly, isQuotaError } = require("./highlightly.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
 
-const BASE = "https://nba.highlightly.net";
+const MATCH_DAYS = 3;
 const HOME_ADV = 3.5;
 const SHRINK_GAMES = 12;
 const MIN_GAMES_HIGH = 5;
 const CONFS = ["ACC", "BIG10", "BIG12", "SEC", "BIGE", "BIG12", "PAC12", "AAC", "ATL10", "WCC"];
 
-async function get(path) {
-  const res = await fetch(BASE + path, {
-    headers: { "x-rapidapi-key": KEY },
-  });
-  if (!res.ok) {
-    const err = new Error(path + " → HTTP " + res.status);
-    err.status = res.status;
-    throw err;
-  }
-  return res.json();
+function get(path) {
+  return highlightlyGet(path);
 }
 
 function statMap(statistics) {
@@ -170,6 +163,7 @@ async function main() {
     console.error("Set HIGHLIGHTLY_API_KEY first");
     process.exit(1);
   }
+  configureHighlightly({ budget: 8 });
   const teams = new Map();
   const statsFile = JSON.parse(fs.readFileSync("public/ncaa-team-stats.json", "utf8"));
   for (const id of Object.keys(statsFile)) {
@@ -186,14 +180,26 @@ async function main() {
   }
   console.log("Teams with stats:", teams.size);
 
-  console.log("Fetching NCAA matches (5 days)…");
+  console.log("Fetching NCAA matches (" + MATCH_DAYS + " days)…");
   const matches = [];
   const seen = new Set();
   const start = new Date();
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < MATCH_DAYS; i++) {
     const d = new Date(start.getTime() + i * 24 * 60 * 60 * 1000);
     const day = d.toISOString().slice(0, 10);
-    const body = await get("/matches?league=NCAA&date=" + day + "&limit=40");
+    let body;
+    try {
+      body = await get("/matches?league=NCAA&date=" + day + "&limit=40");
+    } catch (err) {
+      if (isQuotaError(err) && matches.length === 0) {
+        console.error(err.message);
+        console.error("Highlightly quota or rate limit. Keeping the NCAAB files already in the checkout.");
+        process.exit(0);
+      }
+      console.log("NCAA matches skipped", day, err.message);
+      if (isQuotaError(err)) break;
+      continue;
+    }
     for (const m of body.data || []) {
       if (seen.has(m.id)) continue;
       seen.add(m.id);
@@ -213,28 +219,10 @@ async function main() {
     if (w && !w.logo) w.logo = m.awayTeam.logo || null;
   }
   const books = await loadSportyBooks();
-  const propNames = [];
-  for (const book of books) {
-    if (!/^NCAA/i.test(book.league || "")) continue;
-    for (const ladder of book.players || []) {
-      const priced = (ladder.thresholds || []).some(
-        (row) => row.active && row.odds >= 1.6 && row.odds <= 2.4
-      );
-      if (priced && ladder.player) propNames.push(ladder.player);
-    }
-  }
-  let averages = new Map();
-  if (propNames.length) {
-    console.log("Loading season averages for", new Set(propNames.map(playerKey)).size, "players…");
-    averages = await loadAverages(propNames, {
-      league: "NCAA",
-      limit: 12,
-      get,
-      pause: () => new Promise((r) => setTimeout(r, 300)),
-      onError: (name, err) => console.log("player stats skipped", name, err.message),
-    });
-    console.log("Player averages loaded:", averages.size);
-  }
+  // College player averages are a separate Highlightly call per player.
+  // The daily quota is spent on the NBA slate instead.
+  const averages = new Map();
+  console.log("Skipping NCAAB player averages to stay inside the Highlightly daily quota.");
 
   const predictions = [];
   let lined = 0;
