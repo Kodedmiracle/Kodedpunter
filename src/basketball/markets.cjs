@@ -76,15 +76,39 @@ function fairPair(oddsA, oddsB) {
   return { a: ia / s, b: ib / s };
 }
 
+// Keep this fraction of the gap between the model and the book. The rest is
+// pulled to the line, so a few points of pace or home-court bias is not a
+// HIGH total.
+const MARKET_KEEP = 0.4;
+
 function twoWayConfidence(modelPct, edgePp, conservative) {
   let conf = "LOW";
   if (edgePp != null && Number.isFinite(edgePp)) {
-    if (edgePp >= 8 && modelPct >= 60) conf = "HIGH";
-    else if (edgePp >= 4 && modelPct >= 56) conf = "MEDIUM";
-  } else if (modelPct >= 66) conf = "HIGH";
-  else if (modelPct >= 58) conf = "MEDIUM";
+    if (edgePp >= 10 && modelPct >= 66) conf = "HIGH";
+    else if (edgePp >= 5 && modelPct >= 58) conf = "MEDIUM";
+  } else if (modelPct >= 70) conf = "HIGH";
+  else if (modelPct >= 60) conf = "MEDIUM";
   if (conservative && conf === "HIGH") conf = "MEDIUM";
   return conf;
+}
+
+function anchorScores(expHome, expAway, book) {
+  let home = Number(expHome);
+  let away = Number(expAway);
+  if (!book || !(home + away > 0)) return { expHome: home, expAway: away };
+  // One pull, on the game total. Team totals, the spread, and the half and
+  // quarter markets are scaled with it, so they are not shrunk a second time.
+  const totalLine = balancedLine(book.total, (row) => [row.over, row.under]);
+  if (totalLine == null) return { expHome: home, expAway: away };
+  const model = home + away;
+  const anchored = totalLine + MARKET_KEEP * (model - totalLine);
+  const scale = anchored / model;
+  return { expHome: home * scale, expAway: away * scale };
+}
+
+function balancedLine(rows, readOdds) {
+  const row = pickBalanced(rows, readOdds);
+  return row && Number.isFinite(Number(row.line)) ? Number(row.line) : null;
 }
 
 function emptyTwoWay(projected, extra) {
@@ -456,13 +480,16 @@ function flipMarginOutcomes(outcomes) {
 }
 
 function buildGameMarkets(input) {
-  const expHome = Number(input.expHome);
-  const expAway = Number(input.expAway);
+  let expHome = Number(input.expHome);
+  let expAway = Number(input.expAway);
   const competition = input.competition || "NBA";
   const sigma = sdFor(competition);
   const fallback = splitFor(competition);
   const period = input.period || {};
   const book = orientBook(input.book, !!input.flipped);
+  const anchored = anchorScores(expHome, expAway, book);
+  expHome = anchored.expHome;
+  expAway = anchored.expAway;
   const halfHome = useShare(period.halfHome, period.halfGamesHome, fallback.half);
   const halfAway = useShare(period.halfAway, period.halfGamesAway, fallback.half);
   const halfConservative = !(halfHome.empirical && halfAway.empirical);
@@ -768,6 +795,8 @@ module.exports = {
   matchBook,
   sportySide,
   twoWayConfidence,
+  anchorScores,
+  MARKET_KEEP,
   marginKeyFromDesc,
   orientBook,
 };

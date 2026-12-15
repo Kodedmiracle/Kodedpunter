@@ -97,8 +97,9 @@ function predictGame(match, teams, options) {
   const thin = home.prior || away.prior || (home.games || 0) < MIN_GAMES_HIGH || (away.games || 0) < MIN_GAMES_HIGH;
   const missing = !((home.games || 0) > 0 && (away.games || 0) > 0);
   const conf = (pct) => (missing ? "LOW" : pct >= 70 && !thin ? "HIGH" : pct >= 58 ? "MEDIUM" : "LOW");
-  const expHome = (sh(home, home.ppg) + sh(away, away.oppPpg)) / 2 + HOME_ADV;
-  const expAway = (sh(away, away.ppg) + sh(home, home.oppPpg)) / 2;
+  const halfCourt = HOME_ADV / 2;
+  const expHome = (sh(home, home.ppg) + sh(away, away.oppPpg)) / 2 + halfCourt;
+  const expAway = (sh(away, away.ppg) + sh(home, home.oppPpg)) / 2 - halfCourt;
   const total = expHome + expAway;
   const homePct = homeWinProb(expHome - expAway);
   const awayPct = Math.round((100 - homePct) * 10) / 10;

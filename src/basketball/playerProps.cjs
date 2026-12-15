@@ -153,7 +153,8 @@ function buildPlayerProps(ladders, averages) {
   return {
     available: shown.length > 0,
     picks: shown,
-    considered: rows.length,
+    considered: (ladders || []).length,
+    priced: rows.length,
     unmatched: missed.length,
   };
 }
@@ -233,7 +234,7 @@ async function loadAverages(names, options) {
   for (const person of wanted) {
     try {
       const found = await get("/players?name=" + encodeURIComponent(person.query) + "&limit=5");
-      const list = (found && found.data) || [];
+      const list = Array.isArray(found) ? found : (found && found.data) || [];
       const hit = list.find((row) => playerKey(row.fullName) === person.key);
       if (!hit || hit.id == null) continue;
       if (opts.pause) await opts.pause();

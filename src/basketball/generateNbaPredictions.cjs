@@ -171,8 +171,12 @@ function predictGame(match, teams, form, options) {
     const w = g / (g + SHRINK_GAMES);
     return w * v + (1 - w) * lg;
   };
-  const expHomeS = (sh(home, home.ppg) + sh(away, away.oppPpg)) / 2 + HOME_ADV;
-  const expAwayS = (sh(away, away.ppg) + sh(home, home.oppPpg)) / 2;
+  // Season points already include a mix of home and road games, so home court
+  // is applied as a margin split. Adding it only to the home total was
+  // pushing every game total about three points over the market.
+  const halfCourt = HOME_ADV / 2;
+  const expHomeS = (sh(home, home.ppg) + sh(away, away.oppPpg)) / 2 + halfCourt;
+  const expAwayS = (sh(away, away.ppg) + sh(home, home.oppPpg)) / 2 - halfCourt;
   const marginS = expHomeS - expAwayS;
 
   const fh = form ? form.get(home.id) : null;
@@ -194,8 +198,8 @@ function predictGame(match, teams, form, options) {
     formMissing = true;
     risks.push("recent form unavailable, using season stats");
   } else {
-    const expHomeF = (fh.ppg + fa.oppPpg) / 2 + HOME_ADV;
-    const expAwayF = (fa.ppg + fh.oppPpg) / 2;
+    const expHomeF = (fh.ppg + fa.oppPpg) / 2 + halfCourt;
+    const expAwayF = (fa.ppg + fh.oppPpg) / 2 - halfCourt;
     marginF = expHomeF - expAwayF;
     expHome = SEASON_WEIGHT * expHomeS + (1 - SEASON_WEIGHT) * expHomeF;
     expAway = SEASON_WEIGHT * expAwayS + (1 - SEASON_WEIGHT) * expAwayF;
