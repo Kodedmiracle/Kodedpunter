@@ -2,14 +2,12 @@
 // Phase A: standings + last-five form blend + NO_BET band
 const fs = require("fs");
 const { formFromLastFive } = require("./formFromLastFive.cjs");
-const { totalMarket, SIGMA } = require("./totals.cjs");
 const { toIsoUtc } = require("./startTime.cjs");
+const { buildGameMarkets, matchBook } = require("./markets.cjs");
+const { loadSportyBooks } = require("./fetchSporty.cjs");
+const { buildPlayerProps, loadAverages, playerKey } = require("./playerProps.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
-if (!KEY) {
-  console.error("Set HIGHLIGHTLY_API_KEY first");
-  process.exit(1);
-}
 
 const BASE = "https://nba.highlightly.net";
 const HOME_ADV = 3.0;
@@ -24,7 +22,11 @@ async function get(path) {
   const res = await fetch(BASE + path, {
     headers: { "x-rapidapi-key": KEY },
   });
-  if (!res.ok) throw new Error(path + " → HTTP " + res.status);
+  if (!res.ok) {
+    const err = new Error(path + " → HTTP " + res.status);
+    err.status = res.status;
+    throw err;
+  }
   return res.json();
 }
 
@@ -131,7 +133,34 @@ async function loadForm(scheduled) {
   return form;
 }
 
-function predictGame(match, teams, form) {
+function propCandidates(books, leagueOk) {
+  const names = [];
+  for (const book of books || []) {
+    if (!leagueOk(book.league || "")) continue;
+    for (const ladder of book.players || []) {
+      const priced = (ladder.thresholds || []).some(
+        (row) => row.active && row.odds >= 1.6 && row.odds <= 2.4
+      );
+      if (priced && ladder.player) names.push(ladder.player);
+    }
+  }
+  return names;
+}
+
+function periodContext(fh, fa) {
+  return {
+    halfHome: fh && fh.halfShare,
+    halfAway: fa && fa.halfShare,
+    halfGamesHome: (fh && fh.halfGames) || 0,
+    halfGamesAway: (fa && fa.halfGames) || 0,
+    quarterHome: fh && fh.quarterShare,
+    quarterAway: fa && fa.quarterShare,
+    quarterGamesHome: (fh && fh.quarterGames) || 0,
+    quarterGamesAway: (fa && fa.quarterGames) || 0,
+  };
+}
+
+function predictGame(match, teams, form, options) {
   const home = teams.get(match.homeTeam && match.homeTeam.id);
   const away = teams.get(match.awayTeam && match.awayTeam.id);
   if (!home || !away) return null;
@@ -197,7 +226,6 @@ function predictGame(match, teams, form) {
   const total = expHome + expAway;
   const homePct = homeWinProb(margin);
   const awayPct = Math.round((100 - homePct) * 10) / 10;
-  const totalLine = Math.round(total * 2) / 2;
   const favB2B = margin >= 0 ? hb : ab;
   const conf = (pct) => {
     if (noBetReason) return "NO BET";
@@ -206,7 +234,21 @@ function predictGame(match, teams, form) {
     return pct >= 58 ? "MEDIUM" : "LOW";
   };
   const fmt = (f) => (f ? { ppg: r1(f.ppg), oppPpg: r1(f.oppPpg), wins: f.wins, games: f.games || f.n } : null);
-  const totals = totalMarket(total, totalLine, SIGMA.NBA);
+  const opts = options || {};
+  const hit = matchBook(
+    { homeTeam: home.name, awayTeam: away.name, kickoff: match.date },
+    opts.books || []
+  );
+  const markets = buildGameMarkets({
+    expHome,
+    expAway,
+    competition: "NBA",
+    book: hit && hit.book,
+    flipped: hit && hit.flipped,
+    period: periodContext(fh, fa),
+  });
+  const ladders = (hit && hit.book && hit.book.players) || [];
+  const playerProps = buildPlayerProps(ladders, opts.averages || null);
 
   return {
     competition: "NBA",
@@ -233,18 +275,42 @@ function predictGame(match, teams, form) {
         total: Math.round(total * 10) / 10,
       },
       moneyline: {
-        home: { probability: homePct, confidence: conf(homePct) },
-        away: { probability: awayPct, confidence: conf(awayPct) },
+        home: {
+          probability: homePct,
+          confidence: conf(homePct),
+          odds: markets.moneylineOdds ? markets.moneylineOdds.home : null,
+        },
+        away: {
+          probability: awayPct,
+          confidence: conf(awayPct),
+          odds: markets.moneylineOdds ? markets.moneylineOdds.away : null,
+        },
       },
-      totalPoints: totals || {
-        line: totalLine,
-        projected: Math.round(total * 10) / 10,
-      },
+      totalPoints: markets.totalPoints,
+      handicap: markets.handicap,
+      teamTotals: markets.teamTotals,
+      firstHalf: markets.firstHalf,
+      firstQuarter: markets.firstQuarter,
+      margin: markets.margin,
+      playerProps,
+      lineSource: hit ? "sportybet" : null,
     },
+    book: hit
+      ? {
+          source: "sportybet",
+          eventId: hit.book.eventId,
+          league: hit.book.league,
+          flipped: !!hit.flipped,
+        }
+      : null,
   };
 }
 
 async function main() {
+  if (!KEY) {
+    console.error("Set HIGHLIGHTLY_API_KEY first");
+    process.exit(1);
+  }
   console.log("Fetching standings EAST + WEST…");
   const east = await get("/standings?leagueType=NBA&abbreviation=EAST&limit=20");
   const west = await get("/standings?leagueType=NBA&abbreviation=WEST&limit=20");
@@ -273,13 +339,29 @@ async function main() {
   console.log("Scheduled games:", scheduled.length);
   const form = await loadForm(scheduled);
   const formOk = form.size;
+  const books = await loadSportyBooks();
+  const propNames = propCandidates(books, (league) => league === "NBA");
+  let averages = new Map();
+  if (propNames.length) {
+    console.log("Loading season averages for", new Set(propNames.map(playerKey)).size, "players…");
+    averages = await loadAverages(propNames, {
+      league: "NBA",
+      limit: 16,
+      get,
+      pause: () => pause(300),
+      onError: (name, err) => console.log("player stats skipped", name, err.message),
+    });
+    console.log("Player averages loaded:", averages.size);
+  }
 
   const predictions = [];
   let noBetCount = 0;
+  let lined = 0;
   for (const m of scheduled) {
-    const p = predictGame(m, teams, form);
+    const p = predictGame(m, teams, form, { books, averages });
     if (p) {
       if (p.prediction && p.prediction.noBet) noBetCount++;
+      if (p.prediction && p.prediction.totalPoints && !p.prediction.totalPoints.noLine) lined++;
       predictions.push(p);
     }
   }
@@ -297,7 +379,9 @@ async function main() {
         matchCount: predictions.length,
         formTeams: formOk,
         noBetCount: noBetCount,
-        phase: "A-last5",
+        linesMatched: lined,
+        lineSource: "sportybet",
+        phase: "markets-v2",
       },
       null,
       2
@@ -310,7 +394,9 @@ async function main() {
     "NBA predictions · form teams",
     formOk,
     "· NO_BET",
-    noBetCount
+    noBetCount,
+    "· SportyBet totals",
+    lined
   );
   if (predictions[0]) {
     const s = predictions[0];
@@ -321,9 +407,21 @@ async function main() {
       s.homeTeam,
       "| home",
       s.prediction.moneyline.home.probability + "%",
-      "| total \~",
-      s.prediction.expectedPoints.total,
-      s.noBet ? "| NO_BET" : ""
+      "| total",
+      s.prediction.totalPoints && s.prediction.totalPoints.noLine
+        ? "no line"
+        : (s.prediction.totalPoints && s.prediction.totalPoints.side) +
+          " " +
+          (s.prediction.totalPoints && s.prediction.totalPoints.line) +
+          " " +
+          (s.prediction.totalPoints && s.prediction.totalPoints.probability) +
+          "%",
+      "| spread",
+      s.prediction.handicap && s.prediction.handicap.noLine
+        ? "no line"
+        : (s.prediction.handicap && s.prediction.handicap.side) +
+          " " +
+          (s.prediction.handicap && s.prediction.handicap.line)
     );
     if (s.form && s.form.home) {
       console.log(
