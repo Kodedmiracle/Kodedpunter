@@ -45,7 +45,9 @@ function totalMarket(projected, line, sigma) {
   };
 }
 
-const SIGMA = { NBA: 16.5, NCAAB: 14 };
+// Kept for the simple helper. Generators price markets in markets.cjs,
+// with an NBA total error of 13 and an NCAAB total error of 11.5.
+const SIGMA = { NBA: 13, NCAAB: 11.5 };
 
 function sigmaFor(competition) {
   return SIGMA[competition] || SIGMA.NBA;

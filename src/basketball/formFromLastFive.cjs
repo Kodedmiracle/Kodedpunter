@@ -13,6 +13,23 @@ function sumQuarters(arr) {
   return s;
 }
 
+function periodShares(arr) {
+  if (!Array.isArray(arr) || arr.length < 2) return null;
+  const nums = [];
+  for (const value of arr) {
+    const n = Number(value);
+    if (!Number.isFinite(n)) return null;
+    nums.push(n);
+  }
+  const all = nums.reduce((sum, n) => sum + n, 0);
+  if (!(all > 0)) return null;
+  const halfPts = nums.length >= 4 ? nums[0] + nums[1] : nums[0];
+  return {
+    halfShare: halfPts / all,
+    quarterShare: nums.length >= 4 ? nums[0] / all : null,
+  };
+}
+
 function scorePair(game) {
   const state = game && game.state;
   const score = state && state.score;
@@ -36,6 +53,10 @@ function formFromLastFive(teamId, games) {
   let n = 0;
   let wins = 0;
   let last = 0;
+  let halfSum = 0;
+  let halfN = 0;
+  let quarterSum = 0;
+  let quarterN = 0;
   const recent = [];
 
   for (const g of rows) {
@@ -57,6 +78,21 @@ function formFromLastFive(teamId, games) {
     scored += forPts;
     conceded += againstPts;
     n++;
+    const state = g.state;
+    const score = state && state.score;
+    const raw =
+      homeId === teamId
+        ? (score && score.homeTeam) || g.homeScore || (score && score.home)
+        : (score && score.awayTeam) || g.awayScore || (score && score.away);
+    const shares = periodShares(raw);
+    if (shares) {
+      halfSum += shares.halfShare;
+      halfN++;
+      if (shares.quarterShare != null) {
+        quarterSum += shares.quarterShare;
+        quarterN++;
+      }
+    }
     if (forPts > againstPts) wins++;
     const playedAt = new Date(g.date).getTime();
     if (Number.isFinite(playedAt)) last = Math.max(last, playedAt);
@@ -80,6 +116,10 @@ function formFromLastFive(teamId, games) {
     wins,
     last,
     recent,
+    halfShare: halfN ? halfSum / halfN : null,
+    halfGames: halfN,
+    quarterShare: quarterN ? quarterSum / quarterN : null,
+    quarterGames: quarterN,
   };
 }
 
@@ -102,4 +142,5 @@ module.exports = {
   blendPpg,
   blendOpp,
   sumQuarters,
+  periodShares,
 };

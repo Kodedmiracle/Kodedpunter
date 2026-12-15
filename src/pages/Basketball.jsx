@@ -14,19 +14,93 @@ function onePerGame(list) {
     const cur = byGame.get(p.matchLabel);
     if (!cur) {
       byGame.set(p.matchLabel, p);
-    } else if (p.marketType === "moneyline" && cur.marketType !== "moneyline") {
-      byGame.set(p.matchLabel, p);
+      continue;
     }
+    const higher = p.probability > cur.probability;
+    const tie = p.probability === cur.probability;
+    const prefer =
+      higher || (tie && p.marketType === "moneyline" && cur.marketType !== "moneyline");
+    if (prefer) byGame.set(p.matchLabel, p);
   }
   return list.filter((p) => byGame.get(p.matchLabel) === p);
 }
 
+function confColor(confidence) {
+  if (confidence === "HIGH") return "#4ade80";
+  if (confidence === "MEDIUM") return "#fbbf24";
+  if (confidence === "LOW") return "#fb923c";
+  return "#a191c4";
+}
+
+function signed(n) {
+  const value = Number(n);
+  if (!Number.isFinite(value)) return "";
+  return (value > 0 ? "+" : "") + value;
+}
+
+function MarketRow({ label, main, sub, confidence }) {
+  return (
+    <div style={styles.mrow}>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={styles.label}>{label}</div>
+        <div style={styles.sub}>{main}</div>
+        {sub ? <div style={styles.extra}>{sub}</div> : null}
+      </div>
+      {confidence ? (
+        <div style={{ ...styles.conf, color: confColor(confidence), flexShrink: 0 }}>
+          {confidence === "NO_LINE" ? "NO LINE" : confidence}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function ouText(market) {
+  if (!market || market.noLine || market.line == null) {
+    const proj = market && market.projected != null ? "proj " + market.projected : "";
+    return { main: "No line" + (proj ? " · " + proj : ""), confidence: "NO_LINE" };
+  }
+  const odds = market.odds && market.odds[market.side === "Over" ? "over" : "under"];
+  return {
+    main:
+      market.side +
+      " " +
+      market.line +
+      " · " +
+      market.probability +
+      "%" +
+      (odds ? " · " + odds : ""),
+    sub:
+      "Over " +
+      (market.over && market.over.probability) +
+      "% · Under " +
+      (market.under && market.under.probability) +
+      "% · proj " +
+      market.projected,
+    confidence: market.confidence,
+  };
+}
+
 function GameCard({ g }) {
   const ml = g.prediction.moneyline;
-  const tp = g.prediction.totalPoints || {};
   const ep = g.prediction.expectedPoints || {};
   const homeFav = ml.home.probability >= ml.away.probability;
   const when = formatKickoff(g.kickoff);
+  const total = ouText(g.prediction.totalPoints);
+  const spread = g.prediction.handicap;
+  const teams = g.prediction.teamTotals || {};
+  const half = g.prediction.firstHalf || {};
+  const quarter = g.prediction.firstQuarter;
+  const margin = g.prediction.margin;
+  const props = (g.prediction.playerProps && g.prediction.playerProps.picks) || [];
+  const spreadMain = !spread || spread.noLine
+    ? "No line · margin " + (ep.home != null ? (ep.home - ep.away).toFixed(1) : "—")
+    : (spread.side === "Home" ? g.homeTeam : g.awayTeam) +
+      " " +
+      signed(spread.side === "Home" ? spread.line : -spread.line) +
+      " · " +
+      spread.probability +
+      "%";
   return (
     <div style={styles.card}>
       <div style={styles.top}>
@@ -41,20 +115,103 @@ function GameCard({ g }) {
         <span>{g.homeTeam}</span>
       </div>
       <div style={styles.lean}>
-        Model lean: {homeFav ? "Home" : "Away"}{" "}
+        Model lean: {homeFav ? g.homeTeam : g.awayTeam}{" "}
         {homeFav ? ml.home.probability : ml.away.probability}%
+        {g.book ? " · SportyBet line" : ""}
       </div>
-      <div style={styles.row}>
-        <div style={styles.box}>
-          <div style={styles.label}>Moneyline</div>
-          <div style={styles.sub}>Home {ml.home.probability}%</div>
-          <div style={styles.sub}>Away {ml.away.probability}%</div>
+      <MarketRow
+        label="Moneyline"
+        main={
+          "Home " +
+          ml.home.probability +
+          "%" +
+          (ml.home.odds ? " · " + ml.home.odds : "") +
+          " · Away " +
+          ml.away.probability +
+          "%" +
+          (ml.away.odds ? " · " + ml.away.odds : "")
+        }
+        confidence={homeFav ? ml.home.confidence : ml.away.confidence}
+      />
+      {spread && (
+        <MarketRow
+          label="Spread"
+          main={spreadMain}
+          sub={!spread.noLine ? "Home " + signed(spread.line) + " · proj margin " + spread.projected : ""}
+          confidence={spread.noLine ? "NO_LINE" : spread.confidence}
+        />
+      )}
+      {g.prediction.totalPoints && (
+        <MarketRow label="Total" main={total.main} sub={total.sub} confidence={total.confidence} />
+      )}
+      {teams.home && <MarketRow label={g.homeTeam + " total"} {...ouText(teams.home)} />}
+      {teams.away && <MarketRow label={g.awayTeam + " total"} {...ouText(teams.away)} />}
+      {half.winner && (
+        <MarketRow
+          label="1st half winner"
+          main={
+            half.winner.side +
+            " " +
+            half.winner.probability +
+            "% · draw " +
+            (half.winner.draw && half.winner.draw.probability) +
+            "%"
+          }
+          sub={half.shareSource === "last-five" ? "From recent period splits" : "League half split"}
+          confidence={half.winner.confidence}
+        />
+      )}
+      {half.totalPoints && (
+        <MarketRow label="1st half total" {...ouText(half.totalPoints)} />
+      )}
+      {quarter && quarter.available && quarter.winner && (
+        <MarketRow
+          label="1st quarter winner"
+          main={quarter.winner.side + " " + quarter.winner.probability + "%"}
+          sub={quarter.shareSource === "last-five" ? "From recent quarters" : "League quarter split"}
+          confidence={quarter.winner.confidence}
+        />
+      )}
+      {quarter && quarter.available && quarter.totalPoints && (
+        <MarketRow label="1st quarter total" {...ouText(quarter.totalPoints)} />
+      )}
+      {margin && margin.bands && (
+        <div style={styles.mrow}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={styles.label}>Winning margin</div>
+            <div style={styles.sub}>
+              {margin.side} · {margin.probability}%
+            </div>
+            <div style={styles.chips}>
+              {margin.bands.map((band) => (
+                <span
+                  key={band.key}
+                  style={band.key === margin.key ? styles.chipOn : styles.chip}
+                >
+                  {band.label} {band.probability}%
+                </span>
+              ))}
+            </div>
+          </div>
+          <div style={{ ...styles.conf, color: confColor(margin.confidence) }}>
+            {margin.confidence}
+          </div>
         </div>
-        <div style={styles.box}>
-          <div style={styles.label}>Total O/U {tp.line ?? "—"}</div>
-          <div style={styles.sub}>Projected {ep.total ?? "—"}</div>
+      )}
+      {props.length > 0 && (
+        <div style={styles.mrow}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={styles.label}>Player props</div>
+            {props.map((prop) => (
+              <div key={prop.stat + prop.key} style={styles.sub}>
+                {prop.label} · {prop.probability}% {prop.confidence}
+                {prop.odds ? " · " + prop.odds : ""}
+                {" · avg " + prop.projected}
+              </div>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 }
@@ -271,8 +428,11 @@ export default function Basketball() {
     <div className="page">
       <h1>Basketball</h1>
       <p style={{ color: "#a191c4", fontSize: "13px", marginBottom: "16px" }}>
-        NBA and college moneylines and full-game totals. Tip-off times use your
-        phone's clock. Today is the West Africa Time day, the same split as football.
+        Moneylines, spreads, team totals, halves, and quarters. Lines are SportyBet
+        Nigeria when the game is on the board. Tip-off times use your phone's clock.
+        Today is the West Africa Time day, the same split as football.
+        {" · NBA upcoming " + upcomingNba.length}
+        {" · NCAAB upcoming " + upcomingNcaa.length}
       </p>
 
       <div style={styles.bestBox}>
@@ -389,7 +549,7 @@ export default function Basketball() {
         )}
         {status === "error" && <div style={styles.err}>{bookError}</div>}
         <p style={styles.hint}>
-          NBA only. Totals use the projected score against the quoted line.
+          NBA only. Totals and spreads use the SportyBet line, not the model's own number.
           Games that have already started are left out.
         </p>
       </div>
@@ -588,5 +748,29 @@ const styles = {
     fontWeight: 700,
     marginBottom: "4px",
   },
-  sub: { fontSize: "12px", color: "#ddd" },
+  sub: { fontSize: "12px", color: "#ddd", overflowWrap: "anywhere" },
+  extra: { fontSize: "11px", color: "#a191c4", marginTop: "2px" },
+  mrow: {
+    display: "flex",
+    gap: "8px",
+    alignItems: "flex-start",
+    padding: "8px 0",
+    borderTop: "1px solid rgba(255,255,255,0.06)",
+  },
+  chips: { display: "flex", flexWrap: "wrap", gap: "6px", marginTop: "6px" },
+  chip: {
+    fontSize: "11px",
+    color: "#ddd",
+    background: "rgba(255,255,255,0.06)",
+    borderRadius: "999px",
+    padding: "3px 8px",
+  },
+  chipOn: {
+    fontSize: "11px",
+    color: "#0b0614",
+    background: "#22e584",
+    borderRadius: "999px",
+    padding: "3px 8px",
+    fontWeight: 800,
+  },
 };

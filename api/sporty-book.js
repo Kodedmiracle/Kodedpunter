@@ -1,3 +1,5 @@
+import { oddsKey } from "../src/sportyOddsKey.js";
+
 const SHARE_URL =
   "https://www.sportybet.com/api/ng/orders/share?throwInvalidEvent=true";
 
@@ -40,13 +42,24 @@ const FOOTBALL = {
   },
 };
 
-const BASKETBALL = {marketId: "219,225,68,228,1,18",
+const BASKETBALL = {
   sportId: "sr:sport:2",
-  // 219 = winner (common), 225 = total points (common) — we keep whatever comes back
-  marketId: "219,225,1,18",
+  // Checked on live NBA and NCAAB events, December 2026:
+  // 219 winner, 223 spread, 225 total, 227/228 team totals,
+  // 60 first-half winner, 68 first-half total, 235/236 first quarter,
+  // 290 winning margin, 768/772/770 player points, rebounds, assists.
+  marketId: "219,223,225,227,228,60,68,235,236,290,768,770,772",
   referer: "https://www.sportybet.com/ng/sport/basketball",
   keepLines: null,
 };
+
+function keepBasketballLeague(name) {
+  const text = String(name || "");
+  if (/women/i.test(text)) return false;
+  if (text === "NBA") return true;
+  if (/^NCAA\b/i.test(text)) return true;
+  return false;
+}
 
 function oddsFor(ev, keepLines, keepBy) {
   const out = {};
@@ -57,7 +70,7 @@ function oddsFor(ev, keepLines, keepBy) {
     for (const o of m.outcomes || []) {
       if (o.isActive !== 1) continue;
       const v = parseFloat(o.odds);
-      if (v > 1) out[m.id + "|" + spec + "|" + o.id] = v;
+      if (v > 1) out[oddsKey(m.id, spec, o.id)] = v;
     }
   }
   return out;
@@ -91,7 +104,7 @@ export default async function handler(req, res) {
 
       const events = [];
       const seen = new Set();
-      const pages = sport === "basketball" || sport === "nba" ? 6 : 12;
+      const pages = sport === "basketball" || sport === "nba" ? 4 : 12;
 
       for (let page = 1; page <= pages; page++) {
         const r = await fetch(listUrl(cfg, page), { headers });
@@ -100,6 +113,7 @@ export default async function handler(req, res) {
         for (const tour of json.data.tournaments || []) {
           for (const ev of tour.events || []) {
             if (seen.has(ev.eventId)) continue;
+            if (cfg === BASKETBALL && !keepBasketballLeague(tour.name)) continue;
             seen.add(ev.eventId);
             events.push({
               eventId: ev.eventId,

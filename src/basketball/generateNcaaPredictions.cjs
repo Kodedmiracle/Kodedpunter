@@ -2,14 +2,12 @@
 // Usage: HIGHLIGHTLY_API_KEY=xxx node src/basketball/generateNcaaPredictions.cjs
 
 const fs = require("fs");
-const { totalMarket, SIGMA } = require("./totals.cjs");
 const { toIsoUtc } = require("./startTime.cjs");
+const { buildGameMarkets, matchBook } = require("./markets.cjs");
+const { loadSportyBooks } = require("./fetchSporty.cjs");
+const { buildPlayerProps, loadAverages, playerKey } = require("./playerProps.cjs");
 
 const KEY = process.env.HIGHLIGHTLY_API_KEY;
-if (!KEY) {
-  console.error("Set HIGHLIGHTLY_API_KEY first");
-  process.exit(1);
-}
 
 const BASE = "https://nba.highlightly.net";
 const HOME_ADV = 3.5;
@@ -21,7 +19,11 @@ async function get(path) {
   const res = await fetch(BASE + path, {
     headers: { "x-rapidapi-key": KEY },
   });
-  if (!res.ok) throw new Error(path + " → HTTP " + res.status);
+  if (!res.ok) {
+    const err = new Error(path + " → HTTP " + res.status);
+    err.status = res.status;
+    throw err;
+  }
   return res.json();
 }
 
@@ -72,7 +74,7 @@ function homeWinProb(margin) {
   return Math.round(capped * 1000) / 10;
 }
 
-function predictGame(match, teams) {
+function predictGame(match, teams, options) {
   const home = teams.get(match.homeTeam && match.homeTeam.id) || {
     name: (match.homeTeam && (match.homeTeam.displayName || match.homeTeam.name)) || "Home",
     logo: (match.homeTeam && match.homeTeam.logo) || null,
@@ -100,7 +102,20 @@ function predictGame(match, teams) {
   const total = expHome + expAway;
   const homePct = homeWinProb(expHome - expAway);
   const awayPct = Math.round((100 - homePct) * 10) / 10;
-  const totalLine = Math.round(total * 2) / 2;
+  const opts = options || {};
+  const hit = matchBook(
+    { homeTeam: home.name, awayTeam: away.name, kickoff: match.date },
+    opts.books || []
+  );
+  const markets = buildGameMarkets({
+    expHome,
+    expAway,
+    competition: "NCAAB",
+    book: hit && hit.book,
+    flipped: hit && hit.flipped,
+    period: {},
+  });
+  const playerProps = buildPlayerProps((hit && hit.book && hit.book.players) || [], opts.averages || null);
 
   return {
     competition: "NCAAB",
@@ -120,22 +135,40 @@ function predictGame(match, teams) {
         home: {
           probability: homePct,
           confidence: conf(homePct),
+          odds: markets.moneylineOdds ? markets.moneylineOdds.home : null,
         },
         away: {
           probability: awayPct,
           confidence: conf(awayPct),
+          odds: markets.moneylineOdds ? markets.moneylineOdds.away : null,
         },
       },
-      totalPoints: totalMarket(total, totalLine, SIGMA.NCAAB) || {
-        line: totalLine,
-        projected: Math.round(total * 10) / 10,
-      },
+      totalPoints: markets.totalPoints,
+      handicap: markets.handicap,
+      teamTotals: markets.teamTotals,
+      firstHalf: markets.firstHalf,
+      firstQuarter: markets.firstQuarter,
+      margin: markets.margin,
+      playerProps,
+      lineSource: hit ? "sportybet" : null,
       sample: { homeGames: home.games || 0, awayGames: away.games || 0 },
     },
+    book: hit
+      ? {
+          source: "sportybet",
+          eventId: hit.book.eventId,
+          league: hit.book.league,
+          flipped: !!hit.flipped,
+        }
+      : null,
   };
 }
 
 async function main() {
+  if (!KEY) {
+    console.error("Set HIGHLIGHTLY_API_KEY first");
+    process.exit(1);
+  }
   const teams = new Map();
   const statsFile = JSON.parse(fs.readFileSync("public/ncaa-team-stats.json", "utf8"));
   for (const id of Object.keys(statsFile)) {
@@ -178,9 +211,36 @@ async function main() {
     if (h && !h.logo) h.logo = m.homeTeam.logo || null;
     if (w && !w.logo) w.logo = m.awayTeam.logo || null;
   }
+  const books = await loadSportyBooks();
+  const propNames = [];
+  for (const book of books) {
+    if (!/^NCAA/i.test(book.league || "")) continue;
+    for (const ladder of book.players || []) {
+      const priced = (ladder.thresholds || []).some(
+        (row) => row.active && row.odds >= 1.6 && row.odds <= 2.4
+      );
+      if (priced && ladder.player) propNames.push(ladder.player);
+    }
+  }
+  let averages = new Map();
+  if (propNames.length) {
+    console.log("Loading season averages for", new Set(propNames.map(playerKey)).size, "players…");
+    averages = await loadAverages(propNames, {
+      league: "NCAA",
+      limit: 12,
+      get,
+      pause: () => new Promise((r) => setTimeout(r, 300)),
+      onError: (name, err) => console.log("player stats skipped", name, err.message),
+    });
+    console.log("Player averages loaded:", averages.size);
+  }
+
   const predictions = [];
+  let lined = 0;
   for (const m of scheduled) {
-    predictions.push(predictGame(m, teams));
+    const row = predictGame(m, teams, { books, averages });
+    if (row.prediction.totalPoints && !row.prediction.totalPoints.noLine) lined++;
+    predictions.push(row);
   }
 
   fs.mkdirSync("public", { recursive: true });
@@ -195,6 +255,8 @@ async function main() {
         generatedAt: new Date().toISOString(),
         matchCount: predictions.length,
         teamsWithStats: teams.size,
+        linesMatched: lined,
+        lineSource: "sportybet",
       },
       null,
       2
@@ -217,7 +279,11 @@ async function main() {
   }
 }
 
-main().catch(function (e) {
-  console.error(e.message);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch(function (e) {
+    console.error(e.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { predictGame };
