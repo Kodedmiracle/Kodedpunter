@@ -14,7 +14,7 @@
           "confidence": "MEDIUM"
         },
         "draw": {
-          "probability": 23.1,
+          "probability": 23,
           "confidence": "VERY LOW"
         },
         "awayWin": {
@@ -28,7 +28,7 @@
           "confidence": "VERY HIGH"
         },
         "homeOrAway": {
-          "probability": 76.9,
+          "probability": 77,
           "confidence": "HIGH"
         },
         "drawOrAway": {
@@ -282,7 +282,7 @@
             "confidence": "VERY HIGH",
             "model": 81.4,
             "qualifies": true,
-            "expected": 27.82,
+            "expected": 27.83,
             "marketId": "900394",
             "outcomeId": "13",
             "specifier": "total=32.5",
@@ -720,7 +720,7 @@
             "confidence": "VERY HIGH",
             "model": 80.5,
             "qualifies": true,
-            "expected": 7.95,
+            "expected": 7.96,
             "marketId": "900393",
             "outcomeId": "12",
             "specifier": "total=5.5",
@@ -796,9 +796,9 @@
             "side": "under",
             "line": 5.5,
             "label": "Under 5.5 offsides",
-            "probability": 84.7,
+            "probability": 84.6,
             "confidence": "VERY HIGH",
-            "model": 84.7,
+            "model": 84.6,
             "qualifies": true,
             "expected": 3.58,
             "marketId": "900396",
@@ -854,7 +854,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 42.1,
+          "probability": 42.2,
           "confidence": "LOW"
         },
         "draw": {
@@ -876,7 +876,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 57.9,
+          "probability": 57.8,
           "confidence": "MEDIUM"
         }
       },
@@ -1174,7 +1174,7 @@
             "confidence": "VERY HIGH",
             "model": 80.4,
             "qualifies": true,
-            "expected": 13.42,
+            "expected": 13.41,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=16.5",
@@ -1453,7 +1453,7 @@
         ],
         [
           0.8,
-          1,
+          0.9,
           0.6,
           0.2,
           0.1,
@@ -1548,7 +1548,7 @@
             "confidence": "VERY HIGH",
             "model": 81.4,
             "qualifies": true,
-            "expected": 33.72,
+            "expected": 33.71,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=28.5",
@@ -1576,11 +1576,11 @@
             "side": "over",
             "line": 18.5,
             "label": "Over 18.5 home shots",
-            "probability": 80.5,
+            "probability": 80.4,
             "confidence": "VERY HIGH",
-            "model": 80.5,
+            "model": 80.4,
             "qualifies": true,
-            "expected": 22.62,
+            "expected": 22.61,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=18.5",
@@ -1608,9 +1608,9 @@
             "side": "under",
             "line": 10.5,
             "label": "Under 10.5 home shots on target",
-            "probability": 84.5,
+            "probability": 84.6,
             "confidence": "VERY HIGH",
-            "model": 84.5,
+            "model": 84.6,
             "qualifies": true,
             "expected": 7.69,
             "marketId": "900546",
@@ -1771,7 +1771,7 @@
       "topScorelines": [
         {
           "score": "1-1",
-          "probability": 13.5
+          "probability": 13.4
         },
         {
           "score": "1-0",
@@ -1810,7 +1810,7 @@
         ],
         [
           11.4,
-          13.5,
+          13.4,
           6.3,
           2.1,
           0.5,
@@ -1953,8 +1953,8 @@
             "model": 73.6
           },
           "homeShotsOnTarget": 4.58,
-          "awayShotsOnTarget": 3.14,
-          "weakerShotsOnTarget": 3.14,
+          "awayShotsOnTarget": 3.15,
+          "weakerShotsOnTarget": 3.15,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -1970,7 +1970,7 @@
             "confidence": "VERY HIGH",
             "model": 81,
             "qualifies": true,
-            "expected": 22.71,
+            "expected": 22.72,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=18.5",
@@ -1982,9 +1982,9 @@
             "side": "under",
             "line": 10.5,
             "label": "Under 10.5 shots on target",
-            "probability": 84.3,
+            "probability": 84.2,
             "confidence": "VERY HIGH",
-            "model": 84.3,
+            "model": 84.2,
             "qualifies": true,
             "expected": 7.72,
             "marketId": "900393",
@@ -1998,9 +1998,9 @@
             "side": "under",
             "line": 16.5,
             "label": "Under 16.5 home shots",
-            "probability": 80.1,
+            "probability": 80,
             "confidence": "VERY HIGH",
-            "model": 80.1,
+            "model": 80,
             "qualifies": true,
             "expected": 13.46,
             "marketId": "900552",
@@ -2046,11 +2046,11 @@
             "side": "over",
             "line": 1.5,
             "label": "Over 1.5 away shots on target",
-            "probability": 82.1,
+            "probability": 82.2,
             "confidence": "VERY HIGH",
-            "model": 82.1,
+            "model": 82.2,
             "qualifies": true,
-            "expected": 3.14,
+            "expected": 3.15,
             "marketId": "900547",
             "outcomeId": "12",
             "specifier": "total=1.5",
@@ -2094,9 +2094,9 @@
             "side": "under",
             "line": 2.5,
             "label": "Under 2.5 away offsides",
-            "probability": 83,
+            "probability": 82.9,
             "confidence": "VERY HIGH",
-            "model": 83,
+            "model": 82.9,
             "qualifies": true,
             "expected": 1.42,
             "marketId": "900569",
@@ -2365,18 +2365,18 @@
         "limitation": "Shots, shots on target, offsides and goalkeeper saves are estimated from expected goals. The fixture feed does not include those counts.",
         "goalkeeperSaves": {
           "yes": {
-            "probability": 32,
+            "probability": 32.1,
             "confidence": "VERY LOW",
-            "model": 32
+            "model": 32.1
           },
           "no": {
-            "probability": 68,
+            "probability": 67.9,
             "confidence": "HIGH",
-            "model": 68
+            "model": 67.9
           },
           "homeShotsOnTarget": 8.09,
-          "awayShotsOnTarget": 2.76,
-          "weakerShotsOnTarget": 2.76,
+          "awayShotsOnTarget": 2.77,
+          "weakerShotsOnTarget": 2.77,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -2392,7 +2392,7 @@
             "confidence": "VERY HIGH",
             "model": 83.1,
             "qualifies": true,
-            "expected": 31.91,
+            "expected": 31.92,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=26.5",
@@ -2436,9 +2436,9 @@
             "side": "under",
             "line": 10.5,
             "label": "Under 10.5 away shots",
-            "probability": 80.3,
+            "probability": 80.2,
             "confidence": "VERY HIGH",
-            "model": 80.3,
+            "model": 80.2,
             "qualifies": true,
             "expected": 8.13,
             "marketId": "900553",
@@ -2472,7 +2472,7 @@
             "confidence": "VERY HIGH",
             "model": 85.3,
             "qualifies": true,
-            "expected": 2.76,
+            "expected": 2.77,
             "marketId": "900547",
             "outcomeId": "13",
             "specifier": "total=4.5",
@@ -2484,9 +2484,9 @@
             "side": "over",
             "line": 2.5,
             "label": "Over 2.5 offsides",
-            "probability": 86.5,
+            "probability": 86.6,
             "confidence": "VERY HIGH",
-            "model": 86.5,
+            "model": 86.6,
             "qualifies": true,
             "expected": 4.89,
             "marketId": "900396",
@@ -2516,11 +2516,11 @@
             "side": "under",
             "line": 2.5,
             "label": "Under 2.5 away offsides",
-            "probability": 87,
+            "probability": 86.9,
             "confidence": "VERY HIGH",
-            "model": 87,
+            "model": 86.9,
             "qualifies": true,
-            "expected": 1.24,
+            "expected": 1.25,
             "marketId": "900569",
             "outcomeId": "13",
             "specifier": "total=2.5",
@@ -2862,7 +2862,7 @@
             "confidence": "VERY HIGH",
             "model": 84.6,
             "qualifies": true,
-            "expected": 11.11,
+            "expected": 11.12,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=14.5",
@@ -2926,7 +2926,7 @@
             "confidence": "VERY HIGH",
             "model": 81.2,
             "qualifies": true,
-            "expected": 2.24,
+            "expected": 2.23,
             "marketId": "900568",
             "outcomeId": "13",
             "specifier": "total=3.5",
@@ -3248,9 +3248,9 @@
             "side": "over",
             "line": 7.5,
             "label": "Over 7.5 shots on target",
-            "probability": 80.3,
+            "probability": 80.4,
             "confidence": "VERY HIGH",
-            "model": 80.3,
+            "model": 80.4,
             "qualifies": true,
             "expected": 10.27,
             "marketId": "900393",
@@ -3486,7 +3486,7 @@
         [
           2.6,
           1.8,
-          1.2,
+          1.3,
           0.5,
           0.1,
           0,
@@ -3497,7 +3497,7 @@
           0
         ],
         [
-          5.3,
+          5.4,
           6.9,
           3.5,
           1.3,
@@ -3750,9 +3750,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 offsides",
-            "probability": 81.8,
+            "probability": 81.9,
             "confidence": "VERY HIGH",
-            "model": 81.8,
+            "model": 81.9,
             "qualifies": true,
             "expected": 5.43,
             "marketId": "900396",
@@ -3902,7 +3902,7 @@
       ],
       "expectedGoals": {
         "home": 2.36,
-        "away": 2.08
+        "away": 2.07
       },
       "scoreMatrix": [
         [
@@ -3936,7 +3936,7 @@
           6.8,
           7.1,
           4.9,
-          2.6,
+          2.5,
           1.1,
           0.4,
           0.1,
@@ -4063,8 +4063,8 @@
             "model": 34
           },
           "homeShotsOnTarget": 7.38,
-          "awayShotsOnTarget": 6.49,
-          "weakerShotsOnTarget": 6.49,
+          "awayShotsOnTarget": 6.48,
+          "weakerShotsOnTarget": 6.48,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -4092,9 +4092,9 @@
             "side": "over",
             "line": 10.5,
             "label": "Over 10.5 shots on target",
-            "probability": 81.6,
+            "probability": 81.5,
             "confidence": "VERY HIGH",
-            "model": 81.6,
+            "model": 81.5,
             "qualifies": true,
             "expected": 13.87,
             "marketId": "900393",
@@ -4128,7 +4128,7 @@
             "confidence": "VERY HIGH",
             "model": 84.5,
             "qualifies": true,
-            "expected": 19.08,
+            "expected": 19.07,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=23.5",
@@ -4160,7 +4160,7 @@
             "confidence": "VERY HIGH",
             "model": 88.7,
             "qualifies": true,
-            "expected": 6.49,
+            "expected": 6.48,
             "marketId": "900547",
             "outcomeId": "12",
             "specifier": "total=3.5",
@@ -4204,9 +4204,9 @@
             "side": "under",
             "line": 4.5,
             "label": "Under 4.5 away offsides",
-            "probability": 82.8,
+            "probability": 82.9,
             "confidence": "VERY HIGH",
-            "model": 82.8,
+            "model": 82.9,
             "qualifies": true,
             "expected": 2.92,
             "marketId": "900569",
@@ -4230,7 +4230,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 64.2,
+          "probability": 64.1,
           "confidence": "MEDIUM"
         },
         "draw": {
@@ -4252,7 +4252,7 @@
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 35.8,
+          "probability": 35.9,
           "confidence": "LOW"
         }
       },
@@ -4292,11 +4292,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 60.4,
+          "probability": 60.3,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 39.6,
+          "probability": 39.7,
           "confidence": "LOW"
         }
       },
@@ -4530,11 +4530,11 @@
             "side": "over",
             "line": 20.5,
             "label": "Over 20.5 home shots",
-            "probability": 82.5,
+            "probability": 82.4,
             "confidence": "VERY HIGH",
-            "model": 82.5,
+            "model": 82.4,
             "qualifies": true,
-            "expected": 25.2,
+            "expected": 25.19,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=20.5",
@@ -4680,11 +4680,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 50.9,
+          "probability": 51,
           "confidence": "MEDIUM"
         },
         "no": {
-          "probability": 49.1,
+          "probability": 49,
           "confidence": "LOW"
         }
       },
@@ -4698,11 +4698,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 71.4,
+          "probability": 71.5,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 28.6,
+          "probability": 28.5,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -4906,7 +4906,7 @@
             "confidence": "HIGH",
             "model": 72.4
           },
-          "homeShotsOnTarget": 4.06,
+          "homeShotsOnTarget": 4.07,
           "awayShotsOnTarget": 3.62,
           "weakerShotsOnTarget": 3.62,
           "blended": false,
@@ -4924,7 +4924,7 @@
             "confidence": "VERY HIGH",
             "model": 80.4,
             "qualifies": true,
-            "expected": 22.6,
+            "expected": 22.61,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=18.5",
@@ -4940,7 +4940,7 @@
             "confidence": "VERY HIGH",
             "model": 84.6,
             "qualifies": true,
-            "expected": 7.68,
+            "expected": 7.69,
             "marketId": "900393",
             "outcomeId": "13",
             "specifier": "total=10.5",
@@ -4988,7 +4988,7 @@
             "confidence": "VERY HIGH",
             "model": 88.2,
             "qualifies": true,
-            "expected": 4.06,
+            "expected": 4.07,
             "marketId": "900546",
             "outcomeId": "13",
             "specifier": "total=6.5",
@@ -5390,9 +5390,9 @@
             "side": "over",
             "line": 13.5,
             "label": "Over 13.5 away shots",
-            "probability": 80.6,
+            "probability": 80.5,
             "confidence": "VERY HIGH",
-            "model": 80.6,
+            "model": 80.5,
             "qualifies": true,
             "expected": 17.1,
             "marketId": "900553",
@@ -5442,7 +5442,7 @@
             "confidence": "VERY HIGH",
             "model": 82.1,
             "qualifies": true,
-            "expected": 4.58,
+            "expected": 4.57,
             "marketId": "900396",
             "outcomeId": "13",
             "specifier": "total=6.5",
@@ -5741,14 +5741,14 @@
         "limitation": "Shots, shots on target, offsides and goalkeeper saves are estimated from expected goals. The fixture feed does not include those counts.",
         "goalkeeperSaves": {
           "yes": {
-            "probability": 52.4,
+            "probability": 52.5,
             "confidence": "MEDIUM",
-            "model": 52.4
+            "model": 52.5
           },
           "no": {
-            "probability": 47.6,
+            "probability": 47.5,
             "confidence": "LOW",
-            "model": 47.6
+            "model": 47.5
           },
           "homeShotsOnTarget": 14.06,
           "awayShotsOnTarget": 3.9,
@@ -5768,7 +5768,7 @@
             "confidence": "VERY HIGH",
             "model": 99.1,
             "qualifies": true,
-            "expected": 52.82,
+            "expected": 52.83,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=36.5",
@@ -5816,7 +5816,7 @@
             "confidence": "VERY HIGH",
             "model": 80.7,
             "qualifies": true,
-            "expected": 11.46,
+            "expected": 11.47,
             "marketId": "900553",
             "outcomeId": "12",
             "specifier": "total=8.5",
@@ -6394,11 +6394,11 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 61.6,
+          "probability": 61.5,
           "confidence": "MEDIUM"
         },
         "under25": {
-          "probability": 38.4,
+          "probability": 38.5,
           "confidence": "LOW"
         },
         "over35": {
@@ -6457,7 +6457,7 @@
           5.4,
           2.4,
           0.8,
-          0.3,
+          0.2,
           0.1,
           0,
           0,
@@ -6624,9 +6624,9 @@
             "side": "over",
             "line": 6.5,
             "label": "Over 6.5 shots on target",
-            "probability": 86.6,
+            "probability": 86.5,
             "confidence": "VERY HIGH",
-            "model": 86.6,
+            "model": 86.5,
             "qualifies": true,
             "expected": 9.93,
             "marketId": "900393",
@@ -6656,9 +6656,9 @@
             "side": "over",
             "line": 12.5,
             "label": "Over 12.5 away shots",
-            "probability": 82.4,
+            "probability": 82.3,
             "confidence": "VERY HIGH",
-            "model": 82.4,
+            "model": 82.3,
             "qualifies": true,
             "expected": 16.26,
             "marketId": "900553",
@@ -6770,13 +6770,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 43.3,
+          "probability": 43.2,
           "confidence": "LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 56.7,
+          "probability": 56.8,
           "confidence": "MEDIUM"
         },
         "homeOrAway": {
@@ -6808,11 +6808,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 77.4,
+          "probability": 77.5,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 22.6,
+          "probability": 22.5,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -6846,12 +6846,12 @@
           "probability": 8.6
         },
         {
-          "score": "0-2",
+          "score": "2-1",
           "probability": 7.4
         },
         {
-          "score": "2-1",
-          "probability": 7.4
+          "score": "0-2",
+          "probability": 7.3
         }
       ],
       "expectedGoals": {
@@ -6862,7 +6862,7 @@
         [
           7.2,
           8.6,
-          7.4,
+          7.3,
           3.8,
           1.4,
           0.4,
@@ -6888,7 +6888,7 @@
         [
           4.8,
           7.4,
-          5.6,
+          5.7,
           2.9,
           1.1,
           0.3,
@@ -7016,9 +7016,9 @@
             "confidence": "HIGH",
             "model": 65.9
           },
-          "homeShotsOnTarget": 3.87,
+          "homeShotsOnTarget": 3.88,
           "awayShotsOnTarget": 4.8,
-          "weakerShotsOnTarget": 3.87,
+          "weakerShotsOnTarget": 3.88,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -7034,7 +7034,7 @@
             "confidence": "VERY HIGH",
             "model": 83.8,
             "qualifies": true,
-            "expected": 25.52,
+            "expected": 25.53,
             "marketId": "900394",
             "outcomeId": "13",
             "specifier": "total=30.5",
@@ -7062,11 +7062,11 @@
             "side": "over",
             "line": 8.5,
             "label": "Over 8.5 home shots",
-            "probability": 80.1,
+            "probability": 80.2,
             "confidence": "VERY HIGH",
-            "model": 80.1,
+            "model": 80.2,
             "qualifies": true,
-            "expected": 11.39,
+            "expected": 11.4,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=8.5",
@@ -7098,7 +7098,7 @@
             "confidence": "VERY HIGH",
             "model": 80.4,
             "qualifies": true,
-            "expected": 3.87,
+            "expected": 3.88,
             "marketId": "900546",
             "outcomeId": "13",
             "specifier": "total=5.5",
@@ -7126,9 +7126,9 @@
             "side": "over",
             "line": 1.5,
             "label": "Over 1.5 offsides",
-            "probability": 90.1,
+            "probability": 90.2,
             "confidence": "VERY HIGH",
-            "model": 90.1,
+            "model": 90.2,
             "qualifies": true,
             "expected": 3.91,
             "marketId": "900396",
@@ -7146,7 +7146,7 @@
             "confidence": "VERY HIGH",
             "model": 82.5,
             "qualifies": true,
-            "expected": 1.74,
+            "expected": 1.75,
             "marketId": "900568",
             "outcomeId": "12",
             "specifier": "total=0.5",
@@ -7158,9 +7158,9 @@
             "side": "under",
             "line": 3.5,
             "label": "Under 3.5 away offsides",
-            "probability": 82.6,
+            "probability": 82.7,
             "confidence": "VERY HIGH",
-            "model": 82.6,
+            "model": 82.7,
             "qualifies": true,
             "expected": 2.16,
             "marketId": "900569",
@@ -7861,7 +7861,7 @@
             "model": 38.3
           },
           "homeShotsOnTarget": 6.04,
-          "awayShotsOnTarget": 6.99,
+          "awayShotsOnTarget": 6.98,
           "weakerShotsOnTarget": 6.04,
           "blended": false,
           "marketId": "800829",
@@ -7878,7 +7878,7 @@
             "confidence": "VERY HIGH",
             "model": 82.6,
             "qualifies": true,
-            "expected": 38.33,
+            "expected": 38.32,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=32.5",
@@ -7926,7 +7926,7 @@
             "confidence": "VERY HIGH",
             "model": 81.1,
             "qualifies": true,
-            "expected": 20.55,
+            "expected": 20.54,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=24.5",
@@ -7958,7 +7958,7 @@
             "confidence": "VERY HIGH",
             "model": 82.6,
             "qualifies": true,
-            "expected": 6.99,
+            "expected": 6.98,
             "marketId": "900547",
             "outcomeId": "12",
             "specifier": "total=4.5",
@@ -8282,9 +8282,9 @@
             "confidence": "LOW",
             "model": 44
           },
-          "homeShotsOnTarget": 4.75,
+          "homeShotsOnTarget": 4.76,
           "awayShotsOnTarget": 8.27,
-          "weakerShotsOnTarget": 4.75,
+          "weakerShotsOnTarget": 4.76,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -8328,9 +8328,9 @@
             "side": "over",
             "line": 10.5,
             "label": "Over 10.5 home shots",
-            "probability": 82.3,
+            "probability": 82.4,
             "confidence": "VERY HIGH",
-            "model": 82.3,
+            "model": 82.4,
             "qualifies": true,
             "expected": 13.99,
             "marketId": "900552",
@@ -8344,11 +8344,11 @@
             "side": "over",
             "line": 19.5,
             "label": "Over 19.5 away shots",
-            "probability": 83.6,
+            "probability": 83.5,
             "confidence": "VERY HIGH",
-            "model": 83.6,
+            "model": 83.5,
             "qualifies": true,
-            "expected": 24.32,
+            "expected": 24.31,
             "marketId": "900553",
             "outcomeId": "12",
             "specifier": "total=19.5",
@@ -8364,7 +8364,7 @@
             "confidence": "VERY HIGH",
             "model": 85.3,
             "qualifies": true,
-            "expected": 4.75,
+            "expected": 4.76,
             "marketId": "900546",
             "outcomeId": "12",
             "specifier": "total=2.5",
@@ -8396,7 +8396,7 @@
             "confidence": "VERY HIGH",
             "model": 83.6,
             "qualifies": true,
-            "expected": 5.87,
+            "expected": 5.86,
             "marketId": "900396",
             "outcomeId": "12",
             "specifier": "total=3.5",
@@ -8496,11 +8496,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 80.4,
+          "probability": 80.5,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 19.6,
+          "probability": 19.5,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -8722,7 +8722,7 @@
             "confidence": "VERY HIGH",
             "model": 81.8,
             "qualifies": true,
-            "expected": 27.25,
+            "expected": 27.26,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=22.5",
@@ -8734,9 +8734,9 @@
             "side": "over",
             "line": 6.5,
             "label": "Over 6.5 shots on target",
-            "probability": 81.6,
+            "probability": 81.7,
             "confidence": "VERY HIGH",
-            "model": 81.6,
+            "model": 81.7,
             "qualifies": true,
             "expected": 9.27,
             "marketId": "900393",
@@ -8754,7 +8754,7 @@
             "confidence": "VERY HIGH",
             "model": 80.2,
             "qualifies": true,
-            "expected": 15.92,
+            "expected": 15.93,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=12.5",
@@ -8766,11 +8766,11 @@
             "side": "under",
             "line": 14.5,
             "label": "Under 14.5 away shots",
-            "probability": 82.9,
+            "probability": 82.8,
             "confidence": "VERY HIGH",
-            "model": 82.9,
+            "model": 82.8,
             "qualifies": true,
-            "expected": 11.33,
+            "expected": 11.34,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=14.5",
@@ -8798,9 +8798,9 @@
             "side": "under",
             "line": 5.5,
             "label": "Under 5.5 away shots on target",
-            "probability": 80.8,
+            "probability": 80.7,
             "confidence": "VERY HIGH",
-            "model": 80.8,
+            "model": 80.7,
             "qualifies": true,
             "expected": 3.85,
             "marketId": "900547",
@@ -9127,8 +9127,8 @@
             "model": 64.3
           },
           "homeShotsOnTarget": 5.12,
-          "awayShotsOnTarget": 3.85,
-          "weakerShotsOnTarget": 3.85,
+          "awayShotsOnTarget": 3.86,
+          "weakerShotsOnTarget": 3.86,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -9144,7 +9144,7 @@
             "confidence": "VERY HIGH",
             "model": 82.9,
             "qualifies": true,
-            "expected": 26.39,
+            "expected": 26.4,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=21.5",
@@ -9156,9 +9156,9 @@
             "side": "under",
             "line": 11.5,
             "label": "Under 11.5 shots on target",
-            "probability": 80.6,
+            "probability": 80.5,
             "confidence": "VERY HIGH",
-            "model": 80.6,
+            "model": 80.5,
             "qualifies": true,
             "expected": 8.97,
             "marketId": "900393",
@@ -9224,7 +9224,7 @@
             "confidence": "VERY HIGH",
             "model": 80.7,
             "qualifies": true,
-            "expected": 3.85,
+            "expected": 3.86,
             "marketId": "900547",
             "outcomeId": "13",
             "specifier": "total=5.5",
@@ -9256,7 +9256,7 @@
             "confidence": "VERY HIGH",
             "model": 90,
             "qualifies": true,
-            "expected": 2.3,
+            "expected": 2.31,
             "marketId": "900568",
             "outcomeId": "12",
             "specifier": "total=0.5",
@@ -9298,7 +9298,7 @@
           "confidence": "MEDIUM"
         },
         "draw": {
-          "probability": 20.7,
+          "probability": 20.6,
           "confidence": "VERY LOW"
         },
         "awayWin": {
@@ -9312,7 +9312,7 @@
           "confidence": "VERY HIGH"
         },
         "homeOrAway": {
-          "probability": 79.3,
+          "probability": 79.4,
           "confidence": "HIGH"
         },
         "drawOrAway": {
@@ -9383,7 +9383,7 @@
         },
         {
           "score": "1-0",
-          "probability": 6.1
+          "probability": 6
         }
       ],
       "expectedGoals": {
@@ -9405,7 +9405,7 @@
           0
         ],
         [
-          6.1,
+          6,
           9,
           5.1,
           2.1,
@@ -9716,7 +9716,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 35.1,
+          "probability": 35.2,
           "confidence": "LOW"
         },
         "draw": {
@@ -9738,7 +9738,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 64.9,
+          "probability": 64.8,
           "confidence": "MEDIUM"
         }
       },
@@ -9778,11 +9778,11 @@
           "confidence": "LOW"
         },
         "over35": {
-          "probability": 37,
+          "probability": 37.1,
           "confidence": "LOW"
         },
         "under35": {
-          "probability": 63,
+          "probability": 62.9,
           "confidence": "MEDIUM"
         }
       },
@@ -10146,13 +10146,13 @@
           "confidence": "VERY LOW"
         },
         "awayWin": {
-          "probability": 21.8,
+          "probability": 21.9,
           "confidence": "VERY LOW"
         }
       },
       "doubleChance": {
         "homeOrDraw": {
-          "probability": 78.2,
+          "probability": 78.1,
           "confidence": "HIGH"
         },
         "homeOrAway": {
@@ -10410,7 +10410,7 @@
             "confidence": "VERY HIGH",
             "model": 82.8,
             "qualifies": true,
-            "expected": 26.63,
+            "expected": 26.64,
             "marketId": "900394",
             "outcomeId": "13",
             "specifier": "total=31.5",
@@ -10486,9 +10486,9 @@
             "side": "over",
             "line": 1.5,
             "label": "Over 1.5 away shots on target",
-            "probability": 85.3,
+            "probability": 85.4,
             "confidence": "VERY HIGH",
-            "model": 85.3,
+            "model": 85.4,
             "qualifies": true,
             "expected": 3.4,
             "marketId": "900547",
@@ -10832,7 +10832,7 @@
             "confidence": "VERY HIGH",
             "model": 81,
             "qualifies": true,
-            "expected": 27.91,
+            "expected": 27.92,
             "marketId": "900394",
             "outcomeId": "13",
             "specifier": "total=32.5",
@@ -10864,7 +10864,7 @@
             "confidence": "VERY HIGH",
             "model": 82.7,
             "qualifies": true,
-            "expected": 13.11,
+            "expected": 13.12,
             "marketId": "900552",
             "outcomeId": "13",
             "specifier": "total=16.5",
@@ -11404,7 +11404,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 66.1,
+          "probability": 66,
           "confidence": "HIGH"
         },
         "draw": {
@@ -11426,7 +11426,7 @@
           "confidence": "VERY HIGH"
         },
         "drawOrAway": {
-          "probability": 33.9,
+          "probability": 34,
           "confidence": "VERY LOW"
         }
       },
@@ -11704,11 +11704,11 @@
             "side": "over",
             "line": 21.5,
             "label": "Over 21.5 home shots",
-            "probability": 81.1,
+            "probability": 81,
             "confidence": "VERY HIGH",
-            "model": 81.1,
+            "model": 81,
             "qualifies": true,
-            "expected": 26.02,
+            "expected": 26.01,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=21.5",
@@ -11724,7 +11724,7 @@
             "confidence": "VERY HIGH",
             "model": 82.3,
             "qualifies": true,
-            "expected": 13.17,
+            "expected": 13.18,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=16.5",
@@ -12126,9 +12126,9 @@
             "side": "over",
             "line": 21.5,
             "label": "Over 21.5 home shots",
-            "probability": 83.3,
+            "probability": 83.2,
             "confidence": "VERY HIGH",
-            "model": 83.3,
+            "model": 83.2,
             "qualifies": true,
             "expected": 26.46,
             "marketId": "900552",
@@ -12226,7 +12226,7 @@
             "confidence": "VERY HIGH",
             "model": 83.8,
             "qualifies": true,
-            "expected": 2.1,
+            "expected": 2.11,
             "marketId": "900569",
             "outcomeId": "13",
             "specifier": "total=3.5",
@@ -12387,7 +12387,7 @@
         [
           2.6,
           5,
-          4.8,
+          4.9,
           3.1,
           1.5,
           0.6,
@@ -12873,7 +12873,7 @@
         ],
         [
           0.1,
-          0.2,
+          0.1,
           0.1,
           0.1,
           0,
@@ -12942,7 +12942,7 @@
             "confidence": "VERY HIGH",
             "model": 84.2,
             "qualifies": true,
-            "expected": 39.83,
+            "expected": 39.82,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=33.5",
@@ -12970,11 +12970,11 @@
             "side": "over",
             "line": 20.5,
             "label": "Over 20.5 home shots",
-            "probability": 80.5,
+            "probability": 80.4,
             "confidence": "VERY HIGH",
-            "model": 80.5,
+            "model": 80.4,
             "qualifies": true,
-            "expected": 24.82,
+            "expected": 24.81,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=20.5",
@@ -13002,9 +13002,9 @@
             "side": "over",
             "line": 5.5,
             "label": "Over 5.5 home shots on target",
-            "probability": 84.6,
+            "probability": 84.5,
             "confidence": "VERY HIGH",
-            "model": 84.6,
+            "model": 84.5,
             "qualifies": true,
             "expected": 8.44,
             "marketId": "900546",
@@ -13346,7 +13346,7 @@
             "confidence": "LOW",
             "model": 44.2
           },
-          "homeShotsOnTarget": 6.11,
+          "homeShotsOnTarget": 6.12,
           "awayShotsOnTarget": 5.78,
           "weakerShotsOnTarget": 5.78,
           "blended": false,
@@ -13389,17 +13389,17 @@
           },
           "homeShots": {
             "key": "homeShots",
-            "side": "under",
-            "line": 21.5,
-            "label": "Under 21.5 home shots",
-            "probability": 80,
+            "side": "over",
+            "line": 13.5,
+            "label": "Over 13.5 home shots",
+            "probability": 85.7,
             "confidence": "VERY HIGH",
-            "model": 80,
+            "model": 85.7,
             "qualifies": true,
-            "expected": 17.98,
+            "expected": 17.99,
             "marketId": "900552",
-            "outcomeId": "13",
-            "specifier": "total=21.5",
+            "outcomeId": "12",
+            "specifier": "total=13.5",
             "blended": false,
             "quote": null
           },
@@ -13428,7 +13428,7 @@
             "confidence": "VERY HIGH",
             "model": 83.5,
             "qualifies": true,
-            "expected": 6.11,
+            "expected": 6.12,
             "marketId": "900546",
             "outcomeId": "13",
             "specifier": "total=8.5",
@@ -13576,11 +13576,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 52.8,
+          "probability": 52.9,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 47.2,
+          "probability": 47.1,
           "confidence": "LOW"
         }
       },
@@ -13830,11 +13830,11 @@
             "side": "over",
             "line": 8.5,
             "label": "Over 8.5 away shots",
-            "probability": 80.4,
+            "probability": 80.5,
             "confidence": "VERY HIGH",
-            "model": 80.4,
+            "model": 80.5,
             "qualifies": true,
-            "expected": 11.43,
+            "expected": 11.44,
             "marketId": "900553",
             "outcomeId": "12",
             "specifier": "total=8.5",
@@ -13936,7 +13936,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 30.3,
+          "probability": 30.4,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -13958,7 +13958,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 69.7,
+          "probability": 69.6,
           "confidence": "HIGH"
         }
       },
@@ -14240,7 +14240,7 @@
             "confidence": "VERY HIGH",
             "model": 84.8,
             "qualifies": true,
-            "expected": 14.37,
+            "expected": 14.38,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=10.5",
@@ -14268,9 +14268,9 @@
             "side": "over",
             "line": 2.5,
             "label": "Over 2.5 home shots on target",
-            "probability": 86.5,
+            "probability": 86.6,
             "confidence": "VERY HIGH",
-            "model": 86.5,
+            "model": 86.6,
             "qualifies": true,
             "expected": 4.89,
             "marketId": "900546",
@@ -14404,11 +14404,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 86,
+          "probability": 86.1,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 14,
+          "probability": 13.9,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -14646,7 +14646,7 @@
             "confidence": "VERY HIGH",
             "model": 81.6,
             "qualifies": true,
-            "expected": 10.61,
+            "expected": 10.62,
             "marketId": "900393",
             "outcomeId": "13",
             "specifier": "total=13.5",
@@ -14690,9 +14690,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 home shots on target",
-            "probability": 80.6,
+            "probability": 80.5,
             "confidence": "VERY HIGH",
-            "model": 80.6,
+            "model": 80.5,
             "qualifies": true,
             "expected": 5.53,
             "marketId": "900546",
@@ -14808,11 +14808,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 76.2,
+          "probability": 76.1,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 23.8,
+          "probability": 23.9,
           "confidence": "VERY LOW"
         }
       },
@@ -14842,11 +14842,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 58.6,
+          "probability": 58.5,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 41.4,
+          "probability": 41.5,
           "confidence": "LOW"
         }
       },
@@ -15052,7 +15052,7 @@
             "confidence": "VERY HIGH",
             "model": 84.3,
             "qualifies": true,
-            "expected": 37.67,
+            "expected": 37.66,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=31.5",
@@ -15100,7 +15100,7 @@
             "confidence": "VERY HIGH",
             "model": 83.1,
             "qualifies": true,
-            "expected": 20.22,
+            "expected": 20.21,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=24.5",
@@ -15180,7 +15180,7 @@
             "confidence": "VERY HIGH",
             "model": 81.5,
             "qualifies": true,
-            "expected": 3.1,
+            "expected": 3.09,
             "marketId": "900569",
             "outcomeId": "12",
             "specifier": "total=1.5",
@@ -15296,7 +15296,7 @@
       ],
       "expectedGoals": {
         "home": 2.34,
-        "away": 1.11
+        "away": 1.12
       },
       "scoreMatrix": [
         [
@@ -15352,7 +15352,7 @@
           0
         ],
         [
-          4,
+          3.9,
           4.4,
           2.5,
           0.9,
@@ -15365,7 +15365,7 @@
           0
         ],
         [
-          1.9,
+          1.8,
           2.1,
           1.1,
           0.4,
@@ -15652,11 +15652,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 66.9,
+          "probability": 66.8,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 33.1,
+          "probability": 33.2,
           "confidence": "VERY LOW"
         }
       },
@@ -15735,10 +15735,10 @@
           0
         ],
         [
-          5.5,
+          5.6,
           10.3,
           7.2,
-          3.7,
+          3.6,
           1.4,
           0.4,
           0.1,
@@ -15869,14 +15869,14 @@
         "limitation": "Shots, shots on target, offsides and goalkeeper saves are estimated from expected goals. The fixture feed does not include those counts.",
         "goalkeeperSaves": {
           "yes": {
-            "probability": 47.1,
+            "probability": 47,
             "confidence": "LOW",
-            "model": 47.1
+            "model": 47
           },
           "no": {
-            "probability": 52.9,
+            "probability": 53,
             "confidence": "MEDIUM",
-            "model": 52.9
+            "model": 53
           },
           "homeShotsOnTarget": 5.87,
           "awayShotsOnTarget": 4.73,
@@ -15940,9 +15940,9 @@
             "side": "over",
             "line": 10.5,
             "label": "Over 10.5 away shots",
-            "probability": 81.9,
+            "probability": 81.8,
             "confidence": "VERY HIGH",
-            "model": 81.9,
+            "model": 81.8,
             "qualifies": true,
             "expected": 13.91,
             "marketId": "900553",
@@ -15972,9 +15972,9 @@
             "side": "under",
             "line": 6.5,
             "label": "Under 6.5 away shots on target",
-            "probability": 80,
+            "probability": 80.1,
             "confidence": "VERY HIGH",
-            "model": 80,
+            "model": 80.1,
             "qualifies": true,
             "expected": 4.73,
             "marketId": "900547",
@@ -16092,11 +16092,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 76.7,
+          "probability": 76.8,
           "confidence": "HIGH"
         },
         "under15": {
-          "probability": 23.3,
+          "probability": 23.2,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -16291,14 +16291,14 @@
         "limitation": "Shots, shots on target, offsides and goalkeeper saves are estimated from expected goals. The fixture feed does not include those counts.",
         "goalkeeperSaves": {
           "yes": {
-            "probability": 27.5,
+            "probability": 27.6,
             "confidence": "VERY LOW",
-            "model": 27.5
+            "model": 27.6
           },
           "no": {
-            "probability": 72.5,
+            "probability": 72.4,
             "confidence": "HIGH",
-            "model": 72.5
+            "model": 72.4
           },
           "homeShotsOnTarget": 5.75,
           "awayShotsOnTarget": 2.82,
@@ -16314,11 +16314,11 @@
             "side": "under",
             "line": 29.5,
             "label": "Under 29.5 shots",
-            "probability": 80.7,
+            "probability": 80.6,
             "confidence": "VERY HIGH",
-            "model": 80.7,
+            "model": 80.6,
             "qualifies": true,
-            "expected": 25.2,
+            "expected": 25.21,
             "marketId": "900394",
             "outcomeId": "13",
             "specifier": "total=29.5",
@@ -16462,7 +16462,7 @@
     "matchId": 559586,
     "homeTeam": "Le Mans",
     "awayTeam": "Olympique Lyonnais",
-    "homeCrest": "https://crests.football-data.org/535.png",
+    "homeCrest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
     "awayCrest": "https://crests.football-data.org/523.png",
     "kickoff": "2027-01-03T14:00:00Z",
     "prediction": {
@@ -16768,9 +16768,9 @@
             "side": "under",
             "line": 16.5,
             "label": "Under 16.5 home shots",
-            "probability": 81.9,
+            "probability": 81.8,
             "confidence": "VERY HIGH",
-            "model": 81.9,
+            "model": 81.8,
             "qualifies": true,
             "expected": 13.23,
             "marketId": "900552",
@@ -16991,7 +16991,7 @@
           4.9,
           3.4,
           2,
-          0.6,
+          0.7,
           0.2,
           0,
           0,
@@ -17135,14 +17135,14 @@
         "limitation": "Shots, shots on target, offsides and goalkeeper saves are estimated from expected goals. The fixture feed does not include those counts.",
         "goalkeeperSaves": {
           "yes": {
-            "probability": 33.4,
+            "probability": 33.5,
             "confidence": "VERY LOW",
-            "model": 33.4
+            "model": 33.5
           },
           "no": {
-            "probability": 66.6,
+            "probability": 66.5,
             "confidence": "HIGH",
-            "model": 66.6
+            "model": 66.5
           },
           "homeShotsOnTarget": 6.86,
           "awayShotsOnTarget": 3.05,
@@ -17158,9 +17158,9 @@
             "side": "over",
             "line": 24.5,
             "label": "Over 24.5 shots",
-            "probability": 80.3,
+            "probability": 80.4,
             "confidence": "VERY HIGH",
-            "model": 80.3,
+            "model": 80.4,
             "qualifies": true,
             "expected": 29.15,
             "marketId": "900394",
@@ -17374,11 +17374,11 @@
           "confidence": "LOW"
         },
         "over35": {
-          "probability": 33.7,
+          "probability": 33.8,
           "confidence": "VERY LOW"
         },
         "under35": {
-          "probability": 66.3,
+          "probability": 66.2,
           "confidence": "HIGH"
         }
       },
@@ -17567,8 +17567,8 @@
             "model": 65.1
           },
           "homeShotsOnTarget": 5.64,
-          "awayShotsOnTarget": 3.52,
-          "weakerShotsOnTarget": 3.52,
+          "awayShotsOnTarget": 3.53,
+          "weakerShotsOnTarget": 3.53,
           "blended": false,
           "marketId": "800829",
           "yesOutcomeId": "74",
@@ -17644,9 +17644,9 @@
             "side": "over",
             "line": 3.5,
             "label": "Over 3.5 home shots on target",
-            "probability": 81.3,
+            "probability": 81.4,
             "confidence": "VERY HIGH",
-            "model": 81.3,
+            "model": 81.4,
             "qualifies": true,
             "expected": 5.64,
             "marketId": "900546",
@@ -17664,7 +17664,7 @@
             "confidence": "VERY HIGH",
             "model": 85.4,
             "qualifies": true,
-            "expected": 3.52,
+            "expected": 3.53,
             "marketId": "900547",
             "outcomeId": "13",
             "specifier": "total=5.5",
@@ -18038,7 +18038,7 @@
             "confidence": "VERY HIGH",
             "model": 80.4,
             "qualifies": true,
-            "expected": 15.21,
+            "expected": 15.22,
             "marketId": "900552",
             "outcomeId": "13",
             "specifier": "total=18.5",
@@ -18050,11 +18050,11 @@
             "side": "under",
             "line": 20.5,
             "label": "Under 20.5 away shots",
-            "probability": 82.8,
+            "probability": 82.9,
             "confidence": "VERY HIGH",
-            "model": 82.8,
+            "model": 82.9,
             "qualifies": true,
-            "expected": 16.66,
+            "expected": 16.65,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=20.5",
@@ -18184,11 +18184,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 76.6,
+          "probability": 76.5,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 23.4,
+          "probability": 23.5,
           "confidence": "VERY LOW"
         }
       },
@@ -18410,7 +18410,7 @@
             "confidence": "LOW",
             "model": 38.9
           },
-          "homeShotsOnTarget": 9.09,
+          "homeShotsOnTarget": 9.08,
           "awayShotsOnTarget": 5.12,
           "weakerShotsOnTarget": 5.12,
           "blended": false,
@@ -18428,7 +18428,7 @@
             "confidence": "VERY HIGH",
             "model": 83.4,
             "qualifies": true,
-            "expected": 41.77,
+            "expected": 41.76,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=35.5",
@@ -18460,7 +18460,7 @@
             "confidence": "VERY HIGH",
             "model": 84.4,
             "qualifies": true,
-            "expected": 26.72,
+            "expected": 26.71,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=21.5",
@@ -18492,7 +18492,7 @@
             "confidence": "VERY HIGH",
             "model": 80.1,
             "qualifies": true,
-            "expected": 9.09,
+            "expected": 9.08,
             "marketId": "900546",
             "outcomeId": "12",
             "specifier": "total=6.5",
@@ -18524,7 +18524,7 @@
             "confidence": "VERY HIGH",
             "model": 80.4,
             "qualifies": true,
-            "expected": 6.4,
+            "expected": 6.39,
             "marketId": "900396",
             "outcomeId": "13",
             "specifier": "total=8.5",
@@ -18850,7 +18850,7 @@
             "confidence": "VERY HIGH",
             "model": 93.4,
             "qualifies": true,
-            "expected": 46.54,
+            "expected": 46.53,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=36.5",
@@ -18882,7 +18882,7 @@
             "confidence": "VERY HIGH",
             "model": 87.4,
             "qualifies": true,
-            "expected": 30.81,
+            "expected": 30.8,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=24.5",
@@ -18894,9 +18894,9 @@
             "side": "under",
             "line": 19.5,
             "label": "Under 19.5 away shots",
-            "probability": 83.1,
+            "probability": 83,
             "confidence": "VERY HIGH",
-            "model": 83.1,
+            "model": 83,
             "qualifies": true,
             "expected": 15.73,
             "marketId": "900553",
@@ -19676,7 +19676,7 @@
             "confidence": "MEDIUM",
             "model": 52.4
           },
-          "homeShotsOnTarget": 7.14,
+          "homeShotsOnTarget": 7.15,
           "awayShotsOnTarget": 4.23,
           "weakerShotsOnTarget": 4.23,
           "blended": false,
@@ -19694,7 +19694,7 @@
             "confidence": "VERY HIGH",
             "model": 80.2,
             "qualifies": true,
-            "expected": 33.45,
+            "expected": 33.46,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=28.5",
@@ -19706,9 +19706,9 @@
             "side": "under",
             "line": 14.5,
             "label": "Under 14.5 shots on target",
-            "probability": 82.6,
+            "probability": 82.5,
             "confidence": "VERY HIGH",
-            "model": 82.6,
+            "model": 82.5,
             "qualifies": true,
             "expected": 11.37,
             "marketId": "900393",
@@ -19726,7 +19726,7 @@
             "confidence": "VERY HIGH",
             "model": 83.8,
             "qualifies": true,
-            "expected": 21.01,
+            "expected": 21.02,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=16.5",
@@ -19742,7 +19742,7 @@
             "confidence": "VERY HIGH",
             "model": 81.1,
             "qualifies": true,
-            "expected": 12.43,
+            "expected": 12.44,
             "marketId": "900553",
             "outcomeId": "13",
             "specifier": "total=15.5",
@@ -19754,11 +19754,11 @@
             "side": "under",
             "line": 9.5,
             "label": "Under 9.5 home shots on target",
-            "probability": 81.6,
+            "probability": 81.5,
             "confidence": "VERY HIGH",
-            "model": 81.6,
+            "model": 81.5,
             "qualifies": true,
-            "expected": 7.14,
+            "expected": 7.15,
             "marketId": "900546",
             "outcomeId": "13",
             "specifier": "total=9.5",
@@ -19786,9 +19786,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 offsides",
-            "probability": 85.4,
+            "probability": 85.3,
             "confidence": "VERY HIGH",
-            "model": 85.4,
+            "model": 85.3,
             "qualifies": true,
             "expected": 5.12,
             "marketId": "900396",
@@ -19844,7 +19844,7 @@
     "prediction": {
       "matchResult": {
         "homeWin": {
-          "probability": 34.8,
+          "probability": 34.9,
           "confidence": "VERY LOW"
         },
         "draw": {
@@ -19866,7 +19866,7 @@
           "confidence": "HIGH"
         },
         "drawOrAway": {
-          "probability": 65.2,
+          "probability": 65.1,
           "confidence": "HIGH"
         }
       },
@@ -19890,11 +19890,11 @@
           "confidence": "VERY LOW"
         },
         "over15": {
-          "probability": 88.7,
+          "probability": 88.8,
           "confidence": "VERY HIGH"
         },
         "under15": {
-          "probability": 11.3,
+          "probability": 11.2,
           "confidence": "VERY LOW"
         },
         "over25": {
@@ -20116,7 +20116,7 @@
             "confidence": "VERY HIGH",
             "model": 81.3,
             "qualifies": true,
-            "expected": 33.69,
+            "expected": 33.7,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=28.5",
@@ -20132,7 +20132,7 @@
             "confidence": "VERY HIGH",
             "model": 80.6,
             "qualifies": true,
-            "expected": 11.45,
+            "expected": 11.46,
             "marketId": "900393",
             "outcomeId": "12",
             "specifier": "total=8.5",
@@ -20144,9 +20144,9 @@
             "side": "under",
             "line": 19.5,
             "label": "Under 19.5 home shots",
-            "probability": 81.2,
+            "probability": 81.1,
             "confidence": "VERY HIGH",
-            "model": 81.2,
+            "model": 81.1,
             "qualifies": true,
             "expected": 16.01,
             "marketId": "900552",
@@ -20208,9 +20208,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 offsides",
-            "probability": 85,
+            "probability": 84.9,
             "confidence": "VERY HIGH",
-            "model": 85,
+            "model": 84.9,
             "qualifies": true,
             "expected": 5.16,
             "marketId": "900396",
@@ -20294,11 +20294,11 @@
       },
       "btts": {
         "yes": {
-          "probability": 68.8,
+          "probability": 68.9,
           "confidence": "HIGH"
         },
         "no": {
-          "probability": 31.2,
+          "probability": 31.1,
           "confidence": "VERY LOW"
         }
       },
@@ -20320,19 +20320,19 @@
           "confidence": "VERY LOW"
         },
         "over25": {
-          "probability": 72.1,
+          "probability": 72.2,
           "confidence": "HIGH"
         },
         "under25": {
-          "probability": 27.9,
+          "probability": 27.8,
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 51.4,
+          "probability": 51.5,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 48.6,
+          "probability": 48.5,
           "confidence": "LOW"
         }
       },
@@ -20538,7 +20538,7 @@
             "confidence": "VERY HIGH",
             "model": 84.3,
             "qualifies": true,
-            "expected": 34.38,
+            "expected": 34.39,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=28.5",
@@ -20564,16 +20564,16 @@
           "homeShots": {
             "key": "homeShots",
             "side": "over",
-            "line": 16.5,
-            "label": "Over 16.5 home shots",
-            "probability": 85.9,
+            "line": 17.5,
+            "label": "Over 17.5 home shots",
+            "probability": 80,
             "confidence": "VERY HIGH",
-            "model": 85.9,
+            "model": 80,
             "qualifies": true,
             "expected": 21.44,
             "marketId": "900552",
             "outcomeId": "12",
-            "specifier": "total=16.5",
+            "specifier": "total=17.5",
             "blended": false,
             "quote": null
           },
@@ -20595,17 +20595,17 @@
           },
           "homeShotsOnTarget": {
             "key": "homeShotsOnTarget",
-            "side": "under",
-            "line": 9.5,
-            "label": "Under 9.5 home shots on target",
-            "probability": 80,
+            "side": "over",
+            "line": 4.5,
+            "label": "Over 4.5 home shots on target",
+            "probability": 85.2,
             "confidence": "VERY HIGH",
-            "model": 80,
+            "model": 85.2,
             "qualifies": true,
             "expected": 7.29,
             "marketId": "900546",
-            "outcomeId": "13",
-            "specifier": "total=9.5",
+            "outcomeId": "12",
+            "specifier": "total=4.5",
             "blended": false,
             "quote": null
           },
@@ -20630,9 +20630,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 offsides",
-            "probability": 83.8,
+            "probability": 83.7,
             "confidence": "VERY HIGH",
-            "model": 83.8,
+            "model": 83.7,
             "qualifies": true,
             "expected": 5.27,
             "marketId": "900396",
@@ -20750,11 +20750,11 @@
           "confidence": "VERY LOW"
         },
         "over35": {
-          "probability": 64.1,
+          "probability": 64,
           "confidence": "MEDIUM"
         },
         "under35": {
-          "probability": 35.9,
+          "probability": 36,
           "confidence": "LOW"
         }
       },
@@ -20992,7 +20992,7 @@
             "confidence": "VERY HIGH",
             "model": 80.8,
             "qualifies": true,
-            "expected": 16.05,
+            "expected": 16.06,
             "marketId": "900552",
             "outcomeId": "13",
             "specifier": "total=19.5",
@@ -21008,7 +21008,7 @@
             "confidence": "VERY HIGH",
             "model": 83.9,
             "qualifies": true,
-            "expected": 24.39,
+            "expected": 24.38,
             "marketId": "900553",
             "outcomeId": "12",
             "specifier": "total=19.5",
@@ -21020,9 +21020,9 @@
             "side": "under",
             "line": 7.5,
             "label": "Under 7.5 home shots on target",
-            "probability": 81.5,
+            "probability": 81.4,
             "confidence": "VERY HIGH",
-            "model": 81.5,
+            "model": 81.4,
             "qualifies": true,
             "expected": 5.46,
             "marketId": "900546",
@@ -21237,7 +21237,7 @@
           6.9,
           9.3,
           6.3,
-          2.8,
+          2.9,
           1,
           0.3,
           0.1,
@@ -21382,7 +21382,7 @@
             "confidence": "VERY HIGH",
             "model": 84.3,
             "qualifies": true,
-            "expected": 33.3,
+            "expected": 33.31,
             "marketId": "900394",
             "outcomeId": "12",
             "specifier": "total=27.5",
@@ -21394,11 +21394,11 @@
             "side": "under",
             "line": 14.5,
             "label": "Under 14.5 shots on target",
-            "probability": 83,
+            "probability": 82.9,
             "confidence": "VERY HIGH",
-            "model": 83,
+            "model": 82.9,
             "qualifies": true,
-            "expected": 11.32,
+            "expected": 11.33,
             "marketId": "900393",
             "outcomeId": "13",
             "specifier": "total=14.5",
@@ -21414,7 +21414,7 @@
             "confidence": "VERY HIGH",
             "model": 82.9,
             "qualifies": true,
-            "expected": 20.84,
+            "expected": 20.85,
             "marketId": "900552",
             "outcomeId": "12",
             "specifier": "total=16.5",
@@ -21442,9 +21442,9 @@
             "side": "under",
             "line": 9.5,
             "label": "Under 9.5 home shots on target",
-            "probability": 82.2,
+            "probability": 82.1,
             "confidence": "VERY HIGH",
-            "model": 82.2,
+            "model": 82.1,
             "qualifies": true,
             "expected": 7.09,
             "marketId": "900546",
