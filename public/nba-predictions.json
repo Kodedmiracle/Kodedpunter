@@ -1,380 +1,6 @@
 [
   {
     "competition": "NBA",
-    "matchId": 1863165,
-    "homeTeam": "Los Angeles Lakers",
-    "awayTeam": "Philadelphia 76ers",
-    "homeCrest": "https://highlightly.net/nba/images/teams/4.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/71.png",
-    "kickoff": "2026-12-25T22:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 5.3,
-        "formMargin": 12,
-        "homeForm": {
-          "ppg": 117,
-          "oppPpg": 116,
-          "wins": 4,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 101,
-          "oppPpg": 118,
-          "wins": 1,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 116.9,
-        "away": 109,
-        "total": 225.9
-      },
-      "moneyline": {
-        "home": {
-          "probability": 75.7,
-          "confidence": "HIGH",
-          "odds": 1.85
-        },
-        "away": {
-          "probability": 24.3,
-          "confidence": "LOW",
-          "odds": 2.05
-        }
-      },
-      "totalPoints": {
-        "line": 237.5,
-        "noLine": false,
-        "projected": 232.8,
-        "over": {
-          "probability": 36,
-          "confidence": "LOW",
-          "odds": 1.89
-        },
-        "under": {
-          "probability": 64,
-          "confidence": "MEDIUM",
-          "odds": 1.89
-        },
-        "side": "Under",
-        "probability": 64,
-        "confidence": "MEDIUM",
-        "odds": {
-          "over": 1.89,
-          "under": 1.89
-        },
-        "sporty": {
-          "marketId": "225",
-          "specifier": "total=237.5",
-          "overOutcomeId": "12",
-          "underOutcomeId": "13"
-        }
-      },
-      "handicap": {
-        "line": -1.5,
-        "noLine": false,
-        "projected": 8.2,
-        "home": {
-          "probability": 71.2,
-          "confidence": "HIGH",
-          "odds": 1.92
-        },
-        "away": {
-          "probability": 28.8,
-          "confidence": "LOW",
-          "odds": 1.92
-        },
-        "side": "Home",
-        "probability": 71.2,
-        "confidence": "HIGH",
-        "odds": {
-          "home": 1.92,
-          "away": 1.92
-        },
-        "sporty": {
-          "marketId": "223",
-          "specifier": "hcp=-1.5",
-          "homeOutcomeId": "1714",
-          "awayOutcomeId": "1715"
-        }
-      },
-      "teamTotals": {
-        "home": {
-          "line": 110.5,
-          "noLine": false,
-          "projected": 120.5,
-          "over": {
-            "probability": 86.7,
-            "confidence": "HIGH",
-            "odds": 1.93
-          },
-          "under": {
-            "probability": 13.3,
-            "confidence": "LOW",
-            "odds": 1.87
-          },
-          "side": "Over",
-          "probability": 86.7,
-          "confidence": "HIGH",
-          "odds": {
-            "over": 1.93,
-            "under": 1.87
-          },
-          "sporty": {
-            "marketId": "227",
-            "specifier": "total=110.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        },
-        "away": {
-          "line": 109.5,
-          "noLine": false,
-          "projected": 112.3,
-          "over": {
-            "probability": 62.3,
-            "confidence": "MEDIUM",
-            "odds": 1.93
-          },
-          "under": {
-            "probability": 37.7,
-            "confidence": "LOW",
-            "odds": 1.87
-          },
-          "side": "Over",
-          "probability": 62.3,
-          "confidence": "MEDIUM",
-          "odds": {
-            "over": 1.93,
-            "under": 1.87
-          },
-          "sporty": {
-            "marketId": "228",
-            "specifier": "total=109.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "firstHalf": {
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": true,
-          "home": {
-            "probability": 67.4,
-            "confidence": "HIGH",
-            "odds": 1.87
-          },
-          "away": {
-            "probability": 28.5,
-            "confidence": "LOW",
-            "odds": 2
-          },
-          "draw": {
-            "probability": 4.1,
-            "confidence": "LOW",
-            "odds": 25
-          },
-          "side": "Home",
-          "probability": 67.4,
-          "confidence": "HIGH",
-          "projected": {
-            "home": 63.3,
-            "away": 58.9
-          },
-          "sporty": {
-            "marketId": "60",
-            "specifier": "",
-            "outcomeId": "1",
-            "homeOutcomeId": "1",
-            "drawOutcomeId": "2",
-            "awayOutcomeId": "3"
-          }
-        },
-        "totalPoints": {
-          "line": 114.5,
-          "noLine": false,
-          "projected": 122.2,
-          "over": {
-            "probability": 80.4,
-            "confidence": "HIGH",
-            "odds": 1.95
-          },
-          "under": {
-            "probability": 19.6,
-            "confidence": "LOW",
-            "odds": 1.86
-          },
-          "side": "Over",
-          "probability": 80.4,
-          "confidence": "HIGH",
-          "odds": {
-            "over": 1.95,
-            "under": 1.86
-          },
-          "sporty": {
-            "marketId": "68",
-            "specifier": "total=114.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": true,
-          "home": {
-            "probability": 86.7,
-            "confidence": "HIGH",
-            "odds": 1.9
-          },
-          "away": {
-            "probability": 10,
-            "confidence": "LOW",
-            "odds": 2
-          },
-          "draw": {
-            "probability": 3.3,
-            "confidence": "LOW",
-            "odds": 18
-          },
-          "side": "Home",
-          "probability": 86.7,
-          "confidence": "HIGH",
-          "projected": {
-            "home": 36,
-            "away": 28.8
-          },
-          "sporty": {
-            "marketId": "235",
-            "specifier": "quarternr=1",
-            "outcomeId": "1",
-            "homeOutcomeId": "1",
-            "drawOutcomeId": "2",
-            "awayOutcomeId": "3"
-          }
-        },
-        "totalPoints": {
-          "line": 57.5,
-          "noLine": false,
-          "projected": 64.7,
-          "over": {
-            "probability": 86.7,
-            "confidence": "HIGH",
-            "odds": 1.95
-          },
-          "under": {
-            "probability": 13.3,
-            "confidence": "LOW",
-            "odds": 1.83
-          },
-          "side": "Over",
-          "probability": 86.7,
-          "confidence": "HIGH",
-          "odds": {
-            "over": 1.95,
-            "under": 1.83
-          },
-          "sporty": {
-            "marketId": "236",
-            "specifier": "total=57.5|quarternr=1",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 8.2,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 43.6,
-            "odds": 3.14,
-            "outcomeId": "sr:winning_margin_no_draw:11+:137",
-            "fair": 0.24501662796713244
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 16.9,
-            "odds": 5.76,
-            "outcomeId": "sr:winning_margin_no_draw:11+:138",
-            "fair": 0.13356809232930483
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 15.4,
-            "odds": 5.29,
-            "outcomeId": "sr:winning_margin_no_draw:11+:139",
-            "fair": 0.1454352007215115
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 11,
-            "odds": 5.43,
-            "outcomeId": "sr:winning_margin_no_draw:11+:140",
-            "fair": 0.14168549020567142
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 6.9,
-            "odds": 6.2,
-            "outcomeId": "sr:winning_margin_no_draw:11+:141",
-            "fair": 0.12408906642206385
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 6.1,
-            "odds": 3.66,
-            "outcomeId": "sr:winning_margin_no_draw:11+:142",
-            "fair": 0.2102055223543158
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 43.6,
-        "confidence": "HIGH",
-        "sporty": {
-          "marketId": "290",
-          "specifier": "variant=sr:winning_margin_no_draw:11+",
-          "outcomeId": "sr:winning_margin_no_draw:11+:137"
-        }
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 38,
-        "priced": 8,
-        "unmatched": 30
-      },
-      "lineSource": "sportybet"
-    },
-    "book": {
-      "source": "sportybet",
-      "eventId": "sr:match:73682660",
-      "league": "NBA",
-      "flipped": false
-    }
-  },
-  {
-    "competition": "NBA",
     "matchId": 1881259,
     "homeTeam": "Brooklyn Nets",
     "awayTeam": "New Orleans Pelicans",
@@ -415,108 +41,191 @@
         "home": {
           "probability": 68.8,
           "confidence": "MEDIUM",
-          "odds": null
+          "odds": 1.79
         },
         "away": {
           "probability": 31.2,
           "confidence": "LOW",
-          "odds": null
+          "odds": 2.12
         }
       },
       "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 220.1,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
+        "line": 223.5,
+        "noLine": false,
+        "projected": 222.2,
+        "over": {
+          "probability": 45.9,
+          "confidence": "LOW",
+          "odds": 1.89
+        },
+        "under": {
+          "probability": 54.1,
+          "confidence": "LOW",
+          "odds": 1.92
+        },
+        "side": "Under",
+        "probability": 54.1,
+        "confidence": "LOW",
+        "odds": {
+          "over": 1.89,
+          "under": 1.92
+        },
+        "sporty": {
+          "marketId": "225",
+          "specifier": "total=223.5",
+          "overOutcomeId": "12",
+          "underOutcomeId": "13"
+        }
       },
       "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 5.5,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
+        "line": -1.5,
+        "noLine": false,
+        "projected": 5.6,
+        "home": {
+          "probability": 63.3,
+          "confidence": "MEDIUM",
+          "odds": 1.87
+        },
+        "away": {
+          "probability": 36.7,
+          "confidence": "LOW",
+          "odds": 1.98
+        },
+        "side": "Home",
+        "probability": 63.3,
+        "confidence": "MEDIUM",
+        "odds": {
+          "home": 1.87,
+          "away": 1.98
+        },
+        "sporty": {
+          "marketId": "223",
+          "specifier": "hcp=-1.5",
+          "homeOutcomeId": "1714",
+          "awayOutcomeId": "1715"
+        }
       },
       "teamTotals": {
         "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 112.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
+          "line": 112.5,
+          "noLine": false,
+          "projected": 113.9,
+          "over": {
+            "probability": 56,
+            "confidence": "LOW",
+            "odds": 1.91
+          },
+          "under": {
+            "probability": 44,
+            "confidence": "LOW",
+            "odds": 1.9
+          },
+          "side": "Over",
+          "probability": 56,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.91,
+            "under": 1.9
+          },
+          "sporty": {
+            "marketId": "227",
+            "specifier": "total=112.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         },
         "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 107.3,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
+          "line": 111.5,
+          "noLine": false,
+          "projected": 108.3,
+          "over": {
+            "probability": 36.1,
+            "confidence": "LOW",
+            "odds": 1.94
+          },
+          "under": {
+            "probability": 63.9,
+            "confidence": "MEDIUM",
+            "odds": 1.87
+          },
+          "side": "Under",
+          "probability": 63.9,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.94,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "228",
+            "specifier": "total=111.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstHalf": {
         "shareSource": "last-five",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
-            "probability": 70,
-            "confidence": "MEDIUM",
-            "odds": null
+            "probability": 70.2,
+            "confidence": "HIGH",
+            "odds": 1.83
           },
           "away": {
-            "probability": 26,
+            "probability": 25.8,
             "confidence": "LOW",
-            "odds": null
+            "odds": 2.05
           },
           "draw": {
             "probability": 4,
             "confidence": "LOW",
-            "odds": null
+            "odds": 24
           },
           "side": "Home",
-          "probability": 70,
-          "confidence": "MEDIUM",
+          "probability": 70.2,
+          "confidence": "HIGH",
           "projected": {
-            "home": 57.4,
-            "away": 52.4
+            "home": 57.9,
+            "away": 52.9
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "60",
+            "specifier": "",
+            "outcomeId": "1",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 109.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
+          "line": 115.5,
+          "noLine": false,
+          "projected": 110.8,
+          "over": {
+            "probability": 30,
+            "confidence": "LOW",
+            "odds": 1.95
+          },
+          "under": {
+            "probability": 70,
+            "confidence": "HIGH",
+            "odds": 1.86
+          },
+          "side": "Under",
+          "probability": 70,
+          "confidence": "HIGH",
+          "odds": {
+            "over": 1.95,
+            "under": 1.86
+          },
+          "sporty": {
+            "marketId": "68",
+            "specifier": "total=115.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstQuarter": {
@@ -524,114 +233,145 @@
         "shareSource": "last-five",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
             "probability": 44.7,
             "confidence": "LOW",
-            "odds": null
+            "odds": 1.86
           },
           "away": {
-            "probability": 48.6,
+            "probability": 48.7,
             "confidence": "LOW",
-            "odds": null
+            "odds": 2.05
           },
           "draw": {
-            "probability": 6.7,
+            "probability": 6.6,
             "confidence": "LOW",
-            "odds": null
+            "odds": 17.5
           },
           "side": "Away",
-          "probability": 48.6,
+          "probability": 48.7,
           "confidence": "LOW",
           "projected": {
-            "home": 27.3,
-            "away": 27.6
+            "home": 27.5,
+            "away": 27.8
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "235",
+            "specifier": "quarternr=1",
+            "outcomeId": "3",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 54.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
+          "line": 57.5,
+          "noLine": false,
+          "projected": 55.3,
+          "over": {
+            "probability": 36.9,
+            "confidence": "LOW",
+            "odds": 1.84
+          },
+          "under": {
+            "probability": 63.1,
+            "confidence": "MEDIUM",
+            "odds": 1.93
+          },
+          "side": "Under",
+          "probability": 63.1,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.84,
+            "under": 1.93
+          },
+          "sporty": {
+            "marketId": "236",
+            "specifier": "total=57.5|quarternr=1",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "margin": {
         "noLine": false,
-        "projected": 5.5,
+        "projected": 5.6,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 35,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "probability": 35.1,
+            "odds": 3.13,
+            "outcomeId": "sr:winning_margin_no_draw:11+:137",
+            "fair": 0.24584628286541793
           },
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
             "probability": 16.7,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 5.42,
+            "outcomeId": "sr:winning_margin_no_draw:11+:138",
+            "fair": 0.14197396040013988
           },
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
             "probability": 16.6,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 5.04,
+            "outcomeId": "sr:winning_margin_no_draw:11+:139",
+            "fair": 0.15267834630332502
           },
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 13.3,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "probability": 13.2,
+            "odds": 5.3,
+            "outcomeId": "sr:winning_margin_no_draw:11+:140",
+            "fair": 0.14518846516391665
           },
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
             "probability": 9.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 6.19,
+            "outcomeId": "sr:winning_margin_no_draw:11+:141",
+            "fair": 0.12431322542306271
           },
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 9.4,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "probability": 9.3,
+            "odds": 4.05,
+            "outcomeId": "sr:winning_margin_no_draw:11+:142",
+            "fair": 0.18999971984413783
           }
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 35,
-        "confidence": "MEDIUM",
-        "sporty": null
+        "probability": 35.1,
+        "confidence": "HIGH",
+        "sporty": {
+          "marketId": "290",
+          "specifier": "variant=sr:winning_margin_no_draw:11+",
+          "outcomeId": "sr:winning_margin_no_draw:11+:137"
+        }
       },
       "playerProps": {
         "available": false,
         "picks": [],
-        "considered": 0,
+        "considered": 36,
         "priced": 0,
-        "unmatched": 0
+        "unmatched": 36
       },
-      "lineSource": null
+      "lineSource": "sportybet"
     },
-    "book": null
+    "book": {
+      "source": "sportybet",
+      "eventId": "sr:match:73720064",
+      "league": "NBA",
+      "flipped": false
+    }
   },
   {
     "competition": "NBA",
@@ -675,108 +415,191 @@
         "home": {
           "probability": 42,
           "confidence": "NO BET",
-          "odds": null
+          "odds": 2.26
         },
         "away": {
           "probability": 58,
           "confidence": "NO BET",
-          "odds": null
+          "odds": 1.7
         }
       },
       "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 228.8,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
+        "line": 232.5,
+        "noLine": false,
+        "projected": 231,
+        "over": {
+          "probability": 45.4,
+          "confidence": "LOW",
+          "odds": 1.93
+        },
+        "under": {
+          "probability": 54.6,
+          "confidence": "LOW",
+          "odds": 1.91
+        },
+        "side": "Under",
+        "probability": 54.6,
+        "confidence": "LOW",
+        "odds": {
+          "over": 1.93,
+          "under": 1.91
+        },
+        "sporty": {
+          "marketId": "225",
+          "specifier": "total=232.5",
+          "overOutcomeId": "12",
+          "underOutcomeId": "13"
+        }
       },
       "handicap": {
-        "line": null,
-        "noLine": true,
+        "line": 2.5,
+        "noLine": false,
         "projected": -2.3,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
+        "home": {
+          "probability": 50.7,
+          "confidence": "LOW",
+          "odds": 1.97
+        },
+        "away": {
+          "probability": 49.3,
+          "confidence": "LOW",
+          "odds": 1.88
+        },
+        "side": "Home",
+        "probability": 50.7,
+        "confidence": "LOW",
+        "odds": {
+          "home": 1.97,
+          "away": 1.88
+        },
+        "sporty": {
+          "marketId": "223",
+          "specifier": "hcp=2.5",
+          "homeOutcomeId": "1714",
+          "awayOutcomeId": "1715"
+        }
       },
       "teamTotals": {
         "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 113.3,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
+          "line": 114.5,
+          "noLine": false,
+          "projected": 114.4,
+          "over": {
+            "probability": 49.4,
+            "confidence": "LOW",
+            "odds": 1.86
+          },
+          "under": {
+            "probability": 50.6,
+            "confidence": "LOW",
+            "odds": 1.95
+          },
+          "side": "Under",
+          "probability": 50.6,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.86,
+            "under": 1.95
+          },
+          "sporty": {
+            "marketId": "227",
+            "specifier": "total=114.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         },
         "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 115.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
+          "line": 117.5,
+          "noLine": false,
+          "projected": 116.6,
+          "over": {
+            "probability": 46.2,
+            "confidence": "LOW",
+            "odds": 1.92
+          },
+          "under": {
+            "probability": 53.8,
+            "confidence": "LOW",
+            "odds": 1.9
+          },
+          "side": "Under",
+          "probability": 53.8,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.92,
+            "under": 1.9
+          },
+          "sporty": {
+            "marketId": "228",
+            "specifier": "total=117.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstHalf": {
         "shareSource": "last-five",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
-            "probability": 32.4,
+            "probability": 32.2,
             "confidence": "LOW",
-            "odds": null
+            "odds": 2.15
           },
           "away": {
-            "probability": 63.3,
+            "probability": 63.4,
             "confidence": "MEDIUM",
-            "odds": null
+            "odds": 1.77
           },
           "draw": {
-            "probability": 4.3,
+            "probability": 4.4,
             "confidence": "LOW",
-            "odds": null
+            "odds": 24
           },
           "side": "Away",
-          "probability": 63.3,
+          "probability": 63.4,
           "confidence": "MEDIUM",
           "projected": {
-            "home": 53.1,
-            "away": 56.5
+            "home": 53.6,
+            "away": 57
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "60",
+            "specifier": "",
+            "outcomeId": "3",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 109.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
+          "line": 113.5,
+          "noLine": false,
+          "projected": 110.6,
+          "over": {
+            "probability": 37.3,
+            "confidence": "LOW",
+            "odds": 1.9
+          },
+          "under": {
+            "probability": 62.7,
+            "confidence": "MEDIUM",
+            "odds": 1.91
+          },
+          "side": "Under",
+          "probability": 62.7,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.9,
+            "under": 1.91
+          },
+          "sporty": {
+            "marketId": "68",
+            "specifier": "total=113.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstQuarter": {
@@ -784,43 +607,65 @@
         "shareSource": "last-five",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
-            "probability": 67.1,
-            "confidence": "MEDIUM",
-            "odds": null
+            "probability": 67.3,
+            "confidence": "HIGH",
+            "odds": 2.1
           },
           "away": {
-            "probability": 27.1,
+            "probability": 26.9,
             "confidence": "LOW",
-            "odds": null
+            "odds": 1.81
           },
           "draw": {
             "probability": 5.8,
             "confidence": "LOW",
-            "odds": null
+            "odds": 17.5
           },
           "side": "Home",
-          "probability": 67.1,
-          "confidence": "MEDIUM",
+          "probability": 67.3,
+          "confidence": "HIGH",
           "projected": {
-            "home": 27.5,
-            "away": 24.3
+            "home": 27.8,
+            "away": 24.6
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "235",
+            "specifier": "quarternr=1",
+            "outcomeId": "1",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 51.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
+          "line": 56.5,
+          "noLine": false,
+          "projected": 52.3,
+          "over": {
+            "probability": 26.1,
+            "confidence": "LOW",
+            "odds": 1.84
+          },
+          "under": {
+            "probability": 73.9,
+            "confidence": "HIGH",
+            "odds": 1.94
+          },
+          "side": "Under",
+          "probability": 73.9,
+          "confidence": "HIGH",
+          "odds": {
+            "over": 1.84,
+            "under": 1.94
+          },
+          "sporty": {
+            "marketId": "236",
+            "specifier": "total=56.5|quarternr=1",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "margin": {
@@ -830,68 +675,77 @@
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 14.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "probability": 14.8,
+            "odds": 4.5,
+            "outcomeId": "sr:winning_margin_no_draw:11+:137",
+            "fair": 0.17093333424861115
           },
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
             "probability": 11.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 6.46,
+            "outcomeId": "sr:winning_margin_no_draw:11+:138",
+            "fair": 0.119071208067918
           },
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
             "probability": 15.5,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 5.39,
+            "outcomeId": "sr:winning_margin_no_draw:11+:139",
+            "fair": 0.14270872061572362
           },
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
             "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 4.96,
+            "outcomeId": "sr:winning_margin_no_draw:11+:140",
+            "fair": 0.15508064599168353
           },
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
             "probability": 15.2,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 5.17,
+            "outcomeId": "sr:winning_margin_no_draw:11+:141",
+            "fair": 0.1487814321312863
           },
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 25.4,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "probability": 25.5,
+            "odds": 2.92,
+            "outcomeId": "sr:winning_margin_no_draw:11+:142",
+            "fair": 0.26342465894477746
           }
         ],
         "side": "Away by 11+",
         "key": "away_11",
-        "probability": 25.4,
+        "probability": 25.5,
         "confidence": "LOW",
-        "sporty": null
+        "sporty": {
+          "marketId": "290",
+          "specifier": "variant=sr:winning_margin_no_draw:11+",
+          "outcomeId": "sr:winning_margin_no_draw:11+:142"
+        }
       },
       "playerProps": {
         "available": false,
         "picks": [],
-        "considered": 0,
+        "considered": 30,
         "priced": 0,
-        "unmatched": 0
+        "unmatched": 30
       },
-      "lineSource": null
+      "lineSource": "sportybet"
     },
-    "book": null
+    "book": {
+      "source": "sportybet",
+      "eventId": "sr:match:73720062",
+      "league": "NBA",
+      "flipped": false
+    }
   },
   {
     "competition": "NBA",
@@ -935,666 +789,154 @@
         "home": {
           "probability": 60.2,
           "confidence": "NO BET",
-          "odds": null
+          "odds": 1.51
         },
         "away": {
           "probability": 39.8,
           "confidence": "NO BET",
-          "odds": null
+          "odds": 2.71
         }
       },
       "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 221.5,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
-      },
-      "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 2.9,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
-      },
-      "teamTotals": {
-        "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 112.2,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
-        },
-        "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 109.3,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
-        }
-      },
-      "firstHalf": {
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 73.9,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "away": {
-            "probability": 22.4,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 3.7,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 73.9,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 60,
-            "away": 54.1
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 114.1,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 46.8,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "away": {
-            "probability": 46.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 6.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 46.8,
-          "confidence": "LOW",
-          "projected": {
-            "home": 26.4,
-            "away": 26.4
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 52.7,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
-        }
-      },
-      "margin": {
+        "line": 211.5,
         "noLine": false,
-        "projected": 2.9,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 27.2,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 15.6,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 17.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 15.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 11.4,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 13.7,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 27.2,
-        "confidence": "LOW",
-        "sporty": null
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 0,
-        "priced": 0,
-        "unmatched": 0
-      },
-      "lineSource": null
-    },
-    "book": null
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1881256,
-    "homeTeam": "Washington Wizards",
-    "awayTeam": "Portland Trail Blazers",
-    "homeCrest": "https://highlightly.net/nba/images/teams/50.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/31.png",
-    "kickoff": "2026-12-26T18:00:00.000Z",
-    "prediction": {
-      "noBet": true,
-      "noBetReason": "projected gap is under 3.5 points",
-      "risks": [],
-      "evidence": {
-        "seasonMargin": 0.1,
-        "formMargin": 2.9,
-        "homeForm": {
-          "ppg": 109,
-          "oppPpg": 111.2,
-          "wins": 2,
-          "games": 5
-        },
-        "awayForm": {
-          "ppg": 107.4,
-          "oppPpg": 109.4,
-          "wins": 2,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 111.5,
-        "away": 110.3,
-        "total": 221.9
-      },
-      "moneyline": {
-        "home": {
-          "probability": 54.3,
-          "confidence": "NO BET",
-          "odds": null
-        },
-        "away": {
-          "probability": 45.7,
-          "confidence": "NO BET",
-          "odds": null
-        }
-      },
-      "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 221.9,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
-      },
-      "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 1.2,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
-      },
-      "teamTotals": {
-        "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 111.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
-        },
-        "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 110.3,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
-        }
-      },
-      "firstHalf": {
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 69,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "away": {
-            "probability": 27,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 4,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 69,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 57.6,
-            "away": 52.9
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 110.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "last-five",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 69.1,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "away": {
-            "probability": 25.3,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 5.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 69.1,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 31.6,
-            "away": 28.1
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 59.7,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 1.2,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 22.7,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 14.6,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 16.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 16.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 12.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 22.7,
-        "confidence": "LOW",
-        "sporty": null
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 0,
-        "priced": 0,
-        "unmatched": 0
-      },
-      "lineSource": null
-    },
-    "book": null
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1863167,
-    "homeTeam": "Golden State Warriors",
-    "awayTeam": "Denver Nuggets",
-    "homeCrest": "https://highlightly.net/nba/images/teams/43.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/3.png",
-    "kickoff": "2026-12-26T03:30:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
-      "evidence": {
-        "seasonMargin": 2.4,
-        "formMargin": null,
-        "homeForm": null,
-        "awayForm": null,
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 115,
-        "away": 112.6,
-        "total": 227.6
-      },
-      "moneyline": {
-        "home": {
-          "probability": 58.6,
-          "confidence": "MEDIUM",
-          "odds": 2.62
-        },
-        "away": {
-          "probability": 41.4,
-          "confidence": "LOW",
-          "odds": 1.54
-        }
-      },
-      "totalPoints": {
-        "line": 236.5,
-        "noLine": false,
-        "projected": 233,
+        "projected": 215.5,
         "over": {
-          "probability": 39.2,
-          "confidence": "LOW",
-          "odds": 1.94
+          "probability": 62.1,
+          "confidence": "MEDIUM",
+          "odds": 1.92
         },
         "under": {
-          "probability": 60.8,
-          "confidence": "MEDIUM",
-          "odds": 1.87
+          "probability": 37.9,
+          "confidence": "LOW",
+          "odds": 1.92
         },
-        "side": "Under",
-        "probability": 60.8,
+        "side": "Over",
+        "probability": 62.1,
         "confidence": "MEDIUM",
         "odds": {
-          "over": 1.94,
-          "under": 1.87
+          "over": 1.92,
+          "under": 1.92
         },
         "sporty": {
           "marketId": "225",
-          "specifier": "total=236.5",
+          "specifier": "total=211.5",
           "overOutcomeId": "12",
           "underOutcomeId": "13"
         }
       },
       "handicap": {
-        "line": 4.5,
+        "line": -5.5,
         "noLine": false,
-        "projected": 2.5,
+        "projected": 2.8,
         "home": {
-          "probability": 72,
-          "confidence": "HIGH",
-          "odds": 1.95
+          "probability": 41.1,
+          "confidence": "LOW",
+          "odds": 1.96
         },
         "away": {
-          "probability": 28,
-          "confidence": "LOW",
-          "odds": 1.89
+          "probability": 58.9,
+          "confidence": "MEDIUM",
+          "odds": 1.88
         },
-        "side": "Home",
-        "probability": 72,
-        "confidence": "HIGH",
+        "side": "Away",
+        "probability": 58.9,
+        "confidence": "MEDIUM",
         "odds": {
-          "home": 1.95,
-          "away": 1.89
+          "home": 1.96,
+          "away": 1.88
         },
         "sporty": {
           "marketId": "223",
-          "specifier": "hcp=4.5",
+          "specifier": "hcp=-5.5",
           "homeOutcomeId": "1714",
           "awayOutcomeId": "1715"
         }
       },
       "teamTotals": {
         "home": {
-          "line": 115.5,
+          "line": 109.5,
           "noLine": false,
-          "projected": 117.7,
+          "projected": 109.2,
           "over": {
-            "probability": 59.8,
-            "confidence": "MEDIUM",
-            "odds": 1.87
-          },
-          "under": {
-            "probability": 40.2,
+            "probability": 48.5,
             "confidence": "LOW",
             "odds": 1.94
           },
-          "side": "Over",
-          "probability": 59.8,
-          "confidence": "MEDIUM",
+          "under": {
+            "probability": 51.5,
+            "confidence": "LOW",
+            "odds": 1.87
+          },
+          "side": "Under",
+          "probability": 51.5,
+          "confidence": "LOW",
           "odds": {
-            "over": 1.87,
-            "under": 1.94
+            "over": 1.94,
+            "under": 1.87
           },
           "sporty": {
             "marketId": "227",
-            "specifier": "total=115.5",
+            "specifier": "total=109.5",
             "overOutcomeId": "12",
             "underOutcomeId": "13"
           }
         },
         "away": {
-          "line": 119.5,
+          "line": 103.5,
           "noLine": false,
-          "projected": 115.2,
+          "projected": 106.3,
           "over": {
-            "probability": 31.7,
+            "probability": 62.4,
+            "confidence": "MEDIUM",
+            "odds": 1.93
+          },
+          "under": {
+            "probability": 37.6,
             "confidence": "LOW",
             "odds": 1.87
           },
-          "under": {
-            "probability": 68.3,
-            "confidence": "HIGH",
-            "odds": 1.93
-          },
-          "side": "Under",
-          "probability": 68.3,
-          "confidence": "HIGH",
+          "side": "Over",
+          "probability": 62.4,
+          "confidence": "MEDIUM",
           "odds": {
-            "over": 1.87,
-            "under": 1.93
+            "over": 1.93,
+            "under": 1.87
           },
           "sporty": {
             "marketId": "228",
-            "specifier": "total=119.5",
+            "specifier": "total=103.5",
             "overOutcomeId": "12",
             "underOutcomeId": "13"
           }
         }
       },
       "firstHalf": {
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": true,
           "home": {
-            "probability": 53.4,
-            "confidence": "LOW",
-            "odds": 2.35
+            "probability": 73.3,
+            "confidence": "HIGH",
+            "odds": 1.63
           },
           "away": {
-            "probability": 41.9,
+            "probability": 23,
             "confidence": "LOW",
-            "odds": 1.65
+            "odds": 2.4
           },
           "draw": {
-            "probability": 4.7,
+            "probability": 3.7,
             "confidence": "LOW",
             "odds": 24
           },
           "side": "Home",
-          "probability": 53.4,
-          "confidence": "LOW",
+          "probability": 73.3,
+          "confidence": "HIGH",
           "projected": {
-            "home": 57.9,
-            "away": 56.7
+            "home": 58.4,
+            "away": 52.6
           },
           "sporty": {
             "marketId": "60",
@@ -1606,29 +948,29 @@
           }
         },
         "totalPoints": {
-          "line": 115.5,
+          "line": 108.5,
           "noLine": false,
-          "projected": 114.6,
+          "projected": 111,
           "over": {
-            "probability": 46.1,
-            "confidence": "LOW",
+            "probability": 60.9,
+            "confidence": "MEDIUM",
             "odds": 1.9
           },
           "under": {
-            "probability": 53.9,
+            "probability": 39.1,
             "confidence": "LOW",
             "odds": 1.91
           },
-          "side": "Under",
-          "probability": 53.9,
-          "confidence": "LOW",
+          "side": "Over",
+          "probability": 60.9,
+          "confidence": "MEDIUM",
           "odds": {
             "over": 1.9,
             "under": 1.91
           },
           "sporty": {
             "marketId": "68",
-            "specifier": "total=115.5",
+            "specifier": "total=108.5",
             "overOutcomeId": "12",
             "underOutcomeId": "13"
           }
@@ -1636,19 +978,19 @@
       },
       "firstQuarter": {
         "available": true,
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": true,
           "home": {
-            "probability": 50.8,
+            "probability": 46.8,
             "confidence": "LOW",
-            "odds": 2.3
+            "odds": 1.7
           },
           "away": {
-            "probability": 42.6,
+            "probability": 46.6,
             "confidence": "LOW",
-            "odds": 1.71
+            "odds": 2.3
           },
           "draw": {
             "probability": 6.6,
@@ -1656,11 +998,11 @@
             "odds": 17.5
           },
           "side": "Home",
-          "probability": 50.8,
+          "probability": 46.8,
           "confidence": "LOW",
           "projected": {
-            "home": 29,
-            "away": 28.3
+            "home": 25.7,
+            "away": 25.6
           },
           "sporty": {
             "marketId": "235",
@@ -1672,29 +1014,29 @@
           }
         },
         "totalPoints": {
-          "line": 57.5,
+          "line": 55.5,
           "noLine": false,
-          "projected": 57.3,
+          "projected": 51.3,
           "over": {
-            "probability": 48.8,
+            "probability": 25.9,
             "confidence": "LOW",
             "odds": 1.9
           },
           "under": {
-            "probability": 51.2,
-            "confidence": "LOW",
+            "probability": 74.1,
+            "confidence": "HIGH",
             "odds": 1.87
           },
           "side": "Under",
-          "probability": 51.2,
-          "confidence": "LOW",
+          "probability": 74.1,
+          "confidence": "HIGH",
           "odds": {
             "over": 1.9,
             "under": 1.87
           },
           "sporty": {
             "marketId": "236",
-            "specifier": "total=57.5|quarternr=1",
+            "specifier": "total=55.5|quarternr=1",
             "overOutcomeId": "12",
             "underOutcomeId": "13"
           }
@@ -1702,61 +1044,61 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 2.5,
+        "projected": 2.8,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 26.1,
-            "odds": 5.88,
+            "probability": 26.9,
+            "odds": 2.46,
             "outcomeId": "sr:winning_margin_no_draw:11+:137",
-            "fair": 0.1308905561381957
+            "fair": 0.31250080116180806
           },
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
-            "probability": 15.4,
-            "odds": 7.18,
+            "probability": 15.6,
+            "odds": 4.68,
             "outcomeId": "sr:winning_margin_no_draw:11+:138",
-            "fair": 0.10719170892654468
+            "fair": 0.16426324163633504
           },
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 17,
-            "odds": 5.58,
+            "probability": 17.1,
+            "odds": 4.84,
             "outcomeId": "sr:winning_margin_no_draw:11+:139",
-            "fair": 0.13792768281229226
+            "fair": 0.15883305183017518
           },
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 15.4,
-            "odds": 4.75,
+            "probability": 15.2,
+            "odds": 5.74,
             "outcomeId": "sr:winning_margin_no_draw:11+:140",
-            "fair": 0.16202873054580857
+            "fair": 0.13392891478363203
           },
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 11.7,
-            "odds": 4.67,
+            "probability": 11.4,
+            "odds": 7.48,
             "outcomeId": "sr:winning_margin_no_draw:11+:141",
-            "fair": 0.16480438331747127
+            "fair": 0.10277432765481923
           },
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 14.4,
-            "odds": 2.59,
+            "probability": 13.8,
+            "odds": 6.02,
             "outcomeId": "sr:winning_margin_no_draw:11+:142",
-            "fair": 0.2971569382596876
+            "fair": 0.12769966293323054
           }
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 26.1,
-        "confidence": "MEDIUM",
+        "probability": 26.9,
+        "confidence": "LOW",
         "sporty": {
           "marketId": "290",
           "specifier": "variant=sr:winning_margin_no_draw:11+",
@@ -1766,381 +1108,15 @@
       "playerProps": {
         "available": false,
         "picks": [],
-        "considered": 35,
-        "priced": 0,
-        "unmatched": 35
+        "considered": 33,
+        "priced": 12,
+        "unmatched": 21
       },
       "lineSource": "sportybet"
     },
     "book": {
       "source": "sportybet",
-      "eventId": "sr:match:73682668",
-      "league": "NBA",
-      "flipped": false
-    }
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1863166,
-    "homeTeam": "Minnesota Timberwolves",
-    "awayTeam": "Oklahoma City Thunder",
-    "homeCrest": "https://highlightly.net/nba/images/teams/41.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/38.png",
-    "kickoff": "2026-12-26T01:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
-      "evidence": {
-        "seasonMargin": 4.6,
-        "formMargin": null,
-        "homeForm": null,
-        "awayForm": null,
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 114.5,
-        "away": 109.9,
-        "total": 224.4
-      },
-      "moneyline": {
-        "home": {
-          "probability": 65.7,
-          "confidence": "MEDIUM",
-          "odds": 1.62
-        },
-        "away": {
-          "probability": 34.3,
-          "confidence": "LOW",
-          "odds": 2.43
-        }
-      },
-      "totalPoints": {
-        "line": 223.5,
-        "noLine": false,
-        "projected": 223.8,
-        "over": {
-          "probability": 51.1,
-          "confidence": "LOW",
-          "odds": 1.91
-        },
-        "under": {
-          "probability": 48.9,
-          "confidence": "LOW",
-          "odds": 1.9
-        },
-        "side": "Over",
-        "probability": 51.1,
-        "confidence": "LOW",
-        "odds": {
-          "over": 1.91,
-          "under": 1.9
-        },
-        "sporty": {
-          "marketId": "225",
-          "specifier": "total=223.5",
-          "overOutcomeId": "12",
-          "underOutcomeId": "13"
-        }
-      },
-      "handicap": {
-        "line": -3.5,
-        "noLine": false,
-        "projected": 4.5,
-        "home": {
-          "probability": 53.5,
-          "confidence": "LOW",
-          "odds": 1.9
-        },
-        "away": {
-          "probability": 46.5,
-          "confidence": "LOW",
-          "odds": 1.95
-        },
-        "side": "Home",
-        "probability": 53.5,
-        "confidence": "LOW",
-        "odds": {
-          "home": 1.9,
-          "away": 1.95
-        },
-        "sporty": {
-          "marketId": "223",
-          "specifier": "hcp=-3.5",
-          "homeOutcomeId": "1714",
-          "awayOutcomeId": "1715"
-        }
-      },
-      "teamTotals": {
-        "home": {
-          "line": 113.5,
-          "noLine": false,
-          "projected": 114.2,
-          "over": {
-            "probability": 53.1,
-            "confidence": "LOW",
-            "odds": 1.92
-          },
-          "under": {
-            "probability": 46.9,
-            "confidence": "LOW",
-            "odds": 1.87
-          },
-          "side": "Over",
-          "probability": 53.1,
-          "confidence": "LOW",
-          "odds": {
-            "over": 1.92,
-            "under": 1.87
-          },
-          "sporty": {
-            "marketId": "227",
-            "specifier": "total=113.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        },
-        "away": {
-          "line": 110.5,
-          "noLine": false,
-          "projected": 109.6,
-          "over": {
-            "probability": 46.2,
-            "confidence": "LOW",
-            "odds": 1.95
-          },
-          "under": {
-            "probability": 53.8,
-            "confidence": "LOW",
-            "odds": 1.86
-          },
-          "side": "Under",
-          "probability": 53.8,
-          "confidence": "LOW",
-          "odds": {
-            "over": 1.95,
-            "under": 1.86
-          },
-          "sporty": {
-            "marketId": "228",
-            "specifier": "total=110.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "firstHalf": {
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": true,
-          "home": {
-            "probability": 58.1,
-            "confidence": "LOW",
-            "odds": 1.7
-          },
-          "away": {
-            "probability": 37.4,
-            "confidence": "LOW",
-            "odds": 2.25
-          },
-          "draw": {
-            "probability": 4.5,
-            "confidence": "LOW",
-            "odds": 24
-          },
-          "side": "Home",
-          "probability": 58.1,
-          "confidence": "LOW",
-          "projected": {
-            "home": 56.2,
-            "away": 53.9
-          },
-          "sporty": {
-            "marketId": "60",
-            "specifier": "",
-            "outcomeId": "1",
-            "homeOutcomeId": "1",
-            "drawOutcomeId": "2",
-            "awayOutcomeId": "3"
-          }
-        },
-        "totalPoints": {
-          "line": 113.5,
-          "noLine": false,
-          "projected": 110.1,
-          "over": {
-            "probability": 35.4,
-            "confidence": "LOW",
-            "odds": 1.9
-          },
-          "under": {
-            "probability": 64.6,
-            "confidence": "MEDIUM",
-            "odds": 1.9
-          },
-          "side": "Under",
-          "probability": 64.6,
-          "confidence": "MEDIUM",
-          "odds": {
-            "over": 1.9,
-            "under": 1.9
-          },
-          "sporty": {
-            "marketId": "68",
-            "specifier": "total=113.5",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": true,
-          "home": {
-            "probability": 54.1,
-            "confidence": "LOW",
-            "odds": 1.76
-          },
-          "away": {
-            "probability": 39.4,
-            "confidence": "LOW",
-            "odds": 2.2
-          },
-          "draw": {
-            "probability": 6.5,
-            "confidence": "LOW",
-            "odds": 17.5
-          },
-          "side": "Home",
-          "probability": 54.1,
-          "confidence": "LOW",
-          "projected": {
-            "home": 28.1,
-            "away": 27
-          },
-          "sporty": {
-            "marketId": "235",
-            "specifier": "quarternr=1",
-            "outcomeId": "1",
-            "homeOutcomeId": "1",
-            "drawOutcomeId": "2",
-            "awayOutcomeId": "3"
-          }
-        },
-        "totalPoints": {
-          "line": 57.5,
-          "noLine": false,
-          "projected": 55.1,
-          "over": {
-            "probability": 35.4,
-            "confidence": "LOW",
-            "odds": 1.91
-          },
-          "under": {
-            "probability": 64.6,
-            "confidence": "MEDIUM",
-            "odds": 1.86
-          },
-          "side": "Under",
-          "probability": 64.6,
-          "confidence": "MEDIUM",
-          "odds": {
-            "over": 1.91,
-            "under": 1.86
-          },
-          "sporty": {
-            "marketId": "236",
-            "specifier": "total=57.5|quarternr=1",
-            "overOutcomeId": "12",
-            "underOutcomeId": "13"
-          }
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 4.5,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 32,
-            "odds": 2.75,
-            "outcomeId": "sr:winning_margin_no_draw:11+:137",
-            "fair": 0.27976009504729255
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 16.3,
-            "odds": 4.89,
-            "outcomeId": "sr:winning_margin_no_draw:11+:138",
-            "fair": 0.1573292968057371
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 16.9,
-            "odds": 4.82,
-            "outcomeId": "sr:winning_margin_no_draw:11+:139",
-            "fair": 0.15961416211204446
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 14,
-            "odds": 5.47,
-            "outcomeId": "sr:winning_margin_no_draw:11+:140",
-            "fair": 0.14064721414626224
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 9.9,
-            "odds": 6.81,
-            "outcomeId": "sr:winning_margin_no_draw:11+:141",
-            "fair": 0.1129721382349566
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 10.8,
-            "odds": 5.14,
-            "outcomeId": "sr:winning_margin_no_draw:11+:142",
-            "fair": 0.1496770936537071
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 32,
-        "confidence": "MEDIUM",
-        "sporty": {
-          "marketId": "290",
-          "specifier": "variant=sr:winning_margin_no_draw:11+",
-          "outcomeId": "sr:winning_margin_no_draw:11+:137"
-        }
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 39,
-        "priced": 0,
-        "unmatched": 39
-      },
-      "lineSource": "sportybet"
-    },
-    "book": {
-      "source": "sportybet",
-      "eventId": "sr:match:73682664",
+      "eventId": "sr:match:73720060",
       "league": "NBA",
       "flipped": false
     }
@@ -2154,15 +1130,18 @@
     "awayCrest": "https://highlightly.net/nba/images/teams/45.png",
     "kickoff": "2026-12-27T23:00:00.000Z",
     "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
+      "noBet": true,
+      "noBetReason": "projected gap is under 3.5 points",
+      "risks": [],
       "evidence": {
         "seasonMargin": 1.1,
-        "formMargin": null,
-        "homeForm": null,
+        "formMargin": 2.4,
+        "homeForm": {
+          "ppg": 109.2,
+          "oppPpg": 119.4,
+          "wins": 1,
+          "games": 5
+        },
         "awayForm": {
           "ppg": 116.4,
           "oppPpg": 125.4,
@@ -2176,26 +1155,26 @@
         ]
       },
       "expectedPoints": {
-        "home": 113.8,
-        "away": 112.7,
-        "total": 226.5
+        "home": 115.8,
+        "away": 114.2,
+        "total": 229.9
       },
       "moneyline": {
         "home": {
-          "probability": 53.8,
-          "confidence": "LOW",
+          "probability": 55.7,
+          "confidence": "NO BET",
           "odds": null
         },
         "away": {
-          "probability": 46.2,
-          "confidence": "LOW",
+          "probability": 44.3,
+          "confidence": "NO BET",
           "odds": null
         }
       },
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 226.5,
+        "projected": 229.9,
         "over": null,
         "under": null,
         "side": null,
@@ -2208,7 +1187,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 1.1,
+        "projected": 1.6,
         "home": null,
         "away": null,
         "side": null,
@@ -2221,7 +1200,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 113.8,
+          "projected": 115.8,
           "over": null,
           "under": null,
           "side": null,
@@ -2234,7 +1213,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 112.7,
+          "projected": 114.2,
           "over": null,
           "under": null,
           "side": null,
@@ -2246,38 +1225,38 @@
         }
       },
       "firstHalf": {
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 62.3,
+            "probability": 65.7,
             "confidence": "MEDIUM",
             "odds": null
           },
           "away": {
-            "probability": 33.3,
+            "probability": 30.1,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 4.4,
+            "probability": 4.2,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 62.3,
+          "probability": 65.7,
           "confidence": "MEDIUM",
           "projected": {
-            "home": 56,
-            "away": 52.8
+            "home": 57.4,
+            "away": 53.5
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 108.8,
+          "projected": 110.9,
           "over": null,
           "under": null,
           "side": null,
@@ -2290,38 +1269,38 @@
       },
       "firstQuarter": {
         "available": true,
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 50.8,
+            "probability": 37.2,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 42.6,
+            "probability": 56.3,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 6.6,
+            "probability": 6.5,
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Home",
-          "probability": 50.8,
+          "side": "Away",
+          "probability": 56.3,
           "confidence": "LOW",
           "projected": {
-            "home": 28,
-            "away": 27.4
+            "home": 26.3,
+            "away": 27.7
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 55.3,
+          "projected": 54,
           "over": null,
           "under": null,
           "side": null,
@@ -2334,12 +1313,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 1.1,
+        "projected": 1.6,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 22.3,
+            "probability": 23.7,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2347,7 +1326,7 @@
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
-            "probability": 14.5,
+            "probability": 14.8,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2355,7 +1334,7 @@
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 16.9,
+            "probability": 17,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2363,7 +1342,7 @@
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 16.1,
+            "probability": 15.9,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2371,7 +1350,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 12.9,
+            "probability": 12.4,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2379,7 +1358,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 17.3,
+            "probability": 16.2,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2387,7 +1366,7 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 22.3,
+        "probability": 23.7,
         "confidence": "LOW",
         "sporty": null
       },
@@ -2413,14 +1392,22 @@
     "prediction": {
       "noBet": false,
       "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
+      "risks": [],
       "evidence": {
         "seasonMargin": 6.8,
-        "formMargin": null,
-        "homeForm": null,
-        "awayForm": null,
+        "formMargin": 8.1,
+        "homeForm": {
+          "ppg": 110.8,
+          "oppPpg": 111.6,
+          "wins": 2,
+          "games": 5
+        },
+        "awayForm": {
+          "ppg": 104.8,
+          "oppPpg": 115.8,
+          "wins": 0,
+          "games": 5
+        },
         "notChecked": [
           "injuries",
           "lineups",
@@ -2428,18 +1415,18 @@
         ]
       },
       "expectedPoints": {
-        "home": 115.6,
-        "away": 108.8,
-        "total": 224.4
+        "home": 115.3,
+        "away": 108,
+        "total": 223.2
       },
       "moneyline": {
         "home": {
-          "probability": 72.5,
-          "confidence": "MEDIUM",
+          "probability": 74,
+          "confidence": "HIGH",
           "odds": null
         },
         "away": {
-          "probability": 27.5,
+          "probability": 26,
           "confidence": "LOW",
           "odds": null
         }
@@ -2447,7 +1434,7 @@
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 224.4,
+        "projected": 223.2,
         "over": null,
         "under": null,
         "side": null,
@@ -2460,7 +1447,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 6.8,
+        "projected": 7.3,
         "home": null,
         "away": null,
         "side": null,
@@ -2473,7 +1460,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 115.6,
+          "projected": 115.3,
           "over": null,
           "under": null,
           "side": null,
@@ -2486,7 +1473,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 108.8,
+          "projected": 108,
           "over": null,
           "under": null,
           "side": null,
@@ -2498,38 +1485,38 @@
         }
       },
       "firstHalf": {
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 63.1,
+            "probability": 82,
             "confidence": "MEDIUM",
             "odds": null
           },
           "away": {
-            "probability": 32.6,
+            "probability": 15,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 4.3,
+            "probability": 3,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 63.1,
+          "probability": 82,
           "confidence": "MEDIUM",
           "projected": {
-            "home": 56.9,
-            "away": 53.5
+            "home": 57,
+            "away": 48.7
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 110.4,
+          "projected": 105.7,
           "over": null,
           "under": null,
           "side": null,
@@ -2542,17 +1529,17 @@
       },
       "firstQuarter": {
         "available": true,
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 57.7,
+            "probability": 59.3,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 35.9,
+            "probability": 34.3,
             "confidence": "LOW",
             "odds": null
           },
@@ -2562,18 +1549,18 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 57.7,
+          "probability": 59.3,
           "confidence": "LOW",
           "projected": {
-            "home": 28.4,
-            "away": 26.8
+            "home": 26.3,
+            "away": 24.4
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 55.2,
+          "projected": 50.7,
           "over": null,
           "under": null,
           "side": null,
@@ -2586,12 +1573,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 6.8,
+        "projected": 7.3,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 38.9,
+            "probability": 40.6,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2607,7 +1594,7 @@
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 16.2,
+            "probability": 15.9,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2615,7 +1602,7 @@
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 12.2,
+            "probability": 11.8,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2623,7 +1610,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 8,
+            "probability": 7.6,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2631,7 +1618,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 7.7,
+            "probability": 7.1,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2639,8 +1626,8 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 38.9,
-        "confidence": "MEDIUM",
+        "probability": 40.6,
+        "confidence": "HIGH",
         "sporty": null
       },
       "playerProps": {
@@ -2663,15 +1650,18 @@
     "awayCrest": "https://highlightly.net/nba/images/teams/49.png",
     "kickoff": "2026-12-27T23:00:00.000Z",
     "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
+      "noBet": true,
+      "noBetReason": "projected gap is under 3.5 points",
+      "risks": [],
       "evidence": {
         "seasonMargin": 5.1,
-        "formMargin": null,
-        "homeForm": null,
+        "formMargin": 0,
+        "homeForm": {
+          "ppg": 104.8,
+          "oppPpg": 109.6,
+          "wins": 1,
+          "games": 5
+        },
         "awayForm": {
           "ppg": 104.4,
           "oppPpg": 103.2,
@@ -2685,26 +1675,26 @@
         ]
       },
       "expectedPoints": {
-        "home": 113.3,
-        "away": 108.2,
-        "total": 221.5
+        "home": 110.2,
+        "away": 107.1,
+        "total": 217.3
       },
       "moneyline": {
         "home": {
-          "probability": 67.4,
-          "confidence": "MEDIUM",
+          "probability": 60.7,
+          "confidence": "NO BET",
           "odds": null
         },
         "away": {
-          "probability": 32.6,
-          "confidence": "LOW",
+          "probability": 39.3,
+          "confidence": "NO BET",
           "odds": null
         }
       },
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 221.5,
+        "projected": 217.3,
         "over": null,
         "under": null,
         "side": null,
@@ -2717,7 +1707,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 5.1,
+        "projected": 3,
         "home": null,
         "away": null,
         "side": null,
@@ -2730,7 +1720,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 113.3,
+          "projected": 110.2,
           "over": null,
           "under": null,
           "side": null,
@@ -2743,7 +1733,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 108.2,
+          "projected": 107.1,
           "over": null,
           "under": null,
           "side": null,
@@ -2755,17 +1745,17 @@
         }
       },
       "firstHalf": {
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 51,
+            "probability": 44.8,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 44.3,
+            "probability": 50.5,
             "confidence": "LOW",
             "odds": null
           },
@@ -2774,19 +1764,19 @@
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Home",
-          "probability": 51,
+          "side": "Away",
+          "probability": 50.5,
           "confidence": "LOW",
           "projected": {
-            "home": 55.7,
-            "away": 55
+            "home": 53.9,
+            "away": 54.5
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 110.7,
+          "projected": 108.3,
           "over": null,
           "under": null,
           "side": null,
@@ -2799,38 +1789,38 @@
       },
       "firstQuarter": {
         "available": true,
-        "shareSource": "league-split",
+        "shareSource": "last-five",
         "winner": {
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 58.1,
+            "probability": 46.6,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 35.6,
+            "probability": 46.8,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 6.3,
+            "probability": 6.6,
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Home",
-          "probability": 58.1,
+          "side": "Away",
+          "probability": 46.8,
           "confidence": "LOW",
           "projected": {
-            "home": 27.9,
-            "away": 26.1
+            "home": 25.9,
+            "away": 25.9
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 54,
+          "projected": 51.8,
           "over": null,
           "under": null,
           "side": null,
@@ -2843,12 +1833,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 5.1,
+        "projected": 3,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 33.6,
+            "probability": 27.6,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2856,7 +1846,7 @@
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
-            "probability": 16.5,
+            "probability": 15.7,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2864,7 +1854,7 @@
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 16.8,
+            "probability": 17.1,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2872,7 +1862,7 @@
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 13.6,
+            "probability": 15,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2880,7 +1870,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 9.5,
+            "probability": 11.2,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2888,7 +1878,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 10,
+            "probability": 13.4,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -2896,8 +1886,8 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 33.6,
-        "confidence": "MEDIUM",
+        "probability": 27.6,
+        "confidence": "LOW",
         "sporty": null
       },
       "playerProps": {
@@ -2926,7 +1916,7 @@
         "recent form unavailable, using season stats"
       ],
       "evidence": {
-        "seasonMargin": 4.9,
+        "seasonMargin": 4.4,
         "formMargin": null,
         "homeForm": null,
         "awayForm": {
@@ -2942,18 +1932,18 @@
         ]
       },
       "expectedPoints": {
-        "home": 114.8,
-        "away": 109.9,
-        "total": 224.7
+        "home": 114.4,
+        "away": 110.1,
+        "total": 224.5
       },
       "moneyline": {
         "home": {
-          "probability": 66.7,
+          "probability": 65.1,
           "confidence": "MEDIUM",
           "odds": null
         },
         "away": {
-          "probability": 33.3,
+          "probability": 34.9,
           "confidence": "LOW",
           "odds": null
         }
@@ -2961,7 +1951,7 @@
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 224.7,
+        "projected": 224.5,
         "over": null,
         "under": null,
         "side": null,
@@ -2974,7 +1964,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 4.9,
+        "projected": 4.4,
         "home": null,
         "away": null,
         "side": null,
@@ -2987,7 +1977,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 114.8,
+          "projected": 114.4,
           "over": null,
           "under": null,
           "side": null,
@@ -3000,7 +1990,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 109.9,
+          "projected": 110.1,
           "over": null,
           "under": null,
           "side": null,
@@ -3017,12 +2007,12 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 57.4,
+            "probability": 56.3,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 38,
+            "probability": 39.1,
             "confidence": "LOW",
             "odds": null
           },
@@ -3032,10 +2022,10 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 57.4,
+          "probability": 56.3,
           "confidence": "LOW",
           "projected": {
-            "home": 56.5,
+            "home": 56.3,
             "away": 54.4
           },
           "sporty": null
@@ -3043,7 +2033,7 @@
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 110.8,
+          "projected": 110.7,
           "over": null,
           "under": null,
           "side": null,
@@ -3061,12 +2051,12 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 58.1,
+            "probability": 57.3,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 35.5,
+            "probability": 36.3,
             "confidence": "LOW",
             "odds": null
           },
@@ -3076,10 +2066,10 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 58.1,
+          "probability": 57.3,
           "confidence": "LOW",
           "projected": {
-            "home": 28.2,
+            "home": 28.1,
             "away": 26.5
           },
           "sporty": null
@@ -3100,12 +2090,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 4.9,
+        "projected": 4.4,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 32.9,
+            "probability": 31.4,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3113,7 +2103,7 @@
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
-            "probability": 16.5,
+            "probability": 16.3,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3121,7 +2111,7 @@
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 16.8,
+            "probability": 16.9,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3129,7 +2119,7 @@
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 13.8,
+            "probability": 14.2,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3137,7 +2127,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 9.7,
+            "probability": 10.1,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3145,7 +2135,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 10.4,
+            "probability": 11.1,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3153,7 +2143,7 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 32.9,
+        "probability": 31.4,
         "confidence": "MEDIUM",
         "sporty": null
       },
@@ -3186,12 +2176,7 @@
         "seasonMargin": 4.6,
         "formMargin": null,
         "homeForm": null,
-        "awayForm": {
-          "ppg": 109,
-          "oppPpg": 111.2,
-          "wins": 2,
-          "games": 5
-        },
+        "awayForm": null,
         "notChecked": [
           "injuries",
           "lineups",
@@ -3200,7 +2185,7 @@
       },
       "expectedPoints": {
         "home": 115.8,
-        "away": 111.3,
+        "away": 111.2,
         "total": 227.1
       },
       "moneyline": {
@@ -3257,7 +2242,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 111.3,
+          "projected": 111.2,
           "over": null,
           "under": null,
           "side": null,
@@ -3274,33 +2259,33 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 45.4,
+            "probability": 58.2,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 49.9,
+            "probability": 37.3,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 4.7,
+            "probability": 4.5,
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Away",
-          "probability": 49.9,
+          "side": "Home",
+          "probability": 58.2,
           "confidence": "LOW",
           "projected": {
             "home": 57,
-            "away": 57.5
+            "away": 54.7
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 114.5,
+          "projected": 111.7,
           "over": null,
           "under": null,
           "side": null,
@@ -3318,33 +2303,33 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 27.7,
+            "probability": 54.2,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 66.4,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "draw": {
-            "probability": 5.9,
+            "probability": 39.3,
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Away",
-          "probability": 66.4,
-          "confidence": "MEDIUM",
+          "draw": {
+            "probability": 6.5,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 54.2,
+          "confidence": "LOW",
           "projected": {
             "home": 28.5,
-            "away": 31.5
+            "away": 27.4
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 60,
+          "projected": 55.9,
           "over": null,
           "under": null,
           "side": null,
@@ -3440,7 +2425,7 @@
         "recent form unavailable, using season stats"
       ],
       "evidence": {
-        "seasonMargin": 5.3,
+        "seasonMargin": 5.2,
         "formMargin": null,
         "homeForm": null,
         "awayForm": null,
@@ -3451,18 +2436,18 @@
         ]
       },
       "expectedPoints": {
-        "home": 115.4,
+        "home": 115.3,
         "away": 110.1,
         "total": 225.4
       },
       "moneyline": {
         "home": {
-          "probability": 68,
+          "probability": 67.7,
           "confidence": "MEDIUM",
           "odds": null
         },
         "away": {
-          "probability": 32,
+          "probability": 32.3,
           "confidence": "LOW",
           "odds": null
         }
@@ -3483,7 +2468,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 5.3,
+        "projected": 5.2,
         "home": null,
         "away": null,
         "side": null,
@@ -3496,7 +2481,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 115.4,
+          "projected": 115.3,
           "over": null,
           "under": null,
           "side": null,
@@ -3526,12 +2511,12 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 59.7,
+            "probability": 59.5,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 35.8,
+            "probability": 36,
             "confidence": "LOW",
             "odds": null
           },
@@ -3541,10 +2526,10 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 59.7,
+          "probability": 59.5,
           "confidence": "LOW",
           "projected": {
-            "home": 56.8,
+            "home": 56.7,
             "away": 54.2
           },
           "sporty": null
@@ -3570,22 +2555,22 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 55.3,
+            "probability": 55.2,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 38.2,
+            "probability": 38.4,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 6.5,
+            "probability": 6.4,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 55.3,
+          "probability": 55.2,
           "confidence": "LOW",
           "projected": {
             "home": 28.4,
@@ -3609,12 +2594,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 5.3,
+        "projected": 5.2,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 34.2,
+            "probability": 33.9,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3646,7 +2631,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 9.3,
+            "probability": 9.4,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3654,7 +2639,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 9.7,
+            "probability": 9.8,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -3662,7 +2647,7 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 34.2,
+        "probability": 33.9,
         "confidence": "MEDIUM",
         "sporty": null
       },
@@ -3711,108 +2696,191 @@
         "home": {
           "probability": 43.8,
           "confidence": "LOW",
-          "odds": null
+          "odds": 3.95
         },
         "away": {
           "probability": 56.2,
           "confidence": "LOW",
-          "odds": null
+          "odds": 1.29
         }
       },
       "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 224.5,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
+        "line": 221.5,
+        "noLine": false,
+        "projected": 222.7,
+        "over": {
+          "probability": 53.7,
+          "confidence": "LOW",
+          "odds": 1.9
+        },
+        "under": {
+          "probability": 46.3,
+          "confidence": "LOW",
+          "odds": 1.9
+        },
+        "side": "Over",
+        "probability": 53.7,
+        "confidence": "LOW",
+        "odds": {
+          "over": 1.9,
+          "under": 1.9
+        },
+        "sporty": {
+          "marketId": "225",
+          "specifier": "total=221.5",
+          "overOutcomeId": "12",
+          "underOutcomeId": "13"
+        }
       },
       "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": -1.8,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
+        "line": 9.5,
+        "noLine": false,
+        "projected": -1.7,
+        "home": {
+          "probability": 74.1,
+          "confidence": "HIGH",
+          "odds": 1.87
+        },
+        "away": {
+          "probability": 25.9,
+          "confidence": "LOW",
+          "odds": 1.98
+        },
+        "side": "Home",
+        "probability": 74.1,
+        "confidence": "HIGH",
+        "odds": {
+          "home": 1.87,
+          "away": 1.98
+        },
+        "sporty": {
+          "marketId": "223",
+          "specifier": "hcp=9.5",
+          "homeOutcomeId": "1714",
+          "awayOutcomeId": "1715"
+        }
       },
       "teamTotals": {
         "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 111.4,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
+          "line": 106.5,
+          "noLine": false,
+          "projected": 110.5,
+          "over": {
+            "probability": 67.1,
+            "confidence": "HIGH",
+            "odds": 1.95
+          },
+          "under": {
+            "probability": 32.9,
+            "confidence": "LOW",
+            "odds": 1.87
+          },
+          "side": "Over",
+          "probability": 67.1,
+          "confidence": "HIGH",
+          "odds": {
+            "over": 1.95,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "227",
+            "specifier": "total=106.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         },
         "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 113.1,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
+          "line": 115.5,
+          "noLine": false,
+          "projected": 112.2,
+          "over": {
+            "probability": 35.8,
+            "confidence": "LOW",
+            "odds": 1.95
+          },
+          "under": {
+            "probability": 64.2,
+            "confidence": "MEDIUM",
+            "odds": 1.87
+          },
+          "side": "Under",
+          "probability": 64.2,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.95,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "228",
+            "specifier": "total=115.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstHalf": {
         "shareSource": "league-split",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
-            "probability": 43.6,
+            "probability": 43.7,
             "confidence": "LOW",
-            "odds": null
+            "odds": 2.9
           },
           "away": {
             "probability": 51.7,
             "confidence": "LOW",
-            "odds": null
+            "odds": 1.45
           },
           "draw": {
-            "probability": 4.7,
+            "probability": 4.6,
             "confidence": "LOW",
-            "odds": null
+            "odds": 26
           },
           "side": "Away",
           "probability": 51.7,
           "confidence": "LOW",
           "projected": {
-            "home": 54.8,
-            "away": 55.7
+            "home": 54.4,
+            "away": 55.2
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "60",
+            "specifier": "",
+            "outcomeId": "3",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 110.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
+          "line": 114.5,
+          "noLine": false,
+          "projected": 109.6,
+          "over": {
+            "probability": 29.2,
+            "confidence": "LOW",
+            "odds": 1.93
+          },
+          "under": {
+            "probability": 70.8,
+            "confidence": "MEDIUM",
+            "odds": 1.87
+          },
+          "side": "Under",
+          "probability": 70.8,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.93,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "68",
+            "specifier": "total=114.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "firstQuarter": {
@@ -3820,114 +2888,145 @@
         "shareSource": "league-split",
         "winner": {
           "noLine": false,
-          "offered": false,
+          "offered": true,
           "home": {
-            "probability": 43.8,
+            "probability": 43.9,
             "confidence": "LOW",
-            "odds": null
+            "odds": 2.65
           },
           "away": {
             "probability": 49.5,
             "confidence": "LOW",
-            "odds": null
+            "odds": 1.54
           },
           "draw": {
-            "probability": 6.7,
+            "probability": 6.6,
             "confidence": "LOW",
-            "odds": null
+            "odds": 19
           },
           "side": "Away",
           "probability": 49.5,
           "confidence": "LOW",
           "projected": {
-            "home": 27.4,
-            "away": 27.8
+            "home": 27.2,
+            "away": 27.6
           },
-          "sporty": null
+          "sporty": {
+            "marketId": "235",
+            "specifier": "quarternr=1",
+            "outcomeId": "3",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
         },
         "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 55.2,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
+          "line": 57.5,
+          "noLine": false,
+          "projected": 54.8,
+          "over": {
+            "probability": 33.8,
+            "confidence": "LOW",
+            "odds": 1.92
+          },
+          "under": {
+            "probability": 66.2,
+            "confidence": "MEDIUM",
+            "odds": 1.85
+          },
+          "side": "Under",
+          "probability": 66.2,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.92,
+            "under": 1.85
+          },
+          "sporty": {
+            "marketId": "236",
+            "specifier": "total=57.5|quarternr=1",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
         }
       },
       "margin": {
         "noLine": false,
-        "projected": -1.8,
+        "projected": -1.7,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
             "probability": 15.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 10.54,
+            "outcomeId": "sr:winning_margin_no_draw:11+:137",
+            "fair": 0.07301354263180414
           },
           {
             "key": "home_6_10",
             "label": "Home by 6-10",
             "probability": 12.3,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 10.48,
+            "outcomeId": "sr:winning_margin_no_draw:11+:138",
+            "fair": 0.0734315590972534
           },
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
             "probability": 15.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 7.02,
+            "outcomeId": "sr:winning_margin_no_draw:11+:139",
+            "fair": 0.10962432184319311
           },
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
             "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 5.26,
+            "outcomeId": "sr:winning_margin_no_draw:11+:140",
+            "fair": 0.14630470329642883
           },
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
             "probability": 14.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 4.29,
+            "outcomeId": "sr:winning_margin_no_draw:11+:141",
+            "fair": 0.17938525392522509
           },
           {
             "key": "away_11",
             "label": "Away by 11+",
             "probability": 24.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
+            "odds": 1.84,
+            "outcomeId": "sr:winning_margin_no_draw:11+:142",
+            "fair": 0.41824061920609545
           }
         ],
         "side": "Away by 11+",
         "key": "away_11",
         "probability": 24.1,
         "confidence": "LOW",
-        "sporty": null
+        "sporty": {
+          "marketId": "290",
+          "specifier": "variant=sr:winning_margin_no_draw:11+",
+          "outcomeId": "sr:winning_margin_no_draw:11+:142"
+        }
       },
       "playerProps": {
         "available": false,
         "picks": [],
-        "considered": 0,
+        "considered": 33,
         "priced": 0,
-        "unmatched": 0
+        "unmatched": 33
       },
-      "lineSource": null
+      "lineSource": "sportybet"
     },
-    "book": null
+    "book": {
+      "source": "sportybet",
+      "eventId": "sr:match:73720072",
+      "league": "NBA",
+      "flipped": false
+    }
   },
   {
     "competition": "NBA",
@@ -3956,7 +3055,7 @@
       },
       "expectedPoints": {
         "home": 115,
-        "away": 110.7,
+        "away": 110.6,
         "total": 225.6
       },
       "moneyline": {
@@ -4013,7 +3112,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 110.7,
+          "projected": 110.6,
           "over": null,
           "under": null,
           "side": null,
@@ -4207,18 +3306,755 @@
         ]
       },
       "expectedPoints": {
-        "home": 113.8,
-        "away": 112.8,
+        "home": 113.7,
+        "away": 112.7,
         "total": 226.5
       },
       "moneyline": {
         "home": {
           "probability": 53.6,
           "confidence": "LOW",
-          "odds": null
+          "odds": 2.54
         },
         "away": {
           "probability": 46.4,
+          "confidence": "LOW",
+          "odds": 1.57
+        }
+      },
+      "totalPoints": {
+        "line": 225.5,
+        "noLine": false,
+        "projected": 225.9,
+        "over": {
+          "probability": 51.2,
+          "confidence": "LOW",
+          "odds": 1.94
+        },
+        "under": {
+          "probability": 48.8,
+          "confidence": "LOW",
+          "odds": 1.87
+        },
+        "side": "Over",
+        "probability": 51.2,
+        "confidence": "LOW",
+        "odds": {
+          "over": 1.94,
+          "under": 1.87
+        },
+        "sporty": {
+          "marketId": "225",
+          "specifier": "total=225.5",
+          "overOutcomeId": "12",
+          "underOutcomeId": "13"
+        }
+      },
+      "handicap": {
+        "line": 4.5,
+        "noLine": false,
+        "projected": 1,
+        "home": {
+          "probability": 67.7,
+          "confidence": "HIGH",
+          "odds": 1.91
+        },
+        "away": {
+          "probability": 32.3,
+          "confidence": "LOW",
+          "odds": 1.94
+        },
+        "side": "Home",
+        "probability": 67.7,
+        "confidence": "HIGH",
+        "odds": {
+          "home": 1.91,
+          "away": 1.94
+        },
+        "sporty": {
+          "marketId": "223",
+          "specifier": "hcp=4.5",
+          "homeOutcomeId": "1714",
+          "awayOutcomeId": "1715"
+        }
+      },
+      "teamTotals": {
+        "home": {
+          "line": 110.5,
+          "noLine": false,
+          "projected": 113.4,
+          "over": {
+            "probability": 62.8,
+            "confidence": "MEDIUM",
+            "odds": 1.91
+          },
+          "under": {
+            "probability": 37.2,
+            "confidence": "LOW",
+            "odds": 1.9
+          },
+          "side": "Over",
+          "probability": 62.8,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.91,
+            "under": 1.9
+          },
+          "sporty": {
+            "marketId": "227",
+            "specifier": "total=110.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        },
+        "away": {
+          "line": 114.5,
+          "noLine": false,
+          "projected": 112.4,
+          "over": {
+            "probability": 41,
+            "confidence": "LOW",
+            "odds": 1.92
+          },
+          "under": {
+            "probability": 59,
+            "confidence": "MEDIUM",
+            "odds": 1.9
+          },
+          "side": "Under",
+          "probability": 59,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.92,
+            "under": 1.9
+          },
+          "sporty": {
+            "marketId": "228",
+            "specifier": "total=114.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": true,
+          "home": {
+            "probability": 50,
+            "confidence": "LOW",
+            "odds": 2.3
+          },
+          "away": {
+            "probability": 45.4,
+            "confidence": "LOW",
+            "odds": 1.67
+          },
+          "draw": {
+            "probability": 4.6,
+            "confidence": "LOW",
+            "odds": 24
+          },
+          "side": "Home",
+          "probability": 50,
+          "confidence": "LOW",
+          "projected": {
+            "home": 55.8,
+            "away": 55.3
+          },
+          "sporty": {
+            "marketId": "60",
+            "specifier": "",
+            "outcomeId": "1",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
+        },
+        "totalPoints": {
+          "line": 116.5,
+          "noLine": false,
+          "projected": 111.1,
+          "over": {
+            "probability": 27.6,
+            "confidence": "LOW",
+            "odds": 1.94
+          },
+          "under": {
+            "probability": 72.4,
+            "confidence": "MEDIUM",
+            "odds": 1.87
+          },
+          "side": "Under",
+          "probability": 72.4,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.94,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "68",
+            "specifier": "total=116.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": true,
+          "home": {
+            "probability": 48.3,
+            "confidence": "LOW",
+            "odds": 2.25
+          },
+          "away": {
+            "probability": 45.1,
+            "confidence": "LOW",
+            "odds": 1.73
+          },
+          "draw": {
+            "probability": 6.6,
+            "confidence": "LOW",
+            "odds": 17.5
+          },
+          "side": "Home",
+          "probability": 48.3,
+          "confidence": "LOW",
+          "projected": {
+            "home": 27.9,
+            "away": 27.7
+          },
+          "sporty": {
+            "marketId": "235",
+            "specifier": "quarternr=1",
+            "outcomeId": "1",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
+        },
+        "totalPoints": {
+          "line": 58.5,
+          "noLine": false,
+          "projected": 55.6,
+          "over": {
+            "probability": 32.6,
+            "confidence": "LOW",
+            "odds": 1.91
+          },
+          "under": {
+            "probability": 67.4,
+            "confidence": "MEDIUM",
+            "odds": 1.86
+          },
+          "side": "Under",
+          "probability": 67.4,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.91,
+            "under": 1.86
+          },
+          "sporty": {
+            "marketId": "236",
+            "specifier": "total=58.5|quarternr=1",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 1,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 22.2,
+            "odds": 5.53,
+            "outcomeId": "sr:winning_margin_no_draw:11+:137",
+            "fair": 0.13914874250503936
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 14.4,
+            "odds": 7.02,
+            "outcomeId": "sr:winning_margin_no_draw:11+:138",
+            "fair": 0.10961432279955381
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 16.8,
+            "odds": 5.54,
+            "outcomeId": "sr:winning_margin_no_draw:11+:139",
+            "fair": 0.13889757148968732
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 16.2,
+            "odds": 4.79,
+            "outcomeId": "sr:winning_margin_no_draw:11+:140",
+            "fair": 0.1606456254807657
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 12.9,
+            "odds": 4.77,
+            "outcomeId": "sr:winning_margin_no_draw:11+:141",
+            "fair": 0.16131919204462636
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 17.5,
+            "odds": 2.65,
+            "outcomeId": "sr:winning_margin_no_draw:11+:142",
+            "fair": 0.29037454568032744
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 22.2,
+        "confidence": "LOW",
+        "sporty": {
+          "marketId": "290",
+          "specifier": "variant=sr:winning_margin_no_draw:11+",
+          "outcomeId": "sr:winning_margin_no_draw:11+:137"
+        }
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 32,
+        "priced": 0,
+        "unmatched": 32
+      },
+      "lineSource": "sportybet"
+    },
+    "book": {
+      "source": "sportybet",
+      "eventId": "sr:match:73720068",
+      "league": "NBA",
+      "flipped": false
+    }
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1881260,
+    "homeTeam": "Orlando Magic",
+    "awayTeam": "Toronto Raptors",
+    "homeCrest": "https://highlightly.net/nba/images/teams/24.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/34.png",
+    "kickoff": "2026-12-27T00:00:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 3.5,
+        "formMargin": null,
+        "homeForm": {
+          "ppg": 110.8,
+          "oppPpg": 111.6,
+          "wins": 2,
+          "games": 5
+        },
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 113,
+        "away": 109.5,
+        "total": 222.6
+      },
+      "moneyline": {
+        "home": {
+          "probability": 62.2,
+          "confidence": "MEDIUM",
+          "odds": 1.63
+        },
+        "away": {
+          "probability": 37.8,
+          "confidence": "LOW",
+          "odds": 2.4
+        }
+      },
+      "totalPoints": {
+        "line": 215.5,
+        "noLine": false,
+        "projected": 218.3,
+        "over": {
+          "probability": 58.6,
+          "confidence": "MEDIUM",
+          "odds": 1.91
+        },
+        "under": {
+          "probability": 41.4,
+          "confidence": "LOW",
+          "odds": 1.9
+        },
+        "side": "Over",
+        "probability": 58.6,
+        "confidence": "MEDIUM",
+        "odds": {
+          "over": 1.91,
+          "under": 1.9
+        },
+        "sporty": {
+          "marketId": "225",
+          "specifier": "total=215.5",
+          "overOutcomeId": "12",
+          "underOutcomeId": "13"
+        }
+      },
+      "handicap": {
+        "line": -3.5,
+        "noLine": false,
+        "projected": 3.4,
+        "home": {
+          "probability": 49.8,
+          "confidence": "LOW",
+          "odds": 1.91
+        },
+        "away": {
+          "probability": 50.2,
+          "confidence": "LOW",
+          "odds": 1.93
+        },
+        "side": "Away",
+        "probability": 50.2,
+        "confidence": "LOW",
+        "odds": {
+          "home": 1.91,
+          "away": 1.93
+        },
+        "sporty": {
+          "marketId": "223",
+          "specifier": "hcp=-3.5",
+          "homeOutcomeId": "1714",
+          "awayOutcomeId": "1715"
+        }
+      },
+      "teamTotals": {
+        "home": {
+          "line": 109.5,
+          "noLine": false,
+          "projected": 110.9,
+          "over": {
+            "probability": 56.1,
+            "confidence": "LOW",
+            "odds": 1.93
+          },
+          "under": {
+            "probability": 43.9,
+            "confidence": "LOW",
+            "odds": 1.87
+          },
+          "side": "Over",
+          "probability": 56.1,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.93,
+            "under": 1.87
+          },
+          "sporty": {
+            "marketId": "227",
+            "specifier": "total=109.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        },
+        "away": {
+          "line": 106.5,
+          "noLine": false,
+          "projected": 107.4,
+          "over": {
+            "probability": 54.2,
+            "confidence": "LOW",
+            "odds": 1.96
+          },
+          "under": {
+            "probability": 45.8,
+            "confidence": "LOW",
+            "odds": 1.85
+          },
+          "side": "Over",
+          "probability": 54.2,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.96,
+            "under": 1.85
+          },
+          "sporty": {
+            "marketId": "228",
+            "specifier": "total=106.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": true,
+          "home": {
+            "probability": 56.9,
+            "confidence": "LOW",
+            "odds": 1.71
+          },
+          "away": {
+            "probability": 38.5,
+            "confidence": "LOW",
+            "odds": 2.25
+          },
+          "draw": {
+            "probability": 4.6,
+            "confidence": "LOW",
+            "odds": 23
+          },
+          "side": "Home",
+          "probability": 56.9,
+          "confidence": "LOW",
+          "projected": {
+            "home": 54.8,
+            "away": 52.9
+          },
+          "sporty": {
+            "marketId": "60",
+            "specifier": "",
+            "outcomeId": "1",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
+        },
+        "totalPoints": {
+          "line": 104.5,
+          "noLine": false,
+          "projected": 107.7,
+          "over": {
+            "probability": 63.9,
+            "confidence": "MEDIUM",
+            "odds": 1.9
+          },
+          "under": {
+            "probability": 36.1,
+            "confidence": "LOW",
+            "odds": 1.9
+          },
+          "side": "Over",
+          "probability": 63.9,
+          "confidence": "MEDIUM",
+          "odds": {
+            "over": 1.9,
+            "under": 1.9
+          },
+          "sporty": {
+            "marketId": "68",
+            "specifier": "total=104.5",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": true,
+          "home": {
+            "probability": 39.3,
+            "confidence": "LOW",
+            "odds": 1.77
+          },
+          "away": {
+            "probability": 54.2,
+            "confidence": "LOW",
+            "odds": 2.2
+          },
+          "draw": {
+            "probability": 6.5,
+            "confidence": "LOW",
+            "odds": 17
+          },
+          "side": "Away",
+          "probability": 54.2,
+          "confidence": "LOW",
+          "projected": {
+            "home": 25.3,
+            "away": 26.4
+          },
+          "sporty": {
+            "marketId": "235",
+            "specifier": "quarternr=1",
+            "outcomeId": "3",
+            "homeOutcomeId": "1",
+            "drawOutcomeId": "2",
+            "awayOutcomeId": "3"
+          }
+        },
+        "totalPoints": {
+          "line": 52.5,
+          "noLine": false,
+          "projected": 51.7,
+          "over": {
+            "probability": 45.3,
+            "confidence": "LOW",
+            "odds": 1.93
+          },
+          "under": {
+            "probability": 54.7,
+            "confidence": "LOW",
+            "odds": 1.84
+          },
+          "side": "Under",
+          "probability": 54.7,
+          "confidence": "LOW",
+          "odds": {
+            "over": 1.93,
+            "under": 1.84
+          },
+          "sporty": {
+            "marketId": "236",
+            "specifier": "total=52.5|quarternr=1",
+            "overOutcomeId": "12",
+            "underOutcomeId": "13"
+          }
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 3.4,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 28.7,
+            "odds": 2.75,
+            "outcomeId": "sr:winning_margin_no_draw:11+:137",
+            "fair": 0.2797777873834669
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 15.9,
+            "odds": 4.99,
+            "outcomeId": "sr:winning_margin_no_draw:11+:138",
+            "fair": 0.1541861553716501
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 17,
+            "odds": 4.88,
+            "outcomeId": "sr:winning_margin_no_draw:11+:139",
+            "fair": 0.1576616629722406
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 14.8,
+            "odds": 5.48,
+            "outcomeId": "sr:winning_margin_no_draw:11+:140",
+            "fair": 0.14039943709936753
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 10.9,
+            "odds": 6.78,
+            "outcomeId": "sr:winning_margin_no_draw:11+:141",
+            "fair": 0.11347919104786638
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 12.7,
+            "odds": 4.98,
+            "outcomeId": "sr:winning_margin_no_draw:11+:142",
+            "fair": 0.1544957661254084
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 28.7,
+        "confidence": "LOW",
+        "sporty": {
+          "marketId": "290",
+          "specifier": "variant=sr:winning_margin_no_draw:11+",
+          "outcomeId": "sr:winning_margin_no_draw:11+:137"
+        }
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 34,
+        "priced": 0,
+        "unmatched": 34
+      },
+      "lineSource": "sportybet"
+    },
+    "book": {
+      "source": "sportybet",
+      "eventId": "sr:match:73720066",
+      "league": "NBA",
+      "flipped": false
+    }
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1888241,
+    "homeTeam": "Los Angeles Lakers",
+    "awayTeam": "Memphis Grizzlies",
+    "homeCrest": "https://highlightly.net/nba/images/teams/4.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/42.png",
+    "kickoff": "2026-12-28T02:00:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 2,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 114.2,
+        "away": 112.1,
+        "total": 226.3
+      },
+      "moneyline": {
+        "home": {
+          "probability": 57.2,
+          "confidence": "LOW",
+          "odds": null
+        },
+        "away": {
+          "probability": 42.8,
           "confidence": "LOW",
           "odds": null
         }
@@ -4226,7 +4062,259 @@
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 226.5,
+        "projected": 226.3,
+        "over": null,
+        "under": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null,
+        "marketId": "225"
+      },
+      "handicap": {
+        "line": null,
+        "noLine": true,
+        "projected": 2,
+        "home": null,
+        "away": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null
+      },
+      "teamTotals": {
+        "home": {
+          "line": null,
+          "noLine": true,
+          "projected": 114.2,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "227"
+        },
+        "away": {
+          "line": null,
+          "noLine": true,
+          "projected": 112.1,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "228"
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 52.3,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 43,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 4.7,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 52.3,
+          "confidence": "LOW",
+          "projected": {
+            "home": 56.2,
+            "away": 55.2
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 111.3,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "68"
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 50,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 43.4,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 6.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 50,
+          "confidence": "LOW",
+          "projected": {
+            "home": 28.1,
+            "away": 27.6
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 55.7,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "236"
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 2,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 24.8,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 15.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 17,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 15.6,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 12.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 15.3,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 24.8,
+        "confidence": "LOW",
+        "sporty": null
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 0,
+        "priced": 0,
+        "unmatched": 0
+      },
+      "lineSource": null
+    },
+    "book": null
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1888240,
+    "homeTeam": "LA Clippers",
+    "awayTeam": "Philadelphia 76ers",
+    "homeCrest": "https://highlightly.net/nba/images/teams/30.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/71.png",
+    "kickoff": "2026-12-28T02:00:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 1,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 112.5,
+        "away": 111.5,
+        "total": 224
+      },
+      "moneyline": {
+        "home": {
+          "probability": 53.4,
+          "confidence": "LOW",
+          "odds": null
+        },
+        "away": {
+          "probability": 46.6,
+          "confidence": "LOW",
+          "odds": null
+        }
+      },
+      "totalPoints": {
+        "line": null,
+        "noLine": true,
+        "projected": 224,
         "over": null,
         "under": null,
         "side": null,
@@ -4252,7 +4340,7 @@
         "home": {
           "line": null,
           "noLine": true,
-          "projected": 113.8,
+          "projected": 112.5,
           "over": null,
           "under": null,
           "side": null,
@@ -4265,7 +4353,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 112.8,
+          "projected": 111.5,
           "over": null,
           "under": null,
           "side": null,
@@ -4282,7 +4370,7 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 50,
+            "probability": 49.9,
             "confidence": "LOW",
             "odds": null
           },
@@ -4292,23 +4380,23 @@
             "odds": null
           },
           "draw": {
-            "probability": 4.6,
+            "probability": 4.7,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 50,
+          "probability": 49.9,
           "confidence": "LOW",
           "projected": {
-            "home": 56,
-            "away": 55.5
+            "home": 55.3,
+            "away": 54.9
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 111.4,
+          "projected": 110.2,
           "over": null,
           "under": null,
           "side": null,
@@ -4344,15 +4432,15 @@
           "probability": 48.3,
           "confidence": "LOW",
           "projected": {
-            "home": 28,
-            "away": 27.7
+            "home": 27.7,
+            "away": 27.4
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 55.7,
+          "projected": 55.1,
           "over": null,
           "under": null,
           "side": null,
@@ -4370,7 +4458,7 @@
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 22.2,
+            "probability": 22.1,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -4402,7 +4490,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 12.9,
+            "probability": 13,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -4418,773 +4506,7 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 22.2,
-        "confidence": "LOW",
-        "sporty": null
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 0,
-        "priced": 0,
-        "unmatched": 0
-      },
-      "lineSource": null
-    },
-    "book": null
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1881260,
-    "homeTeam": "Orlando Magic",
-    "awayTeam": "Toronto Raptors",
-    "homeCrest": "https://highlightly.net/nba/images/teams/24.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/34.png",
-    "kickoff": "2026-12-27T00:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
-      "evidence": {
-        "seasonMargin": 3.5,
-        "formMargin": null,
-        "homeForm": null,
-        "awayForm": null,
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 113,
-        "away": 109.5,
-        "total": 222.6
-      },
-      "moneyline": {
-        "home": {
-          "probability": 62.2,
-          "confidence": "MEDIUM",
-          "odds": null
-        },
-        "away": {
-          "probability": 37.8,
-          "confidence": "LOW",
-          "odds": null
-        }
-      },
-      "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 222.6,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
-      },
-      "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 3.5,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
-      },
-      "teamTotals": {
-        "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 113,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
-        },
-        "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 109.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
-        }
-      },
-      "firstHalf": {
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 55.7,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "away": {
-            "probability": 39.7,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 4.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 55.7,
-          "confidence": "LOW",
-          "projected": {
-            "home": 55.6,
-            "away": 53.9
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 109.5,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 52.4,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "away": {
-            "probability": 41,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 6.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 52.4,
-          "confidence": "LOW",
-          "projected": {
-            "home": 27.8,
-            "away": 26.9
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 54.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 3.5,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 28.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 15.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 14.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 10.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 12.6,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 28.9,
-        "confidence": "MEDIUM",
-        "sporty": null
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 0,
-        "priced": 0,
-        "unmatched": 0
-      },
-      "lineSource": null
-    },
-    "book": null
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1888241,
-    "homeTeam": "Los Angeles Lakers",
-    "awayTeam": "Memphis Grizzlies",
-    "homeCrest": "https://highlightly.net/nba/images/teams/4.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/42.png",
-    "kickoff": "2026-12-28T02:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
-      "evidence": {
-        "seasonMargin": 2.3,
-        "formMargin": null,
-        "homeForm": {
-          "ppg": 117,
-          "oppPpg": 116,
-          "wins": 4,
-          "games": 5
-        },
-        "awayForm": null,
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 114.3,
-        "away": 112,
-        "total": 226.3
-      },
-      "moneyline": {
-        "home": {
-          "probability": 58.1,
-          "confidence": "MEDIUM",
-          "odds": null
-        },
-        "away": {
-          "probability": 41.9,
-          "confidence": "LOW",
-          "odds": null
-        }
-      },
-      "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 226.3,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
-      },
-      "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 2.3,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
-      },
-      "teamTotals": {
-        "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 114.3,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
-        },
-        "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 112,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
-        }
-      },
-      "firstHalf": {
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 69.7,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "away": {
-            "probability": 26.3,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 4,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 69.7,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 60,
-            "away": 55.1
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 115.1,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 84.3,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "away": {
-            "probability": 12,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 3.7,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Home",
-          "probability": 84.3,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 34.1,
-            "away": 27.6
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 61.7,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 2.3,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 25.5,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 15.3,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 15.5,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 11.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 14.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 25.5,
-        "confidence": "LOW",
-        "sporty": null
-      },
-      "playerProps": {
-        "available": false,
-        "picks": [],
-        "considered": 0,
-        "priced": 0,
-        "unmatched": 0
-      },
-      "lineSource": null
-    },
-    "book": null
-  },
-  {
-    "competition": "NBA",
-    "matchId": 1888240,
-    "homeTeam": "LA Clippers",
-    "awayTeam": "Philadelphia 76ers",
-    "homeCrest": "https://highlightly.net/nba/images/teams/30.png",
-    "awayCrest": "https://highlightly.net/nba/images/teams/71.png",
-    "kickoff": "2026-12-28T02:00:00.000Z",
-    "prediction": {
-      "noBet": false,
-      "noBetReason": null,
-      "risks": [
-        "recent form unavailable, using season stats"
-      ],
-      "evidence": {
-        "seasonMargin": 1.2,
-        "formMargin": null,
-        "homeForm": null,
-        "awayForm": {
-          "ppg": 101,
-          "oppPpg": 118,
-          "wins": 1,
-          "games": 5
-        },
-        "notChecked": [
-          "injuries",
-          "lineups",
-          "travel"
-        ]
-      },
-      "expectedPoints": {
-        "home": 112.6,
-        "away": 111.4,
-        "total": 224
-      },
-      "moneyline": {
-        "home": {
-          "probability": 54.4,
-          "confidence": "LOW",
-          "odds": null
-        },
-        "away": {
-          "probability": 45.6,
-          "confidence": "LOW",
-          "odds": null
-        }
-      },
-      "totalPoints": {
-        "line": null,
-        "noLine": true,
-        "projected": 224,
-        "over": null,
-        "under": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null,
-        "marketId": "225"
-      },
-      "handicap": {
-        "line": null,
-        "noLine": true,
-        "projected": 1.2,
-        "home": null,
-        "away": null,
-        "side": null,
-        "probability": null,
-        "confidence": "NO_LINE",
-        "odds": null,
-        "sporty": null
-      },
-      "teamTotals": {
-        "home": {
-          "line": null,
-          "noLine": true,
-          "projected": 112.6,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "227"
-        },
-        "away": {
-          "line": null,
-          "noLine": true,
-          "projected": 111.4,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "228"
-        }
-      },
-      "firstHalf": {
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 33.8,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "away": {
-            "probability": 61.8,
-            "confidence": "MEDIUM",
-            "odds": null
-          },
-          "draw": {
-            "probability": 4.4,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Away",
-          "probability": 61.8,
-          "confidence": "MEDIUM",
-          "projected": {
-            "home": 55.4,
-            "away": 58.4
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 113.8,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "68"
-        }
-      },
-      "firstQuarter": {
-        "available": true,
-        "shareSource": "league-split",
-        "winner": {
-          "noLine": false,
-          "offered": false,
-          "home": {
-            "probability": 41.2,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "away": {
-            "probability": 52.2,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "draw": {
-            "probability": 6.6,
-            "confidence": "LOW",
-            "odds": null
-          },
-          "side": "Away",
-          "probability": 52.2,
-          "confidence": "LOW",
-          "projected": {
-            "home": 27.7,
-            "away": 28.5
-          },
-          "sporty": null
-        },
-        "totalPoints": {
-          "line": null,
-          "noLine": true,
-          "projected": 56.2,
-          "over": null,
-          "under": null,
-          "side": null,
-          "probability": null,
-          "confidence": "NO_LINE",
-          "odds": null,
-          "sporty": null,
-          "marketId": "236"
-        }
-      },
-      "margin": {
-        "noLine": false,
-        "projected": 1.2,
-        "bands": [
-          {
-            "key": "home_11",
-            "label": "Home by 11+",
-            "probability": 22.7,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_6_10",
-            "label": "Home by 6-10",
-            "probability": 14.6,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "home_1_5",
-            "label": "Home by 1-5",
-            "probability": 16.9,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_1_5",
-            "label": "Away by 1-5",
-            "probability": 16.1,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_6_10",
-            "label": "Away by 6-10",
-            "probability": 12.8,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          },
-          {
-            "key": "away_11",
-            "label": "Away by 11+",
-            "probability": 17,
-            "odds": null,
-            "outcomeId": null,
-            "fair": null
-          }
-        ],
-        "side": "Home by 11+",
-        "key": "home_11",
-        "probability": 22.7,
+        "probability": 22.1,
         "confidence": "LOW",
         "sporty": null
       },
@@ -5300,12 +4622,12 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 48.7,
+            "probability": 48.8,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 46.6,
+            "probability": 46.5,
             "confidence": "LOW",
             "odds": null
           },
@@ -5315,7 +4637,7 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 48.7,
+          "probability": 48.8,
           "confidence": "LOW",
           "projected": {
             "home": 55.5,
@@ -5326,7 +4648,7 @@
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 110.9,
+          "projected": 110.8,
           "over": null,
           "under": null,
           "side": null,
@@ -5420,7 +4742,7 @@
           {
             "key": "away_6_10",
             "label": "Away by 6-10",
-            "probability": 13.4,
+            "probability": 13.3,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -5466,7 +4788,7 @@
         "recent form unavailable, using season stats"
       ],
       "evidence": {
-        "seasonMargin": 3,
+        "seasonMargin": 3.1,
         "formMargin": null,
         "homeForm": null,
         "awayForm": {
@@ -5483,17 +4805,17 @@
       },
       "expectedPoints": {
         "home": 115.3,
-        "away": 112.2,
-        "total": 227.5
+        "away": 112.1,
+        "total": 227.4
       },
       "moneyline": {
         "home": {
-          "probability": 60.6,
+          "probability": 61,
           "confidence": "MEDIUM",
           "odds": null
         },
         "away": {
-          "probability": 39.4,
+          "probability": 39,
           "confidence": "LOW",
           "odds": null
         }
@@ -5501,7 +4823,7 @@
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 227.5,
+        "projected": 227.4,
         "over": null,
         "under": null,
         "side": null,
@@ -5514,7 +4836,7 @@
       "handicap": {
         "line": null,
         "noLine": true,
-        "projected": 3,
+        "projected": 3.1,
         "home": null,
         "away": null,
         "side": null,
@@ -5540,7 +4862,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 112.2,
+          "projected": 112.1,
           "over": null,
           "under": null,
           "side": null,
@@ -5557,33 +4879,33 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 56.3,
+            "probability": 56.6,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 39.1,
+            "probability": 38.9,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 4.6,
+            "probability": 4.5,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 56.3,
+          "probability": 56.6,
           "confidence": "LOW",
           "projected": {
             "home": 56.7,
-            "away": 54.9
+            "away": 54.8
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 111.6,
+          "projected": 111.5,
           "over": null,
           "under": null,
           "side": null,
@@ -5601,12 +4923,12 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 75.8,
+            "probability": 75.9,
             "confidence": "MEDIUM",
             "odds": null
           },
           "away": {
-            "probability": 19.3,
+            "probability": 19.2,
             "confidence": "LOW",
             "odds": null
           },
@@ -5616,7 +4938,7 @@
             "odds": null
           },
           "side": "Home",
-          "probability": 75.8,
+          "probability": 75.9,
           "confidence": "MEDIUM",
           "projected": {
             "home": 28.4,
@@ -5640,12 +4962,12 @@
       },
       "margin": {
         "noLine": false,
-        "projected": 3,
+        "projected": 3.1,
         "bands": [
           {
             "key": "home_11",
             "label": "Home by 11+",
-            "probability": 27.6,
+            "probability": 27.8,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -5661,7 +4983,7 @@
           {
             "key": "home_1_5",
             "label": "Home by 1-5",
-            "probability": 17.1,
+            "probability": 17,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -5669,7 +4991,7 @@
           {
             "key": "away_1_5",
             "label": "Away by 1-5",
-            "probability": 15.1,
+            "probability": 15,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -5685,7 +5007,7 @@
           {
             "key": "away_11",
             "label": "Away by 11+",
-            "probability": 13.4,
+            "probability": 13.2,
             "odds": null,
             "outcomeId": null,
             "fair": null
@@ -5693,7 +5015,7 @@
         ],
         "side": "Home by 11+",
         "key": "home_11",
-        "probability": 27.6,
+        "probability": 27.8,
         "confidence": "LOW",
         "sporty": null
       },
@@ -5741,7 +5063,7 @@
       "expectedPoints": {
         "home": 114.5,
         "away": 109.1,
-        "total": 223.6
+        "total": 223.5
       },
       "moneyline": {
         "home": {
@@ -5758,7 +5080,7 @@
       "totalPoints": {
         "line": null,
         "noLine": true,
-        "projected": 223.6,
+        "projected": 223.5,
         "over": null,
         "under": null,
         "side": null,
@@ -5983,12 +5305,7 @@
         "seasonMargin": 3.2,
         "formMargin": null,
         "homeForm": null,
-        "awayForm": {
-          "ppg": 107.4,
-          "oppPpg": 109.4,
-          "wins": 2,
-          "games": 5
-        },
+        "awayForm": null,
         "notChecked": [
           "injuries",
           "lineups",
@@ -5997,7 +5314,7 @@
       },
       "expectedPoints": {
         "home": 112.9,
-        "away": 109.8,
+        "away": 109.7,
         "total": 222.7
       },
       "moneyline": {
@@ -6054,7 +5371,7 @@
         "away": {
           "line": null,
           "noLine": true,
-          "projected": 109.8,
+          "projected": 109.7,
           "over": null,
           "under": null,
           "side": null,
@@ -6071,33 +5388,33 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 61.3,
-            "confidence": "MEDIUM",
+            "probability": 55,
+            "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 34.3,
+            "probability": 40.4,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 4.4,
+            "probability": 4.6,
             "confidence": "LOW",
             "odds": null
           },
           "side": "Home",
-          "probability": 61.3,
-          "confidence": "MEDIUM",
+          "probability": 55,
+          "confidence": "LOW",
           "projected": {
             "home": 55.6,
-            "away": 52.6
+            "away": 54
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 108.2,
+          "projected": 109.5,
           "over": null,
           "under": null,
           "side": null,
@@ -6115,33 +5432,33 @@
           "noLine": false,
           "offered": false,
           "home": {
-            "probability": 45.4,
+            "probability": 51.9,
             "confidence": "LOW",
             "odds": null
           },
           "away": {
-            "probability": 48,
+            "probability": 41.6,
             "confidence": "LOW",
             "odds": null
           },
           "draw": {
-            "probability": 6.6,
+            "probability": 6.5,
             "confidence": "LOW",
             "odds": null
           },
-          "side": "Away",
-          "probability": 48,
+          "side": "Home",
+          "probability": 51.9,
           "confidence": "LOW",
           "projected": {
             "home": 27.8,
-            "away": 28
+            "away": 27
           },
           "sporty": null
         },
         "totalPoints": {
           "line": null,
           "noLine": true,
-          "projected": 55.8,
+          "projected": 54.8,
           "over": null,
           "under": null,
           "side": null,
@@ -6208,6 +5525,1019 @@
         "side": "Home by 11+",
         "key": "home_11",
         "probability": 28,
+        "confidence": "MEDIUM",
+        "sporty": null
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 0,
+        "priced": 0,
+        "unmatched": 0
+      },
+      "lineSource": null
+    },
+    "book": null
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1891079,
+    "homeTeam": "Denver Nuggets",
+    "awayTeam": "Minnesota Timberwolves",
+    "homeCrest": "https://highlightly.net/nba/images/teams/3.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/41.png",
+    "kickoff": "2026-12-29T03:30:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 1.2,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 113.9,
+        "away": 112.7,
+        "total": 226.5
+      },
+      "moneyline": {
+        "home": {
+          "probability": 54.3,
+          "confidence": "LOW",
+          "odds": null
+        },
+        "away": {
+          "probability": 45.7,
+          "confidence": "LOW",
+          "odds": null
+        }
+      },
+      "totalPoints": {
+        "line": null,
+        "noLine": true,
+        "projected": 226.5,
+        "over": null,
+        "under": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null,
+        "marketId": "225"
+      },
+      "handicap": {
+        "line": null,
+        "noLine": true,
+        "projected": 1.2,
+        "home": null,
+        "away": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null
+      },
+      "teamTotals": {
+        "home": {
+          "line": null,
+          "noLine": true,
+          "projected": 113.9,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "227"
+        },
+        "away": {
+          "line": null,
+          "noLine": true,
+          "projected": 112.7,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "228"
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 50.5,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 44.9,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 4.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 50.5,
+          "confidence": "LOW",
+          "projected": {
+            "home": 56,
+            "away": 55.4
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 111.5,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "68"
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 48.7,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 44.7,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 6.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 48.7,
+          "confidence": "LOW",
+          "projected": {
+            "home": 28,
+            "away": 27.7
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 55.7,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "236"
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 1.2,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 22.7,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 14.6,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 16.9,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 16.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 12.8,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 17,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 22.7,
+        "confidence": "LOW",
+        "sporty": null
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 0,
+        "priced": 0,
+        "unmatched": 0
+      },
+      "lineSource": null
+    },
+    "book": null
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1891078,
+    "homeTeam": "Phoenix Suns",
+    "awayTeam": "Golden State Warriors",
+    "homeCrest": "https://highlightly.net/nba/images/teams/46.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/43.png",
+    "kickoff": "2026-12-29T02:00:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 2.7,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 114.3,
+        "away": 111.6,
+        "total": 225.9
+      },
+      "moneyline": {
+        "home": {
+          "probability": 59.5,
+          "confidence": "MEDIUM",
+          "odds": null
+        },
+        "away": {
+          "probability": 40.5,
+          "confidence": "LOW",
+          "odds": null
+        }
+      },
+      "totalPoints": {
+        "line": null,
+        "noLine": true,
+        "projected": 225.9,
+        "over": null,
+        "under": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null,
+        "marketId": "225"
+      },
+      "handicap": {
+        "line": null,
+        "noLine": true,
+        "projected": 2.7,
+        "home": null,
+        "away": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null
+      },
+      "teamTotals": {
+        "home": {
+          "line": null,
+          "noLine": true,
+          "projected": 114.3,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "227"
+        },
+        "away": {
+          "line": null,
+          "noLine": true,
+          "projected": 111.6,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "228"
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 53.9,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 41.5,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 4.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 53.9,
+          "confidence": "LOW",
+          "projected": {
+            "home": 56.2,
+            "away": 54.9
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 111.1,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "68"
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 51.1,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 42.3,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 6.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 51.1,
+          "confidence": "LOW",
+          "projected": {
+            "home": 28.1,
+            "away": 27.4
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 55.6,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "236"
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 2.7,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 26.7,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 15.5,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 17.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 15.3,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 11.5,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 14,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 26.7,
+        "confidence": "LOW",
+        "sporty": null
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 0,
+        "priced": 0,
+        "unmatched": 0
+      },
+      "lineSource": null
+    },
+    "book": null
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1891077,
+    "homeTeam": "Boston Celtics",
+    "awayTeam": "Cleveland Cavaliers",
+    "homeCrest": "https://highlightly.net/nba/images/teams/2.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/35.png",
+    "kickoff": "2026-12-29T01:00:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 7,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": null,
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 116,
+        "away": 109.1,
+        "total": 225.1
+      },
+      "moneyline": {
+        "home": {
+          "probability": 73,
+          "confidence": "MEDIUM",
+          "odds": null
+        },
+        "away": {
+          "probability": 27,
+          "confidence": "LOW",
+          "odds": null
+        }
+      },
+      "totalPoints": {
+        "line": null,
+        "noLine": true,
+        "projected": 225.1,
+        "over": null,
+        "under": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null,
+        "marketId": "225"
+      },
+      "handicap": {
+        "line": null,
+        "noLine": true,
+        "projected": 7,
+        "home": null,
+        "away": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null
+      },
+      "teamTotals": {
+        "home": {
+          "line": null,
+          "noLine": true,
+          "projected": 116,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "227"
+        },
+        "away": {
+          "line": null,
+          "noLine": true,
+          "projected": 109.1,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "228"
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 63.5,
+            "confidence": "MEDIUM",
+            "odds": null
+          },
+          "away": {
+            "probability": 32.2,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 4.3,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 63.5,
+          "confidence": "MEDIUM",
+          "projected": {
+            "home": 57.1,
+            "away": 53.7
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 110.7,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "68"
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 58,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 35.6,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 6.4,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 58,
+          "confidence": "LOW",
+          "projected": {
+            "home": 28.5,
+            "away": 26.8
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 55.4,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "236"
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 7,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 39.6,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 16.9,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 16.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 12.1,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 7.9,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 7.5,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 39.6,
+        "confidence": "MEDIUM",
+        "sporty": null
+      },
+      "playerProps": {
+        "available": false,
+        "picks": [],
+        "considered": 0,
+        "priced": 0,
+        "unmatched": 0
+      },
+      "lineSource": null
+    },
+    "book": null
+  },
+  {
+    "competition": "NBA",
+    "matchId": 1891076,
+    "homeTeam": "Toronto Raptors",
+    "awayTeam": "New Orleans Pelicans",
+    "homeCrest": "https://highlightly.net/nba/images/teams/34.png",
+    "awayCrest": "https://highlightly.net/nba/images/teams/64.png",
+    "kickoff": "2026-12-29T00:30:00.000Z",
+    "prediction": {
+      "noBet": false,
+      "noBetReason": null,
+      "risks": [
+        "recent form unavailable, using season stats"
+      ],
+      "evidence": {
+        "seasonMargin": 4.8,
+        "formMargin": null,
+        "homeForm": null,
+        "awayForm": {
+          "ppg": 101.8,
+          "oppPpg": 111.2,
+          "wins": 0,
+          "games": 5
+        },
+        "notChecked": [
+          "injuries",
+          "lineups",
+          "travel"
+        ]
+      },
+      "expectedPoints": {
+        "home": 115.7,
+        "away": 110.9,
+        "total": 226.6
+      },
+      "moneyline": {
+        "home": {
+          "probability": 66.4,
+          "confidence": "MEDIUM",
+          "odds": null
+        },
+        "away": {
+          "probability": 33.6,
+          "confidence": "LOW",
+          "odds": null
+        }
+      },
+      "totalPoints": {
+        "line": null,
+        "noLine": true,
+        "projected": 226.6,
+        "over": null,
+        "under": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null,
+        "marketId": "225"
+      },
+      "handicap": {
+        "line": null,
+        "noLine": true,
+        "projected": 4.8,
+        "home": null,
+        "away": null,
+        "side": null,
+        "probability": null,
+        "confidence": "NO_LINE",
+        "odds": null,
+        "sporty": null
+      },
+      "teamTotals": {
+        "home": {
+          "line": null,
+          "noLine": true,
+          "projected": 115.7,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "227"
+        },
+        "away": {
+          "line": null,
+          "noLine": true,
+          "projected": 110.9,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "228"
+        }
+      },
+      "firstHalf": {
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 60.5,
+            "confidence": "MEDIUM",
+            "odds": null
+          },
+          "away": {
+            "probability": 35.1,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 4.4,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Home",
+          "probability": 60.5,
+          "confidence": "MEDIUM",
+          "projected": {
+            "home": 56.9,
+            "away": 54.2
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 111.1,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "68"
+        }
+      },
+      "firstQuarter": {
+        "available": true,
+        "shareSource": "league-split",
+        "winner": {
+          "noLine": false,
+          "offered": false,
+          "home": {
+            "probability": 46.5,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "away": {
+            "probability": 46.8,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "draw": {
+            "probability": 6.7,
+            "confidence": "LOW",
+            "odds": null
+          },
+          "side": "Away",
+          "probability": 46.8,
+          "confidence": "LOW",
+          "projected": {
+            "home": 28.5,
+            "away": 28.5
+          },
+          "sporty": null
+        },
+        "totalPoints": {
+          "line": null,
+          "noLine": true,
+          "projected": 56.9,
+          "over": null,
+          "under": null,
+          "side": null,
+          "probability": null,
+          "confidence": "NO_LINE",
+          "odds": null,
+          "sporty": null,
+          "marketId": "236"
+        }
+      },
+      "margin": {
+        "noLine": false,
+        "projected": 4.8,
+        "bands": [
+          {
+            "key": "home_11",
+            "label": "Home by 11+",
+            "probability": 32.7,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_6_10",
+            "label": "Home by 6-10",
+            "probability": 16.4,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "home_1_5",
+            "label": "Home by 1-5",
+            "probability": 16.8,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_1_5",
+            "label": "Away by 1-5",
+            "probability": 13.8,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_6_10",
+            "label": "Away by 6-10",
+            "probability": 9.7,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          },
+          {
+            "key": "away_11",
+            "label": "Away by 11+",
+            "probability": 10.5,
+            "odds": null,
+            "outcomeId": null,
+            "fair": null
+          }
+        ],
+        "side": "Home by 11+",
+        "key": "home_11",
+        "probability": 32.7,
         "confidence": "MEDIUM",
         "sporty": null
       },
